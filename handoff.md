@@ -6,3 +6,10 @@
 - Faz 3b: 30 video index + 11 .vtt transkript ✓
 - Faz 4: pytest 3 passed ✓
 - Faz 6: GitHub atakan277/enneagram-dataset ✓
+
+## 2026-12-22 23:59 — APK genişletme TAMAM (4/4)
+- com.mobilakademi.enneagram 11.8.0 (XAPK, Flutter, REA ev_fcfa9c52…, sunucu API)
+- com.mozartit.ninepersonalty 3.5.3.1 (Java, jadx 10242 dosya, lokal soru AllConstants)
+- com.techcare24.enneagram 2.3 (Java, jadx 6936 dosya, lokal)
+- com.mi.enneapppro 6.38 EnneaApp (React Native, jadx 15028 dosya, api.enneaapp.com)
+- apps/COMPARISON.md + her APK'da REPORT/endpoints/permissions/questions.json; push OK.
