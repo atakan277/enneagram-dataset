@@ -18,3 +18,6 @@ JobCannon full bundle (big5/mbti/dark_triad/eq/riasec),GitHub PeterKolomiets,MIT
 PDB sociopsychometric (enneagram-big5 docs),GitHub Eric7829,MIT (repo),None,metinden Big5/MBTI/Enneagram okuma, docs+src,datasets/pdb-sociopsychometric/
 RHETI item bank (questions.csv),GitHub nthmost/rheti-python,MIT (repo),None,180+ RHETI soru + şık + tip değeri,datasets/rheti-python/questions.csv
 RHETI scorer (Python),GitHub nthmost/rheti-python,MIT (repo),None,scorer.py/differentiators.py,datasets/rheti-python/
+OpenPsychometrics BIG5 raw,openpsychometrics.org,CC0/public,None,item-level Big5 cevapları + codebook,datasets/openpsychometrics/BIG5/data.csv
+OpenPsychometrics 16PF raw,openpsychometrics.org,CC0/public,None,item-level 16PF cevapları,datasets/openpsychometrics/16PF/data.csv
+Kaggle personality-dataset (timothyadeyemi),Kaggle,registration,None,MBTI/Big5/Enneagram etiketli kişilik veri seti,https://www.kaggle.com/datasets/timothyadeyemi/personality-dataset
