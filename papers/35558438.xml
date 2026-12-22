@@ -1,0 +1,290 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PubmedArticleSet PUBLIC "-//NLM//DTD PubMedArticle, 1st January 2025//EN" "https://dtd.nlm.nih.gov/ncbi/pubmed/out/pubmed_250101.dtd">
+<PubmedArticleSet>
+<PubmedArticle><MedlineCitation Status="PubMed-not-MEDLINE" Owner="NLM"><PMID Version="1">35558438</PMID><DateRevised><Year>2023</Year><Month>11</Month><Day>02</Day></DateRevised><Article PubModel="Electronic-eCollection"><Journal><ISSN IssnType="Print">1662-5153</ISSN><JournalIssue CitedMedium="Print"><Volume>16</Volume><PubDate><Year>2022</Year></PubDate></JournalIssue><Title>Frontiers in behavioral neuroscience</Title><ISOAbbreviation>Front Behav Neurosci</ISOAbbreviation></Journal><ArticleTitle>Reward Dependence-Moderated Noradrenergic and Hormonal Responses During Noncompetitive and Competitive Physical Activities.</ArticleTitle><Pagination><StartPage>763220</StartPage><MedlinePgn>763220</MedlinePgn></Pagination><ELocationID EIdType="pii" ValidYN="Y">763220</ELocationID><ELocationID EIdType="doi" ValidYN="Y">10.3389/fnbeh.2022.763220</ELocationID><Abstract><AbstractText>The aim of this study was to reveal whether increased reward dependence (RD) plays a role in the catecholamine neurotransmitter release and testosterone hormone regulation during physical activities among healthy trained participants. Twenty-two male participants (mean age: 40.27 &#xb1; 5.4 years) participated in this study. Two conditions were constructed, namely, a noncompetitive and a competitive running task (RT), which were separated by a 2-week interval. Urine and blood samples were collected prior to and following the running tasks. Noradrenaline (NA), adrenaline (A), dopamine (D), and their metabolites, vanillylmandelic acid (VMA) and homovanillic acid (HVA), were measured from urine, while testosterone levels were analyzed from blood samples. RD was assessed using the Cloninger's Personality Inventory (PI). Mental health was evaluated using the WHO Well-Being, Beck Depression, and Perceived Life Stress Questionnaires. According to our findings, levels of NA, A, D, VMA, and testosterone released underwent an increase following physical exertion, independently from the competitive condition of the RT, while HVA levels experienced a decrease. However, we found that testosterone levels showed a significantly lower tendency to elevate in the competitive RT, compared with the noncompetitive condition (<i>p</i> = 0.02). In contrast, HVA values were higher in the competitive compared with the noncompetitive condition (<i>p</i> = 0.031), both before and after the exercise. Considering the factor RD, in noncompetitive RT, its higher values were associated with elevated NA levels (<i>p</i> = 0.007); however, this correlation could not be detected during the competitive condition (<i>p</i> = 0.233). Among male runners, the NA and testosterone levels could be predicted to the degree of RD by analyzing competitive and noncompetitive physical exercises.</AbstractText><CopyrightInformation>Copyright &#xa9; 2022 Nagy, Karsai, Nagy, K&#xe1;tai, Miseta, Fazekas, L&#xe1;ng, Kocsor and K&#xe1;llai.</CopyrightInformation></Abstract><AuthorList CompleteYN="Y"><Author ValidYN="Y"><LastName>Nagy</LastName><ForeName>Zs&#xf3;fia</ForeName><Initials>Z</Initials><AffiliationInfo><Affiliation>Department of Laboratory Medicine, Medical School, University of P&#xe9;cs, P&#xe9;cs, Hungary.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Sport and Medicine Research Group, Regenerative Science, Szent&#xe1;gothai Research Centre, University of P&#xe9;cs, P&#xe9;cs, Hungary.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Karsai</LastName><ForeName>Istv&#xe1;n</ForeName><Initials>I</Initials><AffiliationInfo><Affiliation>Sports and Physical Education Center, Medical School, University of P&#xe9;cs, P&#xe9;cs, Hungary.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Nagy</LastName><ForeName>Tam&#xe1;s</ForeName><Initials>T</Initials><AffiliationInfo><Affiliation>Department of Laboratory Medicine, Medical School, University of P&#xe9;cs, P&#xe9;cs, Hungary.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>K&#xe1;tai</LastName><ForeName>Emese</ForeName><Initials>E</Initials><AffiliationInfo><Affiliation>Department of Laboratory Medicine, Medical School, University of P&#xe9;cs, P&#xe9;cs, Hungary.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Miseta</LastName><ForeName>Attila</ForeName><Initials>A</Initials><AffiliationInfo><Affiliation>Department of Laboratory Medicine, Medical School, University of P&#xe9;cs, P&#xe9;cs, Hungary.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Fazekas</LastName><ForeName>G&#xe1;bor</ForeName><Initials>G</Initials><AffiliationInfo><Affiliation>Department of Vascular Surgery, University of P&#xe9;cs, P&#xe9;cs, Hungary.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>L&#xe1;ng</LastName><ForeName>Andr&#xe1;s</ForeName><Initials>A</Initials><AffiliationInfo><Affiliation>Institute of Psychology, University of P&#xe9;cs, P&#xe9;cs, Hungary.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Kocsor</LastName><ForeName>Ferenc</ForeName><Initials>F</Initials><AffiliationInfo><Affiliation>Institute of Psychology, University of P&#xe9;cs, P&#xe9;cs, Hungary.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>K&#xe1;llai</LastName><ForeName>J&#xe1;nos</ForeName><Initials>J</Initials><AffiliationInfo><Affiliation>Department of Behavioral Sciences, University of P&#xe9;cs, P&#xe9;cs, Hungary.</Affiliation></AffiliationInfo></Author></AuthorList><Language>eng</Language><PublicationTypeList><PublicationType UI="D016428">Journal Article</PublicationType></PublicationTypeList><ArticleDate DateType="Electronic"><Year>2022</Year><Month>04</Month><Day>26</Day></ArticleDate></Article><MedlineJournalInfo><Country>Switzerland</Country><MedlineTA>Front Behav Neurosci</MedlineTA><NlmUniqueID>101477952</NlmUniqueID><ISSNLinking>1662-5153</ISSNLinking></MedlineJournalInfo><KeywordList Owner="NOTNLM"><Keyword MajorTopicYN="N">beep running test</Keyword><Keyword MajorTopicYN="N">competitive condition</Keyword><Keyword MajorTopicYN="N">neuroendocrinological response</Keyword><Keyword MajorTopicYN="N">reward dependence</Keyword><Keyword MajorTopicYN="N">temperament and character inventory - revised (TCI-R)</Keyword></KeywordList><CoiStatement>The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</CoiStatement></MedlineCitation><PubmedData><History><PubMedPubDate PubStatus="received"><Year>2021</Year><Month>8</Month><Day>23</Day></PubMedPubDate><PubMedPubDate PubStatus="accepted"><Year>2022</Year><Month>3</Month><Day>15</Day></PubMedPubDate><PubMedPubDate PubStatus="entrez"><Year>2022</Year><Month>5</Month><Day>13</Day><Hour>18</Hour><Minute>15</Minute></PubMedPubDate><PubMedPubDate PubStatus="pubmed"><Year>2022</Year><Month>5</Month><Day>14</Day><Hour>6</Hour><Minute>0</Minute></PubMedPubDate><PubMedPubDate PubStatus="medline"><Year>2022</Year><Month>5</Month><Day>14</Day><Hour>6</Hour><Minute>1</Minute></PubMedPubDate><PubMedPubDate PubStatus="pmc-release"><Year>2022</Year><Month>1</Month><Day>1</Day></PubMedPubDate></History><PublicationStatus>epublish</PublicationStatus><ArticleIdList><ArticleId IdType="pubmed">35558438</ArticleId><ArticleId IdType="pmc">PMC9087724</ArticleId><ArticleId IdType="doi">10.3389/fnbeh.2022.763220</ArticleId></ArticleIdList><ReferenceList><Reference><Citation>Abderrahmane A. B., Prioux J., Mrizek I., Chamari K., Tabka Z., Bouslama A., et al.  (2013). Recovery (passive vs. active) during interval training and plasma catecholamine responses.
+<i>Int. J. Sports Med.</i>
+34
+742&#x2013;747. 10.1055/s-0032-1327697
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1055/s-0032-1327697</ArticleId><ArticleId IdType="pubmed">23444090</ArticleId></ArticleIdList></Reference><Reference><Citation>Archer J. (2006). Testosterone and human aggression: an evaluation of the challenge hypothesis.
+<i>Neurosci. Biobehav. Rev.</i>
+30
+319&#x2013;345. 10.1016/j.neubiorev.2004.12.007
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.neubiorev.2004.12.007</ArticleId><ArticleId IdType="pubmed">16483890</ArticleId></ArticleIdList></Reference><Reference><Citation>Aston-Jones G., Cohen J. D. (2005). An integrative theory of locus coeruleus-norepinephrine function: adaptive gain and optimal performance.
+<i>Annu. Rev. Neurosci.</i>
+28
+403&#x2013;450. 10.1146/annurev.neuro.28.061604.135709
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1146/annurev.neuro.28.061604.135709</ArticleId><ArticleId IdType="pubmed">16022602</ArticleId></ArticleIdList></Reference><Reference><Citation>&#xc5;strand P. O., Rodahl K. (1986). <i>Textbook Of Work Physiology: Physiological Bases Of Exercise.</i>
+New York, NY: McGraw-Hill.</Citation></Reference><Reference><Citation>Baker J. S., Buchan D. (2017). Metabolic stress and high-intensity exercise.
+<i>Phys. Med. Rehabil. Res.</i>
+2
+1&#x2013;2. 10.15761/PMRR.1000136</Citation><ArticleIdList><ArticleId IdType="doi">10.15761/PMRR.1000136</ArticleId></ArticleIdList></Reference><Reference><Citation>Balas J., Gajdosik J., Krupkova D., Chrastinova L., Hlavackova A., Bacakova R., et al.  (2021). Psychophysiological responses to treadwall and indoor wall climbing in adult female climbers.
+<i>Sci. Rep.</i>
+11:2639. 10.1038/s41598-021-82184-6
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1038/s41598-021-82184-6</ArticleId><ArticleId IdType="pmc">PMC7846593</ArticleId><ArticleId IdType="pubmed">33514833</ArticleId></ArticleIdList></Reference><Reference><Citation>Beck A. T., Ward C. H., Mendelson M., Mock J., Erbaugh J. (1961). An inventory for measuring depression.
+<i>Arch. Gen. Psychiatry</i>
+4
+561&#x2013;571. 10.1001/archpsyc.1961.01710120031004
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1001/archpsyc.1961.01710120031004</ArticleId><ArticleId IdType="pubmed">13688369</ArticleId></ArticleIdList></Reference><Reference><Citation>Bell C. J., Nicholson H., Mulder R. T., Luty S. E., Joyce P. R. (2006). Plasma oxytocin levels in depression and their correlation with the temperament dimension of reward dependence.
+<i>J. Psychopharmacol.</i>
+20
+656&#x2013;660. 10.1177/0269881106060512
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1177/0269881106060512</ArticleId><ArticleId IdType="pubmed">16401658</ArticleId></ArticleIdList></Reference><Reference><Citation>Breier A., Davis O. R., Buchanan R. W., Moricle L. A., Munson R. C. (1993). Effects of metabolic perturbation on plasma homovanillic acid in schizophrenia. relationship to prefrontal cortex volume.
+<i>Arch. Gen. Psychiatry</i>
+50
+541&#x2013;550. 10.1001/archpsyc.1993.01820190043005
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1001/archpsyc.1993.01820190043005</ArticleId><ArticleId IdType="pubmed">8317948</ArticleId></ArticleIdList></Reference><Reference><Citation>Budde H., Machado S., Ribeiro P., Wegner M. (2015). The cortisol response to exercise in young adults.
+<i>Front. Behav. Neurosci.</i>
+9:13. 10.3389/fnbeh.2015.00013
+</Citation><ArticleIdList><ArticleId IdType="doi">10.3389/fnbeh.2015.00013</ArticleId><ArticleId IdType="pmc">PMC4315045</ArticleId><ArticleId IdType="pubmed">25691863</ArticleId></ArticleIdList></Reference><Reference><Citation>Carre J. M., Campbell J. A., Lozoya E., Goetz S. M., Welker K. M. (2013). Changes in testosterone mediate the effect of winning on subsequent aggressive behaviour.
+<i>Psychoneuroendocrinology</i>
+38
+2034&#x2013;2041. 10.1016/j.psyneuen.2013.03.008
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.psyneuen.2013.03.008</ArticleId><ArticleId IdType="pubmed">23587440</ArticleId></ArticleIdList></Reference><Reference><Citation>Carre J. M., Gilchrist J. D., Morrissey M. D., McCormick C. M. (2010). Motivational and situational factors and the relationship between testosterone dynamics and human aggression during competition.
+<i>Biol. Psychol.</i>
+84
+346&#x2013;353. 10.1016/j.biopsycho.2010.04.001
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.biopsycho.2010.04.001</ArticleId><ArticleId IdType="pubmed">20381580</ArticleId></ArticleIdList></Reference><Reference><Citation>Casto K. V., Edwards D. A. (2016). Testosterone, cortisol, and human competition.
+<i>Horm. Behav.</i>
+82
+21&#x2013;37. 10.1016/j.yhbeh.2016.04.004
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.yhbeh.2016.04.004</ArticleId><ArticleId IdType="pubmed">27103058</ArticleId></ArticleIdList></Reference><Reference><Citation>Childs E., de Wit H. (2014). Regular exercise is associated with emotional resilience to acute stress in healthy adults.
+<i>Front. Physiol.</i>
+5:161. 10.3389/fphys.2014.00161
+</Citation><ArticleIdList><ArticleId IdType="doi">10.3389/fphys.2014.00161</ArticleId><ArticleId IdType="pmc">PMC4013452</ArticleId><ArticleId IdType="pubmed">24822048</ArticleId></ArticleIdList></Reference><Reference><Citation>Cloninger C. R. (1987). A systematic method for clinical description and classification of personality variants. A proposal.
+<i>Arch. Gen. Psychiatry</i>
+44
+573&#x2013;588. 10.1001/archpsyc.1987.01800180093014
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1001/archpsyc.1987.01800180093014</ArticleId><ArticleId IdType="pubmed">3579504</ArticleId></ArticleIdList></Reference><Reference><Citation>Cloninger C. R., Cloninger K. M., Zwir I., Keltikangas-Jarvinen L. (2019). The complex genetics and biology of human temperament: a review of traditional concepts in relation to new molecular findings.
+<i>Transl. Psychiatry</i>
+9:290. 10.1038/s41398-019-0621-4
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1038/s41398-019-0621-4</ArticleId><ArticleId IdType="pmc">PMC6848211</ArticleId><ArticleId IdType="pubmed">31712636</ArticleId></ArticleIdList></Reference><Reference><Citation>Cloninger C. R., Przybeck T. R., Svrakic D. M. (1999). <i>The Temperament and Character Inventory-Revised.</i>
+St. Louis, MO: Washington University School of Medicine, Department of Psychiatry.</Citation></Reference><Reference><Citation>Cloninger C. R., Svrakic D. M., Przybeck T. R. (1993). A psychobiological model of temperament and character.
+<i>Arch. Gen. Psychiatry</i>
+50
+975&#x2013;990. 10.1001/archpsyc.1993.01820240059008
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1001/archpsyc.1993.01820240059008</ArticleId><ArticleId IdType="pubmed">8250684</ArticleId></ArticleIdList></Reference><Reference><Citation>Coates J. M., Herbert J. (2008). Endogenous steroids and financial risk-taking on a London trading floor.
+<i>Proc. Natl. Acad. Sci. U.S.A.</i>
+105
+6167&#x2013;6172. 10.1073/pnas.0704025105
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1073/pnas.0704025105</ArticleId><ArticleId IdType="pmc">PMC2329689</ArticleId><ArticleId IdType="pubmed">18413617</ArticleId></ArticleIdList></Reference><Reference><Citation>Cohen M. X., Schoene-Bake J. C., Elger C. E., Weber B. (2009). Connectivity-based segregation of the human striatum predicts personality characteristics.
+<i>Nat. Neurosci.</i>
+12
+32&#x2013;34. 10.1038/nn.2228
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1038/nn.2228</ArticleId><ArticleId IdType="pubmed">19029888</ArticleId></ArticleIdList></Reference><Reference><Citation>Cohen S., Kamarck T., Mermelstein R. (1983). A global measure of perceived stress.
+<i>J. Health Soc. Behav.</i>
+24
+385&#x2013;396. 10.2307/2136404</Citation><ArticleIdList><ArticleId IdType="doi">10.2307/2136404</ArticleId><ArticleId IdType="pubmed">6668417</ArticleId></ArticleIdList></Reference><Reference><Citation>Croxson P. L., Walton M. E., O&#x2019;Reilly J. X., Behrens T. E., Rushworth M. F. (2009). Effort-based cost-benefit valuation and the human brain.
+<i>J. Neurosci.</i>
+29
+4531&#x2013;4541. 10.1523/JNEUROSCI.4515-08.2009
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1523/JNEUROSCI.4515-08.2009</ArticleId><ArticleId IdType="pmc">PMC2954048</ArticleId><ArticleId IdType="pubmed">19357278</ArticleId></ArticleIdList></Reference><Reference><Citation>Cumming D. C., Brunsting L. A., III, Strich G., Ries A. L., Rebar R. W. (1986). Reproductive hormone increases in response to acute exercise in men.
+<i>Med. Sci. Sports Exerc.</i>
+18
+369&#x2013;373. </Citation><ArticleIdList><ArticleId IdType="pubmed">2943968</ArticleId></ArticleIdList></Reference><Reference><Citation>Curtin F., Walker J. P., Peyrin L., Soulier V., Badan M., Schulz P. (1997). Reward dependence is positively related to urinary monoamines in normal men.
+<i>Biol. Psychiatry</i>
+42
+275&#x2013;281. 10.1016/S0006-3223(96)00364-2</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/S0006-3223(96)00364-2</ArticleId><ArticleId IdType="pubmed">9270904</ArticleId></ArticleIdList></Reference><Reference><Citation>Dabbs J. M., Jr. (1990). Salivary testosterone measurements: reliability across hours, days, and weeks.
+<i>Physiol Behav</i>
+48
+83&#x2013;86. 10.1016/0031-9384(90)90265-6</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/0031-9384(90)90265-6</ArticleId><ArticleId IdType="pubmed">2236282</ArticleId></ArticleIdList></Reference><Reference><Citation>Daitzman R. J., Zuckerman M., Sammelwitz P., Ganjam V. (1978). Sensation seeking and gonadal hormones.
+<i>J. Biosoc. Sci.</i>
+10
+401&#x2013;408. 10.1017/s0021932000011895
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1017/s0021932000011895</ArticleId><ArticleId IdType="pubmed">721845</ArticleId></ArticleIdList></Reference><Reference><Citation>Dayan E., Hamann J. M., Averbeck B. B., Cohen L. G. (2014). Brain structural substrates of reward dependence during behavioral performance.
+<i>J. Neurosci.</i>
+34
+16433&#x2013;16441. 10.1523/JNEUROSCI.3141-14.2014
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1523/JNEUROSCI.3141-14.2014</ArticleId><ArticleId IdType="pmc">PMC4252553</ArticleId><ArticleId IdType="pubmed">25471581</ArticleId></ArticleIdList></Reference><Reference><Citation>De Fruyt F., Van De Wiele L., Van Heeringenb C. (2000). Cloninger&#x2019;s psychobiological model of temperament and character and the five-factor model of personality.
+<i>Pers. Individ. Diff.</i>
+29
+441&#x2013;452. 10.1016/S0191-8869(99)00204-4</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/S0191-8869(99)00204-4</ArticleId></ArticleIdList></Reference><Reference><Citation>Eisenegger C., Haushofer J., Fehr E. (2011). The role of testosterone in social interaction.
+<i>Trends Cogn. Sci.</i>
+15
+263&#x2013;271. 10.1016/j.tics.2011.04.008
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.tics.2011.04.008</ArticleId><ArticleId IdType="pubmed">21616702</ArticleId></ArticleIdList></Reference><Reference><Citation>Eto K., Mazilu-Brown J. K., Henderson-MacLennan N., Dipple K. M., McCabe E. R. (2014). Development of catecholamine and cortisol stress responses in zebrafish.
+<i>Mol. Genet. Metab. Rep.</i>
+1
+373&#x2013;377. 10.1016/j.ymgmr.2014.08.003
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.ymgmr.2014.08.003</ArticleId><ArticleId IdType="pmc">PMC5121345</ArticleId><ArticleId IdType="pubmed">27896111</ArticleId></ArticleIdList></Reference><Reference><Citation>Faul F., Erdfelder E., Buchner A., Lang A. G. (2009). Statistical power analyses using G*Power 3.1: tests for correlation and regression analyses.
+<i>Behav. Res. Methods</i>
+41
+1149&#x2013;1160. 10.3758/BRM.41.4.1149
+</Citation><ArticleIdList><ArticleId IdType="doi">10.3758/BRM.41.4.1149</ArticleId><ArticleId IdType="pubmed">19897823</ArticleId></ArticleIdList></Reference><Reference><Citation>Feltz D. L., Ewing M. E. (1987). Psychological characteristics of elite young athletes.
+<i>Med. Sci. Sports Exerc.</i>
+19 (5 Suppl)
+S98&#x2013;S105. </Citation><ArticleIdList><ArticleId IdType="pubmed">3316919</ArticleId></ArticleIdList></Reference><Reference><Citation>Garvey M. J., Noyes R., Jr., Cook B., Blum N. (1996). Preliminary confirmation of the proposed link between reward-dependence traits and norepinephrine.
+<i>Psychiatry Res.</i>
+65
+61&#x2013;64. 10.1016/0165-1781(96)02954-x</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/0165-1781(96)02954-x</ArticleId><ArticleId IdType="pubmed">8953662</ArticleId></ArticleIdList></Reference><Reference><Citation>Ham B. J., Choi M. J., Lee H. J., Kang R. H., Lee M. S. (2005). Reward dependence is related to norepinephrine transporter T-182C gene polymorphism in a Korean population.
+<i>Psychiatr. Genet.</i>
+15
+145&#x2013;147. 10.1097/00041444-200506000-00012
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1097/00041444-200506000-00012</ArticleId><ArticleId IdType="pubmed">15900230</ArticleId></ArticleIdList></Reference><Reference><Citation>Han D. H., Kim J. H., Lee Y. S., Bae S. J., Bae S. J., Kim H. J., et al.  (2006). Influence of temperament and anxiety on athletic performance.
+<i>J. Sports Sci. Med.</i>
+5
+381&#x2013;389. </Citation><ArticleIdList><ArticleId IdType="pmc">PMC3842138</ArticleId><ArticleId IdType="pubmed">24353455</ArticleId></ArticleIdList></Reference><Reference><Citation>Hansenne M., Pinto E., Pitchot W., Reggers J., Scantumburlo G., Moor M., et al.  (2002). Further evidence on the relationship between dopamine and novelty seeking: a neuroendocrine study.
+<i>Pers. Individ. Diff.</i>
+33
+967&#x2013;977. 10.1016/s0306-4530(98)00021-3
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/s0306-4530(98)00021-3</ArticleId><ArticleId IdType="pubmed">9802122</ArticleId></ArticleIdList></Reference><Reference><Citation>Hasegawa H., Yazawa T., Yasumatsu M., Otokawa M., Aihara Y. (2000). Alteration in dopamine metabolism in the thermoregulatory center of exercising rats.
+<i>Neurosci. Lett.</i>
+289
+161&#x2013;164. 10.1016/s0304-3940(00)01276-3</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/s0304-3940(00)01276-3</ArticleId><ArticleId IdType="pubmed">10961654</ArticleId></ArticleIdList></Reference><Reference><Citation>Henderson G. C., Fattor J. A., Horning M. A., Faghihnia N., Johnson M. L., Mau T. L., et al.  (2007). Lipolysis and fatty acid metabolism in men and women during the postexercise recovery period.
+<i>J. Physiol.</i>
+584(Pt 3)
+963&#x2013;981. 10.1113/jphysiol.2007.137331
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1113/jphysiol.2007.137331</ArticleId><ArticleId IdType="pmc">PMC2277001</ArticleId><ArticleId IdType="pubmed">17855762</ArticleId></ArticleIdList></Reference><Reference><Citation>Kim S. J., Kim Y. S., Lee H. S., Kim S. Y., Kim C. H. (2006). An interaction between the serotonin transporter promoter region and dopamine transporter polymorphisms contributes to harm avoidance and reward dependence traits in normal healthy subjects.
+<i>J. Neural Transm. (Vienna)</i>
+113
+877&#x2013;886. 10.1007/s00702-006-0444-3
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1007/s00702-006-0444-3</ArticleId><ArticleId IdType="pubmed">16604301</ArticleId></ArticleIdList></Reference><Reference><Citation>Kjaer M. (1998). Adrenal medulla and exercise training.
+<i>Eur. J. Appl. Physiol. Occup. Physiol.</i>
+77
+195&#x2013;199. 10.1007/s004210050321
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1007/s004210050321</ArticleId><ArticleId IdType="pubmed">9535578</ArticleId></ArticleIdList></Reference><Reference><Citation>Kolb B., Whishaw I. Q. (2020). <i>An Introduction To Brain and Behavior</i>, 4th Edn. New York, NY: Worth Publishers.</Citation></Reference><Reference><Citation>Kopin I. J., White J. H., Bankiewicz K. (1988). A new approach to biochemical evaluation of brain dopamine metabolism.
+<i>Cell Mol. Neurobiol.</i>
+8
+171&#x2013;179. 10.1007/BF00711243
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1007/BF00711243</ArticleId><ArticleId IdType="pmc">PMC11567391</ArticleId><ArticleId IdType="pubmed">3044592</ArticleId></ArticleIdList></Reference><Reference><Citation>Kruk J., Kotarska K., Aboul-Enein B. H. (2020). Physical exercise and catecholamines response: benefits and health risk: possible mechanisms.
+<i>Free Radic. Res.</i>
+54
+105&#x2013;125. 10.1080/10715762.2020.1726343
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1080/10715762.2020.1726343</ArticleId><ArticleId IdType="pubmed">32020819</ArticleId></ArticleIdList></Reference><Reference><Citation>Kumar A., Rinwa P., Kaur G., Machawal L. (2013). Stress: neurobiology, consequences and management.
+<i>J. Pharm. Bioallied Sci.</i>
+5
+91&#x2013;97. 10.4103/0975-7406.111818
+</Citation><ArticleIdList><ArticleId IdType="doi">10.4103/0975-7406.111818</ArticleId><ArticleId IdType="pmc">PMC3697199</ArticleId><ArticleId IdType="pubmed">23833514</ArticleId></ArticleIdList></Reference><Reference><Citation>Kurita M., Nishino S., Numata Y., Okubo Y., Sato T. (2015). The noradrenaline metabolite MHPG is a candidate biomarker between the depressive, remission, and manic states in bipolar disorder I: two long-term naturalistic case reports.
+<i>Neuropsychiatr. Dis. Treat.</i>
+11
+353&#x2013;358. 10.2147/NDT.S74550
+</Citation><ArticleIdList><ArticleId IdType="doi">10.2147/NDT.S74550</ArticleId><ArticleId IdType="pmc">PMC4334324</ArticleId><ArticleId IdType="pubmed">25709459</ArticleId></ArticleIdList></Reference><Reference><Citation>Leger L. A., Lambert J. (1982). A maximal multistage 20-m shuttle run test to predict VO2 max.
+<i>Eur. J. Appl. Physiol. Occup. Physiol.</i>
+49
+1&#x2013;12. 10.1007/BF00428958
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1007/BF00428958</ArticleId><ArticleId IdType="pubmed">7201922</ArticleId></ArticleIdList></Reference><Reference><Citation>Leger L., Gadoury C. (1989). Validity of the 20 m shuttle run test with 1 min stages to predict VO2max in adults.
+<i>Can. J. Sport Sci.</i>
+14
+21&#x2013;26. </Citation><ArticleIdList><ArticleId IdType="pubmed">2924218</ArticleId></ArticleIdList></Reference><Reference><Citation>Li S., Demenescu L. R., Sweeney-Reed C. M., Krause A. L., Metzger C. D., Walter M. (2017). Novelty seeking and reward dependence-related large-scale brain networks functional connectivity variation during salience expectancy.
+<i>Hum. Brain Mapp.</i>
+38
+4064&#x2013;4077. 10.1002/hbm.23648
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1002/hbm.23648</ArticleId><ArticleId IdType="pmc">PMC6866853</ArticleId><ArticleId IdType="pubmed">28513104</ArticleId></ArticleIdList></Reference><Reference><Citation>Lombardo M. V., Ashwin E., Auyeung B., Chakrabarti B., Lai M. C., Taylor K., et al.  (2012). Fetal programming effects of testosterone on the reward system and behavioral approach tendencies in humans.
+<i>Biol. Psychiatry</i>
+72
+839&#x2013;847. 10.1016/j.biopsych.2012.05.027
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.biopsych.2012.05.027</ArticleId><ArticleId IdType="pmc">PMC3485553</ArticleId><ArticleId IdType="pubmed">22763187</ArticleId></ArticleIdList></Reference><Reference><Citation>M&#xe4;&#xe4;tt&#xe4;nen I., Jokela M., Hintsa T., Firtser S., K&#xe4;nene M., Jula A., et al.  (2013). Testosterone and temperament traits in men: longitudinal analysis.
+<i>Psychoneuroendocrinology</i>
+38
+2243&#x2013;2248. 10.1016/j.psyneuen.2013.04.009
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.psyneuen.2013.04.009</ArticleId><ArticleId IdType="pubmed">24034714</ArticleId></ArticleIdList></Reference><Reference><Citation>Maehr M. L., Nicholls J. G. (1980). &#x201c;Culture and achievement motivation: a second look,&#x201d; in <i>Studies in Cross-Cultural Psychology</i>, Vol. 2
+ed.
+Warren N. (London: Academic Press; ), 221&#x2013;267.</Citation></Reference><Reference><Citation>Maner J. K., Miller S. L., Schmidt N. B., Eckel L. A. (2008). Submitting to defeat: social anxiety, dominance threat, and decrements in testosterone.
+<i>Psychol. Sci.</i>
+19
+764&#x2013;768. 10.1111/j.1467-9280.2008.02154.x
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1111/j.1467-9280.2008.02154.x</ArticleId><ArticleId IdType="pmc">PMC2683350</ArticleId><ArticleId IdType="pubmed">18816282</ArticleId></ArticleIdList></Reference><Reference><Citation>Marcelis M., Suckling J., Hofman P., Woodruff P., Bullmore E., van Os J. (2006). Evidence that brain tissue volumes are associated with HVA reactivity to metabolic stress in schizophrenia.
+<i>Schizophr. Res.</i>
+86
+45&#x2013;53. 10.1016/j.schres.2006.05.001
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.schres.2006.05.001</ArticleId><ArticleId IdType="pubmed">16806836</ArticleId></ArticleIdList></Reference><Reference><Citation>McMorris T. (2016). Developing the catecholamines hypothesis for the acute exercise-cognition interaction in humans: lessons from animal studies.
+<i>Physiol. Behav.</i>
+165
+291&#x2013;299. 10.1016/j.physbeh.2016.08.011
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.physbeh.2016.08.011</ArticleId><ArticleId IdType="pubmed">27526999</ArticleId></ArticleIdList></Reference><Reference><Citation>Mehta P. H., Snyder N. A., Knight E. L., Lassetter B. (2015). Close versus decisive victory moderates the effect of testosterone change on competitive decisions and task enjoyment.
+<i>Adapt. Hum. Behav. Physiol.</i>
+1
+291&#x2013;311. 10.1007/s40750-014-0014-0</Citation><ArticleIdList><ArticleId IdType="doi">10.1007/s40750-014-0014-0</ArticleId></ArticleIdList></Reference><Reference><Citation>Metsios G. S., Flouris A. D., Koutedakis Y., Nevill A. (2008). Criterion-related validity and test-retest reliability of the 20m square shuttle test.
+<i>J. Sci. Med. Sport</i>
+11
+214&#x2013;217. 10.1016/j.jsams.2006.12.120
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.jsams.2006.12.120</ArticleId><ArticleId IdType="pubmed">17544842</ArticleId></ArticleIdList></Reference><Reference><Citation>Ong N. C. H., Chua J. (2020). Effects of psychological interventions on competitive anxiety in sport: a meta-analysis.
+<i>Psychol. Sport Exerc.</i>
+52:101836. 10.1016/j.psychsport.2020.101836</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.psychsport.2020.101836</ArticleId></ArticleIdList></Reference><Reference><Citation>Paradisis G. P., Zacharogiannis E., Mandila D., Smirtiotou A., Argeitaki P., Cooke C. B. (2014). Multi-stage 20-m shuttle run fitness test, maximal oxygen uptake and velocity at maximal oxygen uptake.
+<i>J. Hum. Kinet.</i>
+41
+81&#x2013;87. 10.2478/hukin-2014-0035
+</Citation><ArticleIdList><ArticleId IdType="doi">10.2478/hukin-2014-0035</ArticleId><ArticleId IdType="pmc">PMC4120467</ArticleId><ArticleId IdType="pubmed">25114734</ArticleId></ArticleIdList></Reference><Reference><Citation>Ratge D., Gehrke A., Melzner I., Wisser H. (1986). Free and conjugated catecholamines in human plasma during physical exercise.
+<i>Clin. Exp. Pharmacol. Physiol.</i>
+13
+543&#x2013;553. 10.1111/j.1440-1681.1986.tb00937.x
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1111/j.1440-1681.1986.tb00937.x</ArticleId><ArticleId IdType="pubmed">3791707</ArticleId></ArticleIdList></Reference><Reference><Citation>Reblin M., Uchino B. N. (2008). Social and emotional support and its implication for health.
+<i>Curr. Opin. Psychiatry</i>
+21
+201&#x2013;205. 10.1097/YCO.0b013e3282f3ad89
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1097/YCO.0b013e3282f3ad89</ArticleId><ArticleId IdType="pmc">PMC2729718</ArticleId><ArticleId IdType="pubmed">18332671</ArticleId></ArticleIdList></Reference><Reference><Citation>R&#xf3;zsa S., K&#xe1;llai J., Osv&#xe1;th A., B&#xe1;nki M. C. S. (2005). <i>Temperament and Character: Cloninger&#x2019;s Psychobiological Model.</i>
+Budapest: Medicina KRT.</Citation></Reference><Reference><Citation>R&#xf3;zsa S., Sz&#xe1;d&#xf3;czky E., F&#xfc;redi J. (2001). Beck depression questionnaire: a national adaptation.
+<i>Psychiatr. Hung.</i>
+16
+384&#x2013;402.</Citation></Reference><Reference><Citation>Salamone J. D., Correa M. (2012). The mysterious motivational functions of mesolimbic dopamine.
+<i>Neuron</i>
+76
+470&#x2013;485. 10.1016/j.neuron.2012.10.021
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.neuron.2012.10.021</ArticleId><ArticleId IdType="pmc">PMC4450094</ArticleId><ArticleId IdType="pubmed">23141060</ArticleId></ArticleIdList></Reference><Reference><Citation>Schmider E., Ziegler M., Danay E., Beyer L., B&#xfc;hner M. (2010). Is it really robust? Reinvestigating the robustness of ANOVA against violations of the normal distribution assumption.
+<i>Methodology</i>
+6
+147&#x2013;151. 10.1027/1614-2241/a000016</Citation><ArticleIdList><ArticleId IdType="doi">10.1027/1614-2241/a000016</ArticleId></ArticleIdList></Reference><Reference><Citation>Schonberg T., Daw N. D., Joel D., O&#x2019;Doherty J. P. (2007). Reinforcement learning signals in the human striatum distinguish learners from nonlearners during reward-based decision making.
+<i>J. Neurosci.</i>
+27
+12860&#x2013;12867. 10.1523/JNEUROSCI.2496-07.2007
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1523/JNEUROSCI.2496-07.2007</ArticleId><ArticleId IdType="pmc">PMC6673291</ArticleId><ArticleId IdType="pubmed">18032658</ArticleId></ArticleIdList></Reference><Reference><Citation>Schultheiss O. C. (2007). &#x201c;A biobehavioral model of implicit power motivation arousal, reward, and frustration,&#x201d; in <i>Social Neuroscience: Integrating Biological And Psychological Explanations Of Social Behavior</i>, eds
+Winkielman P., Harmon-Jones E. (New York, NY: Guilford; ), 176&#x2013;196.</Citation></Reference><Reference><Citation>Skuse D. H., Gallagher L. (2009). Dopaminergic-neuropeptide interactions in the social brain.
+<i>Trends Cogn. Sci.</i>
+13
+27&#x2013;35. 10.1016/j.tics.2008.09.007
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.tics.2008.09.007</ArticleId><ArticleId IdType="pubmed">19084465</ArticleId></ArticleIdList></Reference><Reference><Citation>Stauder A., Konkol&#xff;-Thege B. (2006). Characteristics of the hungarian version of the perceived stress scale (PSS).
+<i>Ment&#xe1;lhigi&#xe9;n&#xe9; Pszichoszomatika</i>
+7
+203&#x2013;216.</Citation></Reference><Reference><Citation>Stiger T. R., Kosinski A. S., Barnhart H. X., Kleinbaum D. G. (1998). Anova for repeated ordinal data with small sample size? a comparison of anova, manova, wls and gee methods by simulation.
+<i>Commun. Statist. Simul. Comput.</i>
+27
+357&#x2013;375. 10.1080/03610919808813485</Citation><ArticleIdList><ArticleId IdType="doi">10.1080/03610919808813485</ArticleId></ArticleIdList></Reference><Reference><Citation>Sus&#xe1;nszky &#xc9;, Konkol&#xff;-Thege B., Stauder A., Kopp M. (2006). Validation of the short (5-item) version of the WHO well-being scale based on a Hungarian representative health survey, (Hungarostudy 2002).
+<i>Ment&#xe1;lhigi&#xe9;n&#xe9; Pszichoszomatika</i>
+7
+247&#x2013;255.</Citation></Reference><Reference><Citation>Sutton J. R., Coleman M. J., Casey J., Lazarus L. (1973). Androgen responses during physical exercise.
+<i>Br. Med. J.</i>
+1
+520&#x2013;522. 10.1136/bmj.1.5852.520
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1136/bmj.1.5852.520</ArticleId><ArticleId IdType="pmc">PMC1588661</ArticleId><ArticleId IdType="pubmed">4692677</ArticleId></ArticleIdList></Reference><Reference><Citation>Svrakic D. M., Whitehead C., Przybeck T. R., Cloninger C. R. (1993). Differential diagnosis of personality disorders by the seven-factor model of temperament and character.
+<i>Arch. Gen. Psychiatry</i>
+50
+991&#x2013;999. 10.1001/archpsyc.1993.01820240075009
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1001/archpsyc.1993.01820240075009</ArticleId><ArticleId IdType="pubmed">8250685</ArticleId></ArticleIdList></Reference><Reference><Citation>Swift D. L., Johannsen N. M., Lavie C. J., Earnest C. P., Church T. S. (2014). The role of exercise and physical activity in weight loss and maintenance.
+<i>Prog. Cardiovasc. Dis.</i>
+56
+441&#x2013;447. 10.1016/j.pcad.2013.09.012
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.pcad.2013.09.012</ArticleId><ArticleId IdType="pmc">PMC3925973</ArticleId><ArticleId IdType="pubmed">24438736</ArticleId></ArticleIdList></Reference><Reference><Citation>Tanaka H., Cleroux J., de Champlain J., Ducharme J. R., Collu R. (1986). Persistent effects of a marathon run on the pituitary-testicular axis.
+<i>J. Endocrinol. Invest.</i>
+9
+97&#x2013;101. 10.1007/BF03348075
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1007/BF03348075</ArticleId><ArticleId IdType="pubmed">2940291</ArticleId></ArticleIdList></Reference><Reference><Citation>Topp C. W., Ostergaard S. D., Sondergaard S., Bech P. (2015). The WHO-5 Well-being index: a systematic review of the literature.
+<i>Psychother. Psychosom.</i>
+84
+167&#x2013;176. 10.1159/000376585
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1159/000376585</ArticleId><ArticleId IdType="pubmed">25831962</ArticleId></ArticleIdList></Reference><Reference><Citation>van der Meij L., Buunk A. P., Almela M., Salvador A. (2010). Testosterone responses to competition: the opponent&#x2019;s psychological state makes it challenging.
+<i>Biol. Psychol.</i>
+84
+330&#x2013;335. 10.1016/j.biopsycho.2010.03.017
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.biopsycho.2010.03.017</ArticleId><ArticleId IdType="pubmed">20359521</ArticleId></ArticleIdList></Reference><Reference><Citation>van Honk J., Schutter D. J., Hermans E. J., Putman P., Tuiten A., Koppeschaar H. (2004). Testosterone shifts the balance between sensitivity for punishment and reward in healthy young women.
+<i>Psychoneuroendocrinology</i>
+29
+937&#x2013;943. 10.1016/j.psyneuen.2003.08.007
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.psyneuen.2003.08.007</ArticleId><ArticleId IdType="pubmed">15177710</ArticleId></ArticleIdList></Reference><Reference><Citation>Varazzani C., San-Galli A., Gilardeau S., Bouret S. (2015). Noradrenaline and dopamine neurons in the reward/effort trade-off: a direct electrophysiological comparison in behaving monkeys.
+<i>J. Neurosci.</i>
+35
+7866&#x2013;7877. 10.1523/JNEUROSCI.0454-15.2015
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1523/JNEUROSCI.0454-15.2015</ArticleId><ArticleId IdType="pmc">PMC6795183</ArticleId><ArticleId IdType="pubmed">25995472</ArticleId></ArticleIdList></Reference><Reference><Citation>Welker K. M., Gruber J., Mehta P. H. (2015). A positive affective neuroendocrinology approach to reward and behavioral dysregulation.
+<i>Front. Psychiatry</i>
+6:93. 10.3389/fpsyt.2015.00093
+</Citation><ArticleIdList><ArticleId IdType="doi">10.3389/fpsyt.2015.00093</ArticleId><ArticleId IdType="pmc">PMC4489099</ArticleId><ArticleId IdType="pubmed">26191007</ArticleId></ArticleIdList></Reference><Reference><Citation>Wheeler G., Cumming D., Burnham R., Maclean I., Sloley B. D., Bhambhani Y., et al.  (1994). Testosterone, cortisol and catecholamine responses to exercise stress and autonomic dysreflexia in elite quadriplegic athletes.
+<i>Paraplegia</i>
+32
+292&#x2013;299. 10.1038/sc.1994.51
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1038/sc.1994.51</ArticleId><ArticleId IdType="pubmed">8058345</ArticleId></ArticleIdList></Reference><Reference><Citation>Wood R. I., Stanton S. J. (2012). Testosterone and sport: current perspectives.
+<i>Horm. Behav.</i>
+61
+147&#x2013;155. 10.1016/j.yhbeh.2011.09.010
+</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.yhbeh.2011.09.010</ArticleId><ArticleId IdType="pmc">PMC3264812</ArticleId><ArticleId IdType="pubmed">21983229</ArticleId></ArticleIdList></Reference><Reference><Citation>Zouhal H., Jacob C., Delamarche P., Gratas-Delamarche A. (2008). Catecholamines and the effects of exercise, training and gender.
+<i>Sports Med.</i>
+38
+401&#x2013;423. 10.2165/00007256-200838050-00004
+</Citation><ArticleIdList><ArticleId IdType="doi">10.2165/00007256-200838050-00004</ArticleId><ArticleId IdType="pubmed">18416594</ArticleId></ArticleIdList></Reference></ReferenceList></PubmedData></PubmedArticle></PubmedArticleSet>

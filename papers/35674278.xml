@@ -1,0 +1,284 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PubmedArticleSet PUBLIC "-//NLM//DTD PubMedArticle, 1st January 2025//EN" "https://dtd.nlm.nih.gov/ncbi/pubmed/out/pubmed_250101.dtd">
+<PubmedArticleSet>
+<PubmedArticle><MedlineCitation Status="MEDLINE" Owner="NLM" IndexingMethod="Automated"><PMID Version="1">35674278</PMID><DateCompleted><Year>2022</Year><Month>09</Month><Day>20</Day></DateCompleted><DateRevised><Year>2022</Year><Month>12</Month><Day>31</Day></DateRevised><Article PubModel="Print-Electronic"><Journal><ISSN IssnType="Electronic">1467-9450</ISSN><JournalIssue CitedMedium="Internet"><Volume>63</Volume><Issue>5</Issue><PubDate><Year>2022</Year><Month>Oct</Month></PubDate></JournalIssue><Title>Scandinavian journal of psychology</Title><ISOAbbreviation>Scand J Psychol</ISOAbbreviation></Journal><ArticleTitle>Brain network topology and personality traits: A source level magnetoencephalographic study.</ArticleTitle><Pagination><StartPage>495</StartPage><EndPage>503</EndPage><MedlinePgn>495-503</MedlinePgn></Pagination><ELocationID EIdType="doi" ValidYN="Y">10.1111/sjop.12835</ELocationID><Abstract><AbstractText>Personality neuroscience is focusing on the correlation between individual differences and the efficiency of large-scale networks from the perspective of the brain as an interconnected network. A suitable technique to explore this relationship is the magnetoencephalography (MEG), but not many MEG studies are aimed at investigating topological properties correlated to personality traits. By using MEG, the present study aims to evaluate how individual differences described in Cloninger's psychobiological model are correlated with specific cerebral structures. Fifty healthy individuals (20 males, 30 females, mean age: 27.4&#x2009;&#xb1;&#x2009;4.8&#x2009;years) underwent Temperament and Character Inventory examination and MEG recording during a resting state condition. High harm avoidance scores were associated with a reduced centrality of the left caudate nucleus and this negative correlation was maintained in females when we analyzed gender differences. Our data suggest that the caudate nucleus plays a key role in adaptive behavior and could be a critical node in insular salience network. The clear difference between males and females allows us to suggest that topological organization correlated to personality is highly dependent on gender. Our findings provide new insights to evaluate the mutual influences of topological and functional connectivity in neural communication efficiency and disruption as biomarkers of psychopathological traits.</AbstractText><CopyrightInformation>&#xa9; 2022 The Authors. Scandinavian Journal of Psychology published by Scandinavian Psychological Associations and John Wiley &amp; Sons Ltd.</CopyrightInformation></Abstract><AuthorList CompleteYN="Y"><Author ValidYN="Y" EqualContrib="Y"><LastName>Troisi Lopez</LastName><ForeName>Emahnuel</ForeName><Initials>E</Initials><Identifier Source="ORCID">0000-0002-0220-2672</Identifier><AffiliationInfo><Affiliation>Department of Motor Sciences and Wellness, University of Naples "Parthenope", Naples, Italy.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y" EqualContrib="Y"><LastName>Colonnello</LastName><ForeName>Valentina</ForeName><Initials>V</Initials><Identifier Source="ORCID">0000-0002-4204-7312</Identifier><AffiliationInfo><Affiliation>Department of Experimental, Diagnostic and Specialty Medicine, Alma Mater Studiorum, University of Bologna, Policlinico S. Orsola-Malpighi, Bologna, Italy.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Liparoti</LastName><ForeName>Marianna</ForeName><Initials>M</Initials><Identifier Source="ORCID">0000-0003-2192-6841</Identifier><AffiliationInfo><Affiliation>Department of Social and Developmental Psychology, Faculty of Medicine and Psychology, University of Roma "Sapienza", Rome, Italy.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Castaldi</LastName><ForeName>Mauro</ForeName><Initials>M</Initials><AffiliationInfo><Affiliation>Institute for Diagnosis and Cure Hermitage Capodimonte, Naples, Italy.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Alivernini</LastName><ForeName>Fabio</ForeName><Initials>F</Initials><Identifier Source="ORCID">0000-0002-8998-9374</Identifier><AffiliationInfo><Affiliation>Department of Social and Developmental Psychology, Faculty of Medicine and Psychology, University of Roma "Sapienza", Rome, Italy.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Russo</LastName><ForeName>Paolo Maria</ForeName><Initials>PM</Initials><Identifier Source="ORCID">0000-0002-0575-5360</Identifier><AffiliationInfo><Affiliation>Department of Experimental, Diagnostic and Specialty Medicine, Alma Mater Studiorum, University of Bologna, Policlinico S. Orsola-Malpighi, Bologna, Italy.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Sorrentino</LastName><ForeName>Giuseppe</ForeName><Initials>G</Initials><Identifier Source="ORCID">0000-0003-0800-2433</Identifier><AffiliationInfo><Affiliation>Department of Motor Sciences and Wellness, University of Naples "Parthenope", Naples, Italy.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Institute for Diagnosis and Cure Hermitage Capodimonte, Naples, Italy.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Lucidi</LastName><ForeName>Fabio</ForeName><Initials>F</Initials><Identifier Source="ORCID">0000-0003-2203-9566</Identifier><AffiliationInfo><Affiliation>Department of Social and Developmental Psychology, Faculty of Medicine and Psychology, University of Roma "Sapienza", Rome, Italy.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Mandolesi</LastName><ForeName>Laura</ForeName><Initials>L</Initials><Identifier Source="ORCID">0000-0002-3685-7554</Identifier><AffiliationInfo><Affiliation>Department of Humanities, University of Naples "Federico II", Naples, Italy.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Sorrentino</LastName><ForeName>Pierpaolo</ForeName><Initials>P</Initials><Identifier Source="ORCID">0000-0002-9556-9800</Identifier><AffiliationInfo><Affiliation>Institut de Neuroscience des System&#xe8;s, Aix-Marseille University, Marseille, France.</Affiliation></AffiliationInfo></Author></AuthorList><Language>eng</Language><GrantList CompleteYN="Y"><Grant><Agency>Department of Humanities, University of Naples "Federico II": Fondi ricerca dipartimentale 30% and 70%, 2020/2021 to LM</Agency><Country/></Grant></GrantList><PublicationTypeList><PublicationType UI="D016428">Journal Article</PublicationType></PublicationTypeList><ArticleDate DateType="Electronic"><Year>2022</Year><Month>06</Month><Day>08</Day></ArticleDate></Article><MedlineJournalInfo><Country>England</Country><MedlineTA>Scand J Psychol</MedlineTA><NlmUniqueID>0404510</NlmUniqueID><ISSNLinking>0036-5564</ISSNLinking></MedlineJournalInfo><CitationSubset>IM</CitationSubset><MeshHeadingList><MeshHeading><DescriptorName UI="D000328" MajorTopicYN="N">Adult</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D001921" MajorTopicYN="N">Brain</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D002605" MajorTopicYN="Y">Character</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D005260" MajorTopicYN="N">Female</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D006801" MajorTopicYN="N">Humans</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D015225" MajorTopicYN="Y">Magnetoencephalography</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D008297" MajorTopicYN="N">Male</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D010551" MajorTopicYN="N">Personality</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D010555" MajorTopicYN="N">Personality Inventory</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D013694" MajorTopicYN="N">Temperament</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D055815" MajorTopicYN="N">Young Adult</DescriptorName></MeshHeading></MeshHeadingList><KeywordList Owner="NOTNLM"><Keyword MajorTopicYN="N">Brain network</Keyword><Keyword MajorTopicYN="N">Cloninger</Keyword><Keyword MajorTopicYN="N">functional connectivity</Keyword><Keyword MajorTopicYN="N">magnetoencephalography</Keyword><Keyword MajorTopicYN="N">temperament and character inventory</Keyword></KeywordList><CoiStatement>The authors declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article. All authors designed the research. Emahnuel Troisi Lopez, Valentina Colonnello, and Marianna Liparoti performed the research. Emahnuel Troisi Lopez, Valentina Colonnello, Mauro Castaldi, Fabio Alivernini and Pierpaolo Sorrentino analyzed the data. Emahnuel Troisi Lopez, Valentina Colonnello, Fabio Alivernini, Paolo Maria Russo, Giuseppe Sorrrentino, Fabio Lucidi, Laura Mandolesi and Pierpaolo Sorrentino wrote the paper. All authors read, revised, and approved the final manuscript.</CoiStatement></MedlineCitation><PubmedData><History><PubMedPubDate PubStatus="revised"><Year>2022</Year><Month>4</Month><Day>8</Day></PubMedPubDate><PubMedPubDate PubStatus="received"><Year>2021</Year><Month>10</Month><Day>16</Day></PubMedPubDate><PubMedPubDate PubStatus="accepted"><Year>2022</Year><Month>5</Month><Day>4</Day></PubMedPubDate><PubMedPubDate PubStatus="pubmed"><Year>2022</Year><Month>6</Month><Day>9</Day><Hour>6</Hour><Minute>0</Minute></PubMedPubDate><PubMedPubDate PubStatus="medline"><Year>2022</Year><Month>9</Month><Day>21</Day><Hour>6</Hour><Minute>0</Minute></PubMedPubDate><PubMedPubDate PubStatus="entrez"><Year>2022</Year><Month>6</Month><Day>8</Day><Hour>7</Hour><Minute>22</Minute></PubMedPubDate><PubMedPubDate PubStatus="pmc-release"><Year>2022</Year><Month>12</Month><Day>28</Day></PubMedPubDate></History><PublicationStatus>ppublish</PublicationStatus><ArticleIdList><ArticleId IdType="pubmed">35674278</ArticleId><ArticleId IdType="pmc">PMC9796445</ArticleId><ArticleId IdType="doi">10.1111/sjop.12835</ArticleId></ArticleIdList><ReferenceList><Reference><Citation>Abram, S.V. &amp; DeYoung, C.G. (2017). Using personality neuroscience to study personality disorder. Personality Disorders, 8, 2&#x2013;13.</Citation><ArticleIdList><ArticleId IdType="pubmed">28045302</ArticleId></ArticleIdList></Reference><Reference><Citation>Baillet, S. (2017). Magnetoencephalography for brain electrophysiology and imaging. Nature Neuroscience, 20, 327&#x2013;339.</Citation><ArticleIdList><ArticleId IdType="pubmed">28230841</ArticleId></ArticleIdList></Reference><Reference><Citation>Barbati, G. , Porcaro, C. , Zappasodi, F. , Rossini, P.M. &amp; Tecchio, F. (2004). Optimization of an independent component analysis approach for artifact identification and removal in magnetoencephalographic signals. Clinical Neurophysiology, 115, 1220&#x2013;1232.</Citation><ArticleIdList><ArticleId IdType="pubmed">15066548</ArticleId></ArticleIdList></Reference><Reference><Citation>Baselice, F. , Sorriso, A. , Rucco, R. &amp; Sorrentino, P. (2019). Phase linearity measurement: A novel index for brain functional connectivity. IEEE Transactions on Medical Imaging, 38, 873&#x2013;882.</Citation><ArticleIdList><ArticleId IdType="pubmed">30403622</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Benningfield, M.M.
+, 
+Blackford, J.U.
+, 
+Ellsworth, M.E.
+, 
+Samanez&#x2010;Larkin, G.R.
+, 
+Martin, P.R.
+, 
+Cowan, R.L.
+
+<i>et&#xa0;al</i>. (2014). Caudate responses to reward anticipation associated with delay discounting behavior in healthy youth. Developmental Cognitive Neuroscience, 7, 43&#x2013;52.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC3932556</ArticleId><ArticleId IdType="pubmed">24309299</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Biederman, J.
+, 
+Hirshfeld&#x2010;Becker, D.R.
+, 
+Rosenbaum, J.F.
+, 
+H&#xe9;rot, C.
+, 
+Friedman, D.
+, 
+Snidman, N.
+
+<i>et&#xa0;al</i>. (2001). Further evidence of association between behavioral inhibition and social anxiety in children. American Journal of Psychiatry, 158, 1673&#x2013;1679.</Citation><ArticleIdList><ArticleId IdType="pubmed">11579001</ArticleId></ArticleIdList></Reference><Reference><Citation>Boersma, M. , Smit, D.J. , Boomsma, D.I. , De Geus, E.J. , Delemarre&#x2010;van de Waal, H.A. &amp; Stam, C.J. (2013). Growing trees in child brains: Graph theoretical analysis of electroencephalography&#x2010;derived minimum spanning tree in 5&#x2010;and 7&#x2010;year&#x2010;old children reflects brain maturation. Brain Connectivity, 3, 50&#x2013;60.</Citation><ArticleIdList><ArticleId IdType="pubmed">23106635</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Booth, T.
+, 
+M&#xf5;ttus, R.
+, 
+Corley, J.
+, 
+Gow, A.J.
+, 
+Henderson, R.D.
+, 
+Maniega, S.M.
+
+<i>et&#xa0;al</i>. (2014). Personality, health, and brain integrity: The Lothian birth cohort study 1936. Health Psychology, 33, 1477&#x2013;1486.</Citation><ArticleIdList><ArticleId IdType="pubmed">24245834</ArticleId></ArticleIdList></Reference><Reference><Citation>Bullmore, E. &amp; Sporns, O. (2009). Complex brain networks: Graph theoretical analysis of structural and functional systems. Nature Reviews Neurosciences, 10, 186&#x2013;198.</Citation><ArticleIdList><ArticleId IdType="pubmed">19190637</ArticleId></ArticleIdList></Reference><Reference><Citation>Chapman, B.P. , Duberstein, P.R. , S&#xf6;rensen, S. &amp; Lyness, J.M. (2007). Gender differences in five factor model personality traits in an elderly cohort. Personality and Individual Differences, 43, 1594&#x2013;1603.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC2031866</ArticleId><ArticleId IdType="pubmed">18836509</ArticleId></ArticleIdList></Reference><Reference><Citation>Cloninger, C. R. , Przybeck, T. R. , Svrakic, D. M. , &amp; Wetzel, R. D. (1994). The temperament and character inventory (TCI): A guide to its development and use. Center for the Psychobiology of Personality, Washington University, St. Louis, MI</Citation></Reference><Reference><Citation>Cloninger, C.R. , Svrakic, D.M. &amp; Przybeck, T.R. (1993). A psychobiological model of temperament and character. Archives of General Psychiatry, 50, 975&#x2013;990.</Citation><ArticleIdList><ArticleId IdType="pubmed">8250684</ArticleId></ArticleIdList></Reference><Reference><Citation>Cloninger, C.R. &amp; Zohar, A.H. (2011). Personality and the perception of health and happiness. Journal of Affective Disorders, 128, 24&#x2013;32.</Citation><ArticleIdList><ArticleId IdType="pubmed">20580435</ArticleId></ArticleIdList></Reference><Reference><Citation>Costa, P.T. , Terracciano, A. &amp; Crae, R.R. (2001). Gender differences in personality traits across cultures: Robust and surprising findings. Journal of Personality and Social Psychology, 81, 322&#x2013;331.</Citation><ArticleIdList><ArticleId IdType="pubmed">11519935</ArticleId></ArticleIdList></Reference><Reference><Citation>De Vico Fallani, F. , Latora, V. &amp; Chavez, M. (2017). A topological criterion for filtering information in complex brain networks. PLoS Computational Biology, 13, e1005305.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC5268647</ArticleId><ArticleId IdType="pubmed">28076353</ArticleId></ArticleIdList></Reference><Reference><Citation>Deckersbach, T. , Dougherty, D.D. &amp; Rauch, S.L. (2006). Functional imaging of mood and anxiety disorders. Journal of Neuroimaging, 16, 1&#x2013;10.</Citation><ArticleIdList><ArticleId IdType="pubmed">16483270</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Dedovic, K.
+, 
+Giebl, S.
+, 
+Duchesne, A.
+, 
+Lue, S.D.
+, 
+Andrews, J.
+, 
+Efanov, S.
+
+<i>et&#xa0;al</i>. (2016). Psychological, endocrine, and neural correlates of attentional bias in subclinical depression. Anxiety, Stress, and Coping, 29, 479&#x2013;496.</Citation><ArticleIdList><ArticleId IdType="pubmed">26419271</ArticleId></ArticleIdList></Reference><Reference><Citation>DeYoung, C.G. &amp; Gray, J.R. (2009). Personality neuroscience: Explaining individual differences in affect, behavior, and cognition. In Corr P.J. &amp; Matthews G. (Eds.), The Cambridge handbook of personality psychology (pp. 323&#x2013;346). Cambridge: Cambridge University Press.</Citation></Reference><Reference><Citation>DeYoung, C.G. , Hirsh, J.B. , Shane, M.S. , Papademetris, X. , Rajeevan, N. &amp; Gray, J.R. (2010). Testing predictions from personality neuroscience. Brain structure and the big five. Psychological Science, 21, 820&#x2013;828.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC3049165</ArticleId><ArticleId IdType="pubmed">20435951</ArticleId></ArticleIdList></Reference><Reference><Citation>Dimitriadis, S.I. , Antonakakis, M. , Simos, P. , Fletcher, J.M. &amp; Papanicolaou, A.C. (2017). Data&#x2010;driven topological filtering based on orthogonal minimal spanning trees: Application to multigroup magnetoencephalography resting&#x2010;state connectivity. Brain Connectivity, 7, 661&#x2013;670.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC6435350</ArticleId><ArticleId IdType="pubmed">28891322</ArticleId></ArticleIdList></Reference><Reference><Citation>Dimitriadis, S. I. , Salis, C. , Tarnanas, I. , &amp; Linden, D. E. (2017). Topological filtering of dynamic functional brain networks unfolds informative chronnectomics: A novel data&#x2010;driven thresholding scheme based on orthogonal minimal spanning trees (OMSTs). Frontiers in Neuroinformatics, 11, 28. 10.3389/fninf.2017.00028</Citation><ArticleIdList><ArticleId IdType="pmc">PMC5405139</ArticleId><ArticleId IdType="pubmed">28491032</ArticleId></ArticleIdList></Reference><Reference><Citation>Edmonds, G.W. , Jackson, J.J. , Fayard, J.V. &amp; Roberts, B.W. (2008). Is character fate, or is there hope to change my personality yet? Social and Personality Psychology Compass, 2, 399&#x2013;413.</Citation></Reference><Reference><Citation>Ernst, M. &amp; Fudge, J.L. (2009). A developmental neurobiological model of motivated behavior: Anatomy, connectivity and ontogeny of the triadic nodes. Neuroscience &amp; Biobehavioral Reviews, 33, 367&#x2013;382.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC2696617</ArticleId><ArticleId IdType="pubmed">19028521</ArticleId></ArticleIdList></Reference><Reference><Citation>Fraschini, M. , Demuru, M. , Crobe, A. , Marrosu, F. , Stam, C.J. &amp; Hillebrand, A. (2016). The effect of epoch length on estimated EEG functional connectivity and brain network organisation. Journal of Neural Engineering, 13, 36015. 10.1088/1741-2560/13/3/036015.</Citation><ArticleIdList><ArticleId IdType="doi">10.1088/1741-2560/13/3/036015</ArticleId><ArticleId IdType="pubmed">27137952</ArticleId></ArticleIdList></Reference><Reference><Citation>Freeman, L.C. (1977). A set of measures of centrality based on betweenness. Sociometry, 40, 35&#x2013;41.</Citation></Reference><Reference><Citation>
+
+Gogtay, N.
+, 
+Sporn, A.
+, 
+Clasen, L.S.
+, 
+Nugent, T.F., 3rd
+, 
+Greenstein, D.
+, 
+Nicolson, R.
+
+<i>et&#xa0;al</i>. (2004). Comparison of progressive cortical gray matter loss in childhood&#x2010;onset schizophrenia with that in childhood&#x2010;onset atypical psychoses. Archives of General Psychiatry, 61, 17&#x2013;22.</Citation><ArticleIdList><ArticleId IdType="pubmed">14706940</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Gong, G.
+, 
+He, Y.
+, 
+Concha, L.
+, 
+Lebel, C.
+, 
+Gross, D.W.
+, 
+Evans, A.C.
+
+<i>et&#xa0;al</i>. (2009). Mapping anatomical connectivity patterns of human cerebral cortex using in&#xa0;vivo diffusion tensor imaging tractography. Cerebral Cortex, 19, 524&#x2013;536.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC2722790</ArticleId><ArticleId IdType="pubmed">18567609</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Gross, J.
+, 
+Baillet, S.
+, 
+Barnes, G.R.
+, 
+Henson, R.N.
+, 
+Hillebrand, A.
+, 
+Jensen, O.
+
+<i>et&#xa0;al</i>. (2013). Good practice for conducting and reporting MEG research. NeuroImage, 65, 349&#x2013;363.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC3925794</ArticleId><ArticleId IdType="pubmed">23046981</ArticleId></ArticleIdList></Reference><Reference><Citation>H&#xe4;m&#xe4;l&#xe4;inen, M.S. (1992). Magnetoencephalography: A tool for functional brain imaging. Brain Topography, 5, 95&#x2013;102.</Citation><ArticleIdList><ArticleId IdType="pubmed">1489655</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Haruno, M.
+, 
+Kuroda, T.
+, 
+Doya, K.
+, 
+Toyama, K.
+, 
+Kimura, M.
+, 
+Samejima, K.
+
+<i>et&#xa0;al</i>. (2004). A neural correlate of reward&#x2010;based behavioral learning in caudate nucleus: A functional magnetic resonance imaging study of a stochastic decision task. Journal of Neuroscience, 24, 1660&#x2013;1665.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC6730455</ArticleId><ArticleId IdType="pubmed">14973239</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Hillebrand, A.
+, 
+Tewarie, P.
+, 
+van Dellen, E.
+, 
+Yu, M.
+, 
+Carbo, E.W.
+, 
+Douw, L.
+
+<i>et&#xa0;al</i>. (2016). Direction of information flow in large&#x2010;scale resting&#x2010;state networks is frequency&#x2010;dependent. Proceedings of the National Academy of Sciences of the United States of America, 113, 3867&#x2013;3872.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC4833227</ArticleId><ArticleId IdType="pubmed">27001844</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Ingalhalikar, M.
+, 
+Smith, A.
+, 
+Parker, D.
+, 
+Satterthwaite, T.D.
+, 
+Elliott, M.A.
+, 
+Ruparel, K.
+
+<i>et&#xa0;al</i>. (2014). Sex differences in the structural connectome of the human brain. Proceedings of the National Academy of Sciences of the United States of America, 111, 823&#x2013;828.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC3896179</ArticleId><ArticleId IdType="pubmed">24297904</ArticleId></ArticleIdList></Reference><Reference><Citation>James, L.M. , Engdahl, B.E. , Leuthold, A.C. , Krueger, R.F. &amp; Georgopoulos, A.P. (2015). Pathological personality traits modulate neural interactions. Experimental Brain Research, 233, 3543&#x2013;3552.</Citation><ArticleIdList><ArticleId IdType="pubmed">26319544</ArticleId></ArticleIdList></Reference><Reference><Citation>Kabbara, A. , Paban, V. , Weill, A. , Modolo, J. &amp; Hassan, M. (2020). Brain network dynamics correlate with personality traits. Brain Connectivity, 10, 108&#x2013;120.</Citation><ArticleIdList><ArticleId IdType="pubmed">32093482</ArticleId></ArticleIdList></Reference><Reference><Citation>Karvonen, J.T. , Veijola, J. , Kantoj&#xe4;rvi, L. , Miettunen, J. , Ekelund, J. , Lichtermann, D. , L&#xe4;ksy, K. , &amp; Joukamaa, M. (2006). Temperament profiles and somatization &#x2013; an epidemiological study of young adult people. Journal of Psychosomatic Research, 1(6), 841&#x2013;846. 10.1016/j.jpsychores.2006.06.014</Citation><ArticleIdList><ArticleId IdType="doi">10.1016/j.jpsychores.2006.06.014</ArticleId><ArticleId IdType="pubmed">17141675</ArticleId></ArticleIdList></Reference><Reference><Citation>Kruskal, J.B. (1956). On the shortest spanning subtree of a graph and the traveling salesman problem. Proceedings of the American Mathematical Society, 7, 48&#x2013;50.</Citation></Reference><Reference><Citation>Kumari, V. , Ffytche, D.H. , Williams, S.C. &amp; Gray, J.A. (2004). Personality predicts brain responses to cognitive demands. Journal of Neuroscience, 24, 10636&#x2013;10641.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC6730115</ArticleId><ArticleId IdType="pubmed">15564579</ArticleId></ArticleIdList></Reference><Reference><Citation>Lachaux, J.P. , Rodriguez, E. , Martinerie, J. &amp; Varela, F.J. (1999). Measuring phase synchrony in brain signals. Human Brain Mapping, 8(4), 194&#x2013;208.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC6873296</ArticleId><ArticleId IdType="pubmed">10619414</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Laricchiuta, D.
+, 
+Petrosini, L.
+, 
+Piras, F.
+, 
+Macci, E.
+, 
+Cutuli, D.
+, 
+Chiapponi, C.
+
+<i>et&#xa0;al</i>. (2014). Linking novelty seeking and harm avoidance personality traits to cerebellar volumes. Human Brain Mapping, 35, 285&#x2013;296.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC6869029</ArticleId><ArticleId IdType="pubmed">22965823</ArticleId></ArticleIdList></Reference><Reference><Citation>Leahy, R.M. , Mosher, J.C. , Spencer, M.E. , Huang, M.X. &amp; Lewine, J.D. (1998). A study of dipole localization accuracy for MEG and EEG using a human skull phantom. Electroencephalography and Clinical Neurophysiology, 107, 159&#x2013;173.</Citation><ArticleIdList><ArticleId IdType="pubmed">9751287</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Liparoti, M.
+, 
+Troisi Lopez, E.
+, 
+Sarno, L.
+, 
+Rucco, R.
+, 
+Minino, R.
+, 
+Pesoli, M.
+
+<i>et&#xa0;al</i>. (2021). Functional brain network topology across the menstrual cycle is estradiol dependent and correlates with individual well&#x2010;being. Journal of Neuroscience Research, 99(9), 2271&#x2013;2286.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC8453714</ArticleId><ArticleId IdType="pubmed">34110041</ArticleId></ArticleIdList></Reference><Reference><Citation>Markett, S. , Montag, C. , Melchers, M. , Weber, B. &amp; Reuter, M. (2016). Anxious personality and functional efficiency of the insular&#x2010;opercular network: A graph&#x2010;analytic approach to resting&#x2010;state fMRI. Cognitive, Affective, &amp; Behavioral Neuroscience, 16, 1039&#x2013;1049. 10.3758/s13415-016-0451-2.</Citation><ArticleIdList><ArticleId IdType="doi">10.3758/s13415-016-0451-2</ArticleId><ArticleId IdType="pubmed">27515174</ArticleId></ArticleIdList></Reference><Reference><Citation>Markett, S. , Montag, C. &amp; Reuter, M. (2018). Network Neuroscience and Personality. Personality Neuroscience, 1, e14. 10.1017/pen.2018.12.</Citation><ArticleIdList><ArticleId IdType="doi">10.1017/pen.2018.12</ArticleId><ArticleId IdType="pmc">PMC7219685</ArticleId><ArticleId IdType="pubmed">32435733</ArticleId></ArticleIdList></Reference><Reference><Citation>Mincic, A.M. (2015). Neuroanatomical correlates of negative emotionality&#x2010;related traits: A systematic review and meta&#x2010;analysis. Neuropsychologia, 77, 97&#x2013;118.</Citation><ArticleIdList><ArticleId IdType="pubmed">26265397</ArticleId></ArticleIdList></Reference><Reference><Citation>Mogg, K. &amp; Bradley, B.P. (1998). A cognitive&#x2010;motivational analysis of anxiety. Behaviour Research and Therapy, 36, 809&#x2013;848.</Citation><ArticleIdList><ArticleId IdType="pubmed">9701859</ArticleId></ArticleIdList></Reference><Reference><Citation>Muris, P. , Merckelbach, H. , Schmidt, H. , Gadet, B.B. &amp; Bogie, N. (2001). Anxiety and depression as correlates of self&#x2010;reported behavioural inhibition in normal adolescents. Behaviour Research and Therapy, 39, 1051&#x2013;1061.</Citation><ArticleIdList><ArticleId IdType="pubmed">11520011</ArticleId></ArticleIdList></Reference><Reference><Citation>Nostro, A.D. , M&#xfc;ller, V.I. , Reid, A.T. &amp; Eickhoff, S.B. (2017). Correlations between personality and brain structure: A crucial role of gender. Cerebral Cortex, 27, 3698&#x2013;3712.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC6059198</ArticleId><ArticleId IdType="pubmed">27390020</ArticleId></ArticleIdList></Reference><Reference><Citation>Nolte, G. (2003). The magnetic lead field theorem in the quasi&#x2010;static approximation and its use for magnetoencephalography forward calculation in realistic volume conductors. Physics in Medicine &amp; Biology, 48(22), 3637&#x2013;3652. 10.1088/0031-9155/48/22/002.</Citation><ArticleIdList><ArticleId IdType="doi">10.1088/0031-9155/48/22/002</ArticleId><ArticleId IdType="pubmed">14680264</ArticleId></ArticleIdList></Reference><Reference><Citation>Oostenveld, R. , Fries, P. , Maris, E. &amp; Schoffelen, J.M. (2011). FieldTrip: Open source software for advanced analysis of MEG, EEG, and invasive electrophysiological data. Computational Intelligence and Neuroscience, 2011, 156869. 10.1155/2011/156869.</Citation><ArticleIdList><ArticleId IdType="doi">10.1155/2011/156869</ArticleId><ArticleId IdType="pmc">PMC3021840</ArticleId><ArticleId IdType="pubmed">21253357</ArticleId></ArticleIdList></Reference><Reference><Citation>Petrosini, L. , Cutuli, D. , Picerni, E. &amp; Laricchiuta, D. (2017). Viewing the personality traits through a cerebellar lens: A focus on the constructs of novelty seeking, harm avoidance, and alexithymia. Cerebellum, 16, 178&#x2013;190.</Citation><ArticleIdList><ArticleId IdType="pubmed">26739351</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Picerni, E.
+, 
+Petrosini, L.
+, 
+Piras, F.
+, 
+Laricchiuta, D.
+, 
+Cutuli, D.
+, 
+Chiapponi, C.
+
+<i>et&#xa0;al</i>. (2013). New evidence for the cerebellar involvement in personality traits. Frontiers in Behavioral Neuroscience, 7, 133. 10.3389/fnbeh.2013.00133.</Citation><ArticleIdList><ArticleId IdType="doi">10.3389/fnbeh.2013.00133</ArticleId><ArticleId IdType="pmc">PMC3788336</ArticleId><ArticleId IdType="pubmed">24106465</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Pizzagalli, D.A.
+, 
+Holmes, A.J.
+, 
+Dillon, D.G.
+, 
+Goetz, E.L.
+, 
+Birk, J.L.
+, 
+Bogdan, R.
+
+<i>et&#xa0;al</i>. (2009). Reduced caudate and nucleus accumbens response to rewards in unmedicated individuals with major depressive disorder. American Journal of Psychiatry, 166, 702&#x2013;710.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC2735451</ArticleId><ArticleId IdType="pubmed">19411368</ArticleId></ArticleIdList></Reference><Reference><Citation>Prabhakaran, R. , Kraemer, D.J. &amp; Thompson&#x2010;Schill, S.L. (2011). Approach, avoidance, and inhibition: Personality traits predict cognitive control abilities. Personality and Individual Differences, 51, 439&#x2013;444.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC3134365</ArticleId><ArticleId IdType="pubmed">21765574</ArticleId></ArticleIdList></Reference><Reference><Citation>Riccelli, R. , Toschi, N. , Nigro, S. , Terracciano, A. &amp; Passamonti, L. (2017). Surface&#x2010;based morphometry reveals the neuroanatomical basis of the five&#x2010;factor model of personality. Social Cognitive and Affective Neuroscience, 12, 671&#x2013;684.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC5390726</ArticleId><ArticleId IdType="pubmed">28122961</ArticleId></ArticleIdList></Reference><Reference><Citation>Richards, H.J. , Benson, V. , Donnelly, N. &amp; Hadwin, J.A. (2014). Exploring the function of selective attention and hypervigilance for threat in anxiety. Clinical Psychology Review, 34, 1&#x2013;13.</Citation><ArticleIdList><ArticleId IdType="pubmed">24286750</ArticleId></ArticleIdList></Reference><Reference><Citation>Rucco, R. , Lardone, A. , Liparoti, M. , Lopez, E.T. , De Micco, R. , Tessitore, A. , Granata, C. , Mandolesi, L. , Sorrentino, G. , &amp; Sorrentino, P. (2021). Brain networks and cognitive impairment in Parkinson's disease. Brain Connectivity, 10.1089/brain.2020.0985. Advance online publication.</Citation><ArticleIdList><ArticleId IdType="doi">10.1089/brain.2020.0985</ArticleId><ArticleId IdType="pubmed">34269602</ArticleId></ArticleIdList></Reference><Reference><Citation>Sadasivan, P.K. &amp; Dutt, D.N. (1996). SVD based technique for noise reduction in electroencephalographic signals. Signal Processing, 55(2), 179&#x2013;189.</Citation></Reference><Reference><Citation>
+
+Sareen, J.
+, 
+Campbell, D.W.
+, 
+Leslie, W.D.
+, 
+Malisza, K.L.
+, 
+Stein, M.B.
+, 
+Paulus, M.P.
+
+<i>et&#xa0;al</i>. (2007). Striatal function in generalized social phobia: A functional magnetic resonance imaging study. Biological Psychiatry, 61, 396&#x2013;404.</Citation><ArticleIdList><ArticleId IdType="pubmed">17097072</ArticleId></ArticleIdList></Reference><Reference><Citation>Schmitt, D.P. , Realo, A. , Voracek, M. &amp; Allik, J. (2008). Why can't a man be more like a woman? Sex differences in big five personality traits across 55 cultures. Journal of Personality and Social Psychology, 94, 168&#x2013;182.</Citation><ArticleIdList><ArticleId IdType="pubmed">18179326</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Seeley, W.W.
+, 
+Menon, V.
+, 
+Schatzberg, A.F.
+, 
+Keller, J.
+, 
+Glover, G.H.
+, 
+Kenna, H.
+
+<i>et&#xa0;al</i>. (2007). Dissociable intrinsic connectivity networks for salience processing and executive control. Journal of Neuroscience, 27, 2349&#x2013;2356.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC2680293</ArticleId><ArticleId IdType="pubmed">17329432</ArticleId></ArticleIdList></Reference><Reference><Citation>Sim, M. , Kim, J.H. , Yim, S.J. , Cho, S.J. &amp; Kim, S.J. (2012). Increase in harm avoidance by genetic loading of schizophrenia. Comprehensive Psychiatry, 53, 372&#x2013;378.</Citation><ArticleIdList><ArticleId IdType="pubmed">21696715</ArticleId></ArticleIdList></Reference><Reference><Citation>Sorrentino, P. , Ambrosanio, M. , Rucco, R. &amp; Baselice, F. (2019). An extension of phase linearity measurement for revealing cross frequency coupling among brain areas. Journal of Neuroengineering and Rehabilitation, 16, 1&#x2013;6.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC6836318</ArticleId><ArticleId IdType="pubmed">31699104</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Sorrentino, P.
+, 
+Rucco, R.
+, 
+Baselice, F.
+, 
+De Micco, R.
+, 
+Tessitore, A.
+, 
+Hillebrand, A.
+
+<i>et&#xa0;al</i>. (2021a). Flexible brain dynamics underpins complex behaviours as observed in Parkinson's disease. Scientific Reports, 11, 1&#x2013;12.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC7892831</ArticleId><ArticleId IdType="pubmed">33602980</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Sorrentino, P.
+, 
+Seguin, C.
+, 
+Rucco, R.
+, 
+Liparoti, M.
+, 
+Troisi Lopez, E.
+, 
+Bonavita, S.
+
+<i>et&#xa0;al</i>. (2021b). The structural connectome constrains fast brain dynamics. eLife, 10, e67400. 10.7554/eLife.67400.</Citation><ArticleIdList><ArticleId IdType="doi">10.7554/eLife.67400</ArticleId><ArticleId IdType="pmc">PMC8294846</ArticleId><ArticleId IdType="pubmed">34240702</ArticleId></ArticleIdList></Reference><Reference><Citation>Specht, J. , Egloff, B. &amp; Schmukle, S.C. (2011). Stability and change of personality across the life course: The impact of age and major life events on mean&#x2010;level and rank&#x2010;order stability of the big five. Journal of Personality and Social Psychology, 101, 862&#x2013;882.</Citation><ArticleIdList><ArticleId IdType="pubmed">21859226</ArticleId></ArticleIdList></Reference><Reference><Citation>Sporns, O. , Tononi, G. &amp; K&#xf6;tter, R. (2005). The human connectome: A structural description of the human brain. PLoS Computational Biology, 1, e42. 10.1371/journal.pcbi.0010042.</Citation><ArticleIdList><ArticleId IdType="doi">10.1371/journal.pcbi.0010042</ArticleId><ArticleId IdType="pmc">PMC1239902</ArticleId><ArticleId IdType="pubmed">16201007</ArticleId></ArticleIdList></Reference><Reference><Citation>Stam, C.J. , Nolte, G. &amp; Daffertshofer, A. (2007). Phase lag index: Assessment of functional connectivity from multi&#x2010;channel EEG and MEG with diminished bias from common sources. Human Brain Mapping, 28, 1178&#x2013;1193.</Citation><ArticleIdList><ArticleId IdType="pmc">PMC6871367</ArticleId><ArticleId IdType="pubmed">17266107</ArticleId></ArticleIdList></Reference><Reference><Citation>Stam, C.J. , Tewarie, P. , Van Dellen, E. , van Straaten, E.C. , Hillebrand, A. &amp; Van Mieghem, P. (2014). The trees and the forest: Characterization of complex brain networks with minimum spanning trees. International Journal of Psychophysiology, 92, 129&#x2013;138.</Citation><ArticleIdList><ArticleId IdType="pubmed">24726900</ArticleId></ArticleIdList></Reference><Reference><Citation>Tewarie, P. , van Dellen, E. , Hillebrand, A. &amp; Stam, C.J. (2015). The minimum spanning tree: An unbiased method for brain network analysis. NeuroImage, 104, 177&#x2013;188.</Citation><ArticleIdList><ArticleId IdType="pubmed">25451472</ArticleId></ArticleIdList></Reference><Reference><Citation>Tricomi, E.M. , Delgado, M.R. &amp; Fiez, J.A. (2004). Modulation of caudate activity by action contingency. Neuron, 41, 281&#x2013;292.</Citation><ArticleIdList><ArticleId IdType="pubmed">14741108</ArticleId></ArticleIdList></Reference><Reference><Citation>van Veen, B.D. , van Drongelen, W. , Yuchtman, M. &amp; Suzuki, A. (1997). Localization of brain electrical activity via linearly constrained minimum variance spatial filtering. IEEE Transactions on Bio&#x2010;medical Engineering, 44, 867&#x2013;880. 10.1109/10.623056.</Citation><ArticleIdList><ArticleId IdType="doi">10.1109/10.623056</ArticleId><ArticleId IdType="pubmed">9282479</ArticleId></ArticleIdList></Reference><Reference><Citation>van Wijk, B.C. , Stam, C.J. &amp; Daffertshofer, A. (2010). Comparing brain networks of different size and connectivity density using graph theory. PLoS One, 5, e13701. 10.1371/journal.pone.0013701.</Citation><ArticleIdList><ArticleId IdType="doi">10.1371/journal.pone.0013701</ArticleId><ArticleId IdType="pmc">PMC2965659</ArticleId><ArticleId IdType="pubmed">21060892</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Wang, B.
+, 
+Zhan, Q.
+, 
+Yan, T.
+, 
+Imtiaz, S.
+, 
+Xiang, J.
+, 
+Niu, Y.
+
+<i>et&#xa0;al</i>. (2019). Hemisphere and gender differences in the Rich&#x2010;Club Organization of Structural Networks. Cerebral Cortex, 29, 4889&#x2013;4901.</Citation><ArticleIdList><ArticleId IdType="pubmed">30810159</ArticleId></ArticleIdList></Reference><Reference><Citation>Weinberg, R. &amp; Gould, D. (2015). Foundations of sport and exercise psychology. Human Kinetics: 6th ed.</Citation></Reference><Reference><Citation>Weiner, I.B. , Tennen, H.A. &amp; Suls, J.M. (2013). Personality and social psychology, handbook of psychology, 2nd edition. Hoboken, NJ: JohnWiley &amp; Sons.</Citation></Reference><Reference><Citation>Weisberg, Y.J. , Deyoung, C.G. &amp; Hirsh, J.B. (2011). Gender differences in personality across the ten aspects of the big five. Frontiers in Psychology, 2, 178. 10.3389/fpsyg.2011.00178.</Citation><ArticleIdList><ArticleId IdType="doi">10.3389/fpsyg.2011.00178</ArticleId><ArticleId IdType="pmc">PMC3149680</ArticleId><ArticleId IdType="pubmed">21866227</ArticleId></ArticleIdList></Reference><Reference><Citation>Westlye, L.T. , Bj&#xf8;rnebekk, A. , Grydeland, H. , Fjell, A.M. &amp; Walhovd, K.B. (2011). Linking an anxiety&#x2010;related personality trait to brain white matter microstructure: Diffusion tensor imaging and harm avoidance. Archives of General Psychiatry, 68, 369&#x2013;377.</Citation><ArticleIdList><ArticleId IdType="pubmed">21464361</ArticleId></ArticleIdList></Reference><Reference><Citation>Whiteside, S. P. , Port, J. D. , Deacon, B. J. , &amp; Abramowitz, J. S. (2006). A magnetic resonance spectroscopy investigation of obsessive&#x2013;compulsive disorder and anxiety. Psychiatry Research: Neuroimaging, 146(2), 137&#x2013;147.</Citation><ArticleIdList><ArticleId IdType="pubmed">16507346</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Yan, C.
+, 
+Gong, G.
+, 
+Wang, J.
+, 
+Wang, D.
+, 
+Liu, D.
+, 
+Zhu, C.
+
+<i>et&#xa0;al</i>. (2011). Sex&#x2010; and brain size&#x2010;related small&#x2010;world structural cortical networks in young adults: A DTI tractography study. Cerebral Cortex, 21, 449&#x2013;458.</Citation><ArticleIdList><ArticleId IdType="pubmed">20562318</ArticleId></ArticleIdList></Reference><Reference><Citation>Zaidi, Z.F. (2010). Gender differences in human brain: A review. The open anatomy journal, 2, 37&#x2013;55.</Citation></Reference></ReferenceList></PubmedData></PubmedArticle></PubmedArticleSet>

@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}Enneagram Personality Test{% endblock %}
+{% block content %}
+<div class="hero">
+  <h1>Know Your Type</h1>
+  <p class="lead">The Riso-Hudson Enneagram Type Indicator (RHETI) is the world's
+  most validated Enneagram personality test — 144 questions, 9 types, one result.</p>
+  <div class="hero-actions">
+    <a href="{{ url_for('auth.register') }}" class="btn btn-primary">Create Account &amp; Take Test</a>
+    <a href="{{ url_for('auth.login') }}" class="btn btn-secondary">Log In</a>
+  </div>
+  <p class="hint">Free to take. Results saved to your account.</p>
+</div>
+
+<section class="types-grid">
+  {% set types = [
+    (1, "The Reformer",    "Principled, purposeful, self-controlled"),
+    (2, "The Helper",      "Generous, caring, people-pleasing"),
+    (3, "The Achiever",    "Adaptable, excelling, driven"),
+    (4, "The Individualist","Expressive, dramatic, self-aware"),
+    (5, "The Investigator","Perceptive, innovative, private"),
+    (6, "The Loyalist",    "Engaging, responsible, anxious"),
+    (7, "The Enthusiast",  "Spontaneous, versatile, scattered"),
+    (8, "The Challenger",  "Decisive, willful, confrontational"),
+    (9, "The Peacemaker",  "Receptive, reassuring, complacent"),
+  ] %}
+  {% for num, name, desc in types %}
+  <a href="{{ url_for('test.types') }}#type-{{ num }}" class="type-card">
+    <span class="type-num">{{ num }}</span>
+    <strong>{{ name }}</strong>
+    <p>{{ desc }}</p>
+  </a>
+  {% endfor %}
+</section>
+
+<section class="learn-section">
+  <h2>Learn More</h2>
+  <div class="learn-grid">
+    <a class="learn-card" href="https://en.wikipedia.org/wiki/Enneagram_of_Personality" target="_blank" rel="noopener">
+      <span class="learn-icon">📖</span>
+      <div>
+        <strong>Enneagram of Personality</strong>
+        <p>Wikipedia overview of the model's history, structure, and the nine types.</p>
+      </div>
+    </a>
+    <a class="learn-card" href="https://en.wikipedia.org/wiki/Riso%E2%80%93Hudson_Enneagram_Type_Indicator" target="_blank" rel="noopener">
+      <span class="learn-icon">📋</span>
+      <div>
+        <strong>About the RHETI</strong>
+        <p>Wikipedia entry on this specific instrument — development, reliability, and validity research.</p>
+      </div>
+    </a>
+    <a class="learn-card" href="https://www.enneagraminstitute.com/" target="_blank" rel="noopener">
+      <span class="learn-icon">🏛️</span>
+      <div>
+        <strong>The Enneagram Institute</strong>
+        <p>Don Riso and Russ Hudson's organization — the source of the RHETI and extensive type research.</p>
+      </div>
+    </a>
+    <a class="learn-card" href="https://scholar.google.com/scholar?q=enneagram+personality+validity" target="_blank" rel="noopener">
+      <span class="learn-icon">🔬</span>
+      <div>
+        <strong>Academic Research</strong>
+        <p>Peer-reviewed studies on Enneagram validity, reliability, and correlations with other models.</p>
+      </div>
+    </a>
+  </div>
+</section>
+{% endblock %}

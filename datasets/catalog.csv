@@ -16,3 +16,5 @@ WEPSS,wepss.com,proprietary,,,https://www.wepss.com
 JobCannon psychometric dataset (enneagram.csv),GitHub PeterKolomiets,MIT (repo),4413,20 soru item-level + 9 tip skoru, locale/year,datasets/jobcannon-psychometric-dataset/enneagram.csv
 JobCannon full bundle (big5/mbti/dark_triad/eq/riasec),GitHub PeterKolomiets,MIT (repo),None,çok-enstrüman item-level CSV'ler,datasets/jobcannon-psychometric-dataset/
 PDB sociopsychometric (enneagram-big5 docs),GitHub Eric7829,MIT (repo),None,metinden Big5/MBTI/Enneagram okuma, docs+src,datasets/pdb-sociopsychometric/
+RHETI item bank (questions.csv),GitHub nthmost/rheti-python,MIT (repo),None,180+ RHETI soru + şık + tip değeri,datasets/rheti-python/questions.csv
+RHETI scorer (Python),GitHub nthmost/rheti-python,MIT (repo),None,scorer.py/differentiators.py,datasets/rheti-python/

@@ -1,0 +1,189 @@
+{% extends "base.html" %}
+{% block title %}Your Results — RHETI{% endblock %}
+{% block content %}
+
+{% set type_names = {
+  1: "The Reformer", 2: "The Helper", 3: "The Achiever",
+  4: "The Individualist", 5: "The Investigator", 6: "The Loyalist",
+  7: "The Enthusiast", 8: "The Challenger", 9: "The Peacemaker"
+} %}
+
+<div class="results-page">
+
+  {% if tied_types|length > 1 %}
+  <div class="tie-banner">
+    <h2>Two types tied in your scores</h2>
+    <p>
+      You scored equally on
+      {% for t in tied_types %}
+        <strong>Type {{ t }} ({{ tie_context[t].name }})</strong>{% if not loop.last %} and {% endif %}
+      {% endfor %}
+      — both at <strong>{{ ranking[0][1] }}</strong> points.
+      This often happens when two types share similar behaviors — the real distinction is in motivation and what happens under stress.
+    </p>
+    <p>
+      Read both profiles below and ask yourself: which <strong>stress description</strong> feels uncomfortably familiar?
+      That's usually the clearest signal.
+    </p>
+    <div class="tie-types">
+      {% for t in tied_types %}
+      <div class="tie-type-card {% if t == top_type %}tie-type-current{% endif %}">
+        <a href="{{ url_for('test.type_detail', type_num=t) }}" class="tie-type-heading">
+          Type {{ t }} — {{ tie_context[t].name }}
+        </a>
+        <p class="tie-center">{{ tie_context[t].center }}</p>
+        <div class="tie-arrows">
+          <span>Under stress → <a href="{{ url_for('test.type_detail', type_num=tie_context[t].stress_type) }}">Type {{ tie_context[t].stress_type }}: {{ tie_context[t].stress_name }}</a></span>
+          <span>In growth → <a href="{{ url_for('test.type_detail', type_num=tie_context[t].growth_type) }}">Type {{ tie_context[t].growth_type }}: {{ tie_context[t].growth_name }}</a></span>
+        </div>
+        {% if t != top_type %}
+        <form method="post" action="{{ url_for('test.claim_type', result_id=result.id, type_num=t) }}" style="margin-top:.75rem">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <button type="submit" class="btn btn-primary btn-sm">This is my type</button>
+        </form>
+        {% else %}
+        <p class="tie-current-label">← currently primary</p>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    <p class="tie-note">Results below show Type {{ top_type }} as primary — change this by adjusting your answers.</p>
+  </div>
+  {% endif %}
+
+  <div class="results-hero">
+    <p class="results-label">{% if tied_types|length > 1 %}Primary Type (tied){% else %}Your Dominant Type{% endif %}</p>
+    <h1>Type {{ top_type }} — {{ top_name }}</h1>
+    <p class="results-desc">{{ description }}</p>
+    <a href="{{ url_for('test.type_detail', type_num=top_type) }}" class="results-type-link">
+      Full type profile →
+    </a>
+  </div>
+
+  {% if wing_info %}
+  <div class="wing-result-card">
+    <div class="wing-result-header">
+      <div>
+        <p class="wing-result-label">Probable Wing</p>
+        <h2>{{ wing_code }} — {{ wing_info.name }}</h2>
+      </div>
+      <div class="wing-result-scores">
+        {% for t in adj_scores %}
+        <div class="wing-adj-score {% if t == wing_type %}wing-adj-winner{% endif %}">
+          <span class="wing-adj-label">w{{ t }}</span>
+          <span class="wing-adj-count">{{ adj_scores[t] }}</span>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    <p class="wing-result-summary">{{ wing_info.summary }}</p>
+    <div class="wing-result-emotion">
+      <h4>Your emotional pattern</h4>
+      <p>{{ wing_info.emotion }}</p>
+    </div>
+    <div class="wing-result-stress">
+      <h4>Under stress</h4>
+      <p>{{ wing_info.stress }}</p>
+    </div>
+    <div class="wing-result-footer">
+      <p class="wing-result-note">
+        This is inferred from your adjacent type scores. Read both
+        <a href="{{ url_for('test.type_detail', type_num=top_type) }}#{{ top_type }}w{{ adj_scores.keys()|list|first }}">{{ top_type }}w{{ adj_scores.keys()|list|first }}</a>
+        and
+        <a href="{{ url_for('test.type_detail', type_num=top_type) }}#{{ top_type }}w{{ adj_scores.keys()|list|last }}">{{ top_type }}w{{ adj_scores.keys()|list|last }}</a>
+        and see which feels more true — especially the emotional pattern and stress description.
+      </p>
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="scores-section">
+    <h2>All Type Scores</h2>
+    <div class="scores-list">
+      {% set max_score = ranking[0][1] %}
+      {% for type_num, count in ranking %}
+      <a href="{{ url_for('test.type_detail', type_num=type_num) }}"
+         class="score-row {% if type_num == top_type %}score-top{% endif %}">
+        <span class="score-type">
+          Type {{ type_num }} <span class="score-name">{{ type_names[type_num] }}</span>
+        </span>
+        <div class="score-bar-wrap">
+          <div class="score-bar" style="width: {{ (count / result.n_questions * 100) | round | int }}%"></div>
+        </div>
+        <span class="score-count">{{ count }}</span>
+      </a>
+      {% endfor %}
+    </div>
+    <p class="score-note">{{ result.n_questions }} questions answered &middot;
+      {{ result.completed_at.strftime('%B %d, %Y') }}</p>
+  </div>
+
+  {% if available_diffs %}
+  {% set type_diffs = available_diffs | rejectattr('is_wing') | list %}
+  {% set wing_diffs = available_diffs | selectattr('is_wing') | list %}
+  <div class="dig-deeper-section">
+    <h2>Motivation &amp; Stress</h2>
+    <p class="dig-deeper-intro">
+      Type scores reflect behavior — motivation and stress response are what truly distinguish types.
+      These short follow-ups each take about 2 minutes.
+    </p>
+
+    {% if type_diffs %}
+    <div class="dig-deeper-list">
+      {% for d in type_diffs %}
+      <a href="{{ url_for('test.differentiate', result_id=result.id, ta=d.type_a, tb=d.type_b) }}"
+         class="dig-deeper-card {% if d.gap == 0 %}dig-deeper-tie{% elif d.gap <= 4 %}dig-deeper-close{% endif %}">
+        <div class="dig-deeper-pair">
+          <span class="dig-pair-label">Type {{ d.type_a }}</span>
+          <span class="dig-pair-sep">vs</span>
+          <span class="dig-pair-label">Type {{ d.type_b }}</span>
+        </div>
+        <p class="dig-deeper-title">{{ d.title }}</p>
+        {% if d.gap == 0 %}
+        <span class="dig-gap-pill dig-gap-tie">tied</span>
+        {% elif d.gap <= 4 %}
+        <span class="dig-gap-pill dig-gap-close">{{ d.gap }} pt gap</span>
+        {% else %}
+        <span class="dig-gap-pill">{{ d.gap }} pt gap</span>
+        {% endif %}
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    {% if wing_diffs %}
+    <div class="dig-wing-section">
+      <h3 class="dig-wing-heading">Which Wing Are You?</h3>
+      <p class="dig-deeper-intro">Your two adjacent types scored close — these questions help identify whether you lean {{ wing_diffs[0].wing_code_other }} or {{ wing_diffs[0].wing_code_far }}.</p>
+      <div class="dig-deeper-list">
+        {% for d in wing_diffs %}
+        <a href="{{ url_for('test.differentiate', result_id=result.id, ta=d.type_a, tb=d.type_b) }}"
+           class="dig-deeper-card {% if d.gap <= 3 %}dig-deeper-close{% endif %}">
+          <div class="dig-deeper-pair">
+            <span class="dig-pair-label">{{ d.wing_code_other }}</span>
+            <span class="dig-pair-sep">influence?</span>
+          </div>
+          <p class="dig-deeper-title">{{ d.title }}</p>
+          {% if d.gap <= 3 %}
+          <span class="dig-gap-pill dig-gap-close">{{ d.gap }} pt gap</span>
+          {% else %}
+          <span class="dig-gap-pill">{{ d.gap }} pt gap</span>
+          {% endif %}
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  <div class="results-actions">
+    <a href="{{ url_for('test.review_result', result_id=result.id) }}" class="btn btn-primary">Review &amp; Adjust Answers</a>
+    <form method="post" action="{{ url_for('test.start') }}" style="display:inline">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <button type="submit" class="btn btn-secondary">Retake Test</button>
+    </form>
+    <a href="{{ url_for('auth.my_results') }}" class="btn btn-secondary">All My Results</a>
+  </div>
+</div>
+{% endblock %}
