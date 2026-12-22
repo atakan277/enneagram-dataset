@@ -13,3 +13,9 @@
 - com.techcare24.enneagram 2.3 (Java, jadx 6936 dosya, lokal)
 - com.mi.enneapppro 6.38 EnneaApp (React Native, jadx 15028 dosya, api.enneaapp.com)
 - apps/COMPARISON.md + her APK'da REPORT/endpoints/permissions/questions.json; push OK.
+
+## 2026-12-23 00:5x — Tur 2: OpenAlex OA PDF + ham veri genişletme
+- OpenAlex: 82 OA PDF indirildi (best_oa_location fallback; process timeout→manifest disk'ten rehydrate edildi, arka planda tamamlanıyor)
+- datasets: openpsychometrics BIG5 (19.720 satır) + 16PF (49.160 satır) raw CSV; catalog 22 satır
+- Semantic Scholar 429 rate-limit → atlandı
+- Skill open-dataset-harvest patch'lendi (OpenAlex pdf_url None pitfall, S2 429, manifest rehydrate)
