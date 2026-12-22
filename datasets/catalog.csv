@@ -13,3 +13,6 @@ Truity Enneagram,truity.com,proprietary,,,https://www.truity.com/test/enneagram-
 MyEnneagramTest,myenneagramtest.com,proprietary,,,https://www.myenneagramtest.com
 ENOKSİS (Eduen),enoksis.com,proprietary,,,https://enoksis.com
 WEPSS,wepss.com,proprietary,,,https://www.wepss.com
+JobCannon psychometric dataset (enneagram.csv),GitHub PeterKolomiets,MIT (repo),4413,20 soru item-level + 9 tip skoru, locale/year,datasets/jobcannon-psychometric-dataset/enneagram.csv
+JobCannon full bundle (big5/mbti/dark_triad/eq/riasec),GitHub PeterKolomiets,MIT (repo),None,çok-enstrüman item-level CSV'ler,datasets/jobcannon-psychometric-dataset/
+PDB sociopsychometric (enneagram-big5 docs),GitHub Eric7829,MIT (repo),None,metinden Big5/MBTI/Enneagram okuma, docs+src,datasets/pdb-sociopsychometric/
