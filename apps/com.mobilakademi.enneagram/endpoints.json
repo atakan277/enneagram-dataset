@@ -1,0 +1,13 @@
+{
+  "base_url": "https://3663247626.mehmetaca.com",
+  "endpoints": [
+    "https://3663247626.mehmetaca.com/EnneagramTest/StartUserTest",
+    "https://3663247626.mehmetaca.com/EnneagramTest/GetTestNextTipQuestion",
+    "https://3663247626.mehmetaca.com/EnneagramTest/GetTestNextSubTypeQuestion",
+    "https://3663247626.mehmetaca.com/EnneagramTest/GetTestTipKanatKarsilastirma",
+    "https://3663247626.mehmetaca.com/EnneagramTest/GetTestTipKarsilastirma",
+    "https://3663247626.mehmetaca.com/EnneagramInfo/GetTipList",
+    "https://3663247626.mehmetaca.com/App/GetAppConfiguration"
+  ],
+  "evidence": "strings libapp.so"
+}

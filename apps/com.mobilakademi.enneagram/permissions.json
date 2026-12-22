@@ -1,0 +1,17 @@
+{
+  "package": "com.mobilakademi.enneagram",
+  "version": "11.8.0",
+  "versionCode": 84,
+  "minSdk": 24,
+  "targetSdk": 36,
+  "permissions": [
+    "INTERNET",
+    "ACCESS_NETWORK_STATE",
+    "WRITE_EXTERNAL_STORAGE",
+    "READ_EXTERNAL_STORAGE",
+    "RECEIVE_BOOT_COMPLETED",
+    "WAKE_LOCK",
+    "POST_NOTIFICATIONS",
+    "com.android.vending.BILLING"
+  ]
+}

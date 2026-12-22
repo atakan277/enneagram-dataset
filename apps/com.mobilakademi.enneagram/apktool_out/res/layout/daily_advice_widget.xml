@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/daily_advice_widget_root" android:background="@drawable/daily_advice_widget_background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="end|center" android:id="@id/daily_advice_widget_watermark" android:layout_width="116.0dip" android:layout_height="116.0dip" android:src="@drawable/daily_advice_watermark" android:scaleType="fitCenter" android:contentDescription="@null" android:alpha="0.09" />
+    <ImageView android:layout_gravity="end|center|top" android:id="@id/daily_advice_widget_logo" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="12.0dip" android:src="@drawable/daily_advice_badge_logo" android:scaleType="fitCenter" android:contentDescription="@null" android:layout_marginEnd="12.0dip" />
+    <LinearLayout android:gravity="top" android:orientation="vertical" android:paddingLeft="22.0dip" android:paddingTop="18.0dip" android:paddingRight="22.0dip" android:paddingBottom="18.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ff121a21" android:id="@id/daily_advice_widget_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="365" android:maxLines="2" android:includeFontPadding="false" android:layout_marginEnd="34.0dip" />
+        <TextView android:textSize="17.0sp" android:textColor="#ff474044" android:id="@id/daily_advice_widget_content" android:layout_width="fill_parent" android:layout_height="0.0dip" android:text="Bugünün tavsiyesi hazırlanıyor." android:maxLines="6" android:includeFontPadding="false" android:layout_weight="1.0" android:lineSpacingExtra="3.0dip" />
+    </LinearLayout>
+</FrameLayout>
