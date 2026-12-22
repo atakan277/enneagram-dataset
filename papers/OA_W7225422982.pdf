@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark">
+<meta name="rynguard" content="check-1"><title>Security Check</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cstyle%3Epath{fill:%230a6b5e}@media(prefers-color-scheme:dark){path{fill:%234fc3b0}}%3C/style%3E%3Cpath d='M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.2 13.6-3.4-3.4 1.4-1.4 2 2 4.4-4.4 1.4 1.4-5.8 5.8Z'/%3E%3C/svg%3E">
+<style>:root{--bg:#fff;--ink:#15202b;--mute:#5d6976;--line:#e2e6eb;--acc:#0a6b5e}
+@media(prefers-color-scheme:dark){:root{--bg:#0f141a;--ink:#e8ecf1;--mute:#98a3af;--line:#27313c;--acc:#4fc3b0}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:31rem;margin:0 auto;padding:14vh 1.5rem 3rem}p{margin:0}
+@media(max-width:360px){main{padding-left:.6rem;padding-right:.6rem}}
+header{display:flex;align-items:center;gap:.5rem;font-weight:600}header svg{color:var(--acc)}
+.bar{height:2px;margin:1rem 0 2.2rem;background:var(--line);overflow:hidden}.bar i{display:block;width:0;height:100%;background:var(--acc)}
+.go .bar i{width:40%;animation:s 1.1s ease-in-out infinite}@keyframes s{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
+h1{margin:.1rem 0 1.6rem;font-size:clamp(1.6rem,6vw,2.2rem);line-height:1.2;font-weight:600;letter-spacing:-.015em;overflow-wrap:anywhere}
+#w{min-height:70px}#w iframe{display:block;width:100%;max-width:300px;height:70px;border:0;background:transparent;color-scheme:light dark}
+#m{min-height:1.55em;margin-top:.9rem;font-weight:500}.idle #k,.idle #w,.idle #m{display:none}
+button{display:none;margin-top:.8rem;padding:.55rem 1.1rem;font:inherit;font-weight:600;color:var(--bg);background:var(--ink);border:0;border-radius:6px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.n{margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){.go .bar i{animation:none;width:100%}}</style>
+</head><body class="idle"><main>
+<header><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.2 13.6-3.4-3.4 1.4-1.4 2 2 4.4-4.4 1.4 1.4-5.8 5.8Z"/></svg>RynGuard</header>
+<div class="bar"><i></i></div>
+<p id="k">Security check before opening</p>
+<h1 id="site">RynGuard Protection</h1>
+<div id="w"></div><p id="m" role="status"></p><button id="r" type="button">Try again</button>
+<noscript><p>This check needs JavaScript. Switch it on and reload this page.</p></noscript>
+<p class="n" id="n">RynGuard protects this website from malicious bots and harmful traffic. Visitors see this page for a quick check before the site opens, so there is nothing to do here on its own.</p>
+</main>
+<script>
+// rynguard - the check page of a protected site, served from the site itself. The check runs in a frame from the
+// verification page; this page only shows it, waits for the answer and opens the address the visitor asked for.
+(function(){
+  var F=["https://d8.rynguard.net"],q=location.search.slice(1),cut=q.indexOf('&u='),msg=document.getElementById('m'),btn=document.getElementById('r'),
+      box=document.getElementById('w'),site=location.hostname,done=false;
+  function fail(t){document.body.className='';msg.textContent=t;btn.style.display='inline-block'}
+  btn.onclick=function(){location.reload()};
+  // opened without a link from the site's own rule: the page stays as it is, a plain notice
+  if(cut<0||!/(^|&)i=[0-9a-f]{16}(&|$)/.test(q.slice(0,cut))||!/(^|&)g=[0-9a-f]{32}(&|$)/.test(q.slice(0,cut)))return;
+  document.getElementById('site').textContent=site;document.body.className='';
+  document.getElementById('n').textContent='This quick check keeps malicious bots and harmful traffic away from this website. It takes a few seconds and never asks for a password or payment details.';
+  // a browser that keeps coming back is not keeping the site's pass (cookies off): stop instead of going round in circles
+  var key='rynguard:'+site,now=Date.now(),seen=[];
+  try{seen=JSON.parse(sessionStorage.getItem(key)||'[]').filter(function(t){return now-t<120000})}catch(e){}
+  if(seen.length>=3){try{sessionStorage.removeItem(key)}catch(e){}
+    return fail('The check passed, but your browser was sent back here. If cookies are switched off, please switch them on and try again.')}
+  // the link names the address the visitor was on when the rule sent them here; this page may since have been moved to another
+  // name of the site or to https by the site's own redirects. The way back is made for where the visitor is now.
+  var head=q.slice(0,cut).split('&').filter(function(p){return p&&!/^(x|h)=/.test(p)}).join('&'),
+      link=head+'&x='+(location.protocol==='https:'?'on':'off')+'&h='+encodeURIComponent(location.host)+q.slice(cut);
+  function open(n){
+    if(n>=F.length)return fail('The check could not be loaded. Please check your connection and try again.');
+    var origin,f=document.createElement('iframe'),alive=false,t;
+    try{origin=new URL(F[n]).origin}catch(e){return open(n+1)}
+    function on(e){
+      if(done||e.origin!==origin||e.source!==f.contentWindow)return;
+      var d=e.data||{};
+      if(d.rynguard==='loaded'||d.rynguard==='ready'){alive=true}
+      else if(d.rynguard==='checked'){alive=true;document.body.className='go';msg.textContent='Verified. Opening '+site+' ...'}
+      else if(d.rynguard==='fail'){alive=true;fail('The check could not be completed'+(d.why?' ('+String(d.why).slice(0,200)+')':'')+'. Please try again.')}
+      else if(d.rynguard==='pass'){
+        var u=null;try{u=new URL(String(d.url))}catch(x){}
+        if(!u||u.hostname!==location.hostname||!/^https?:$/.test(u.protocol)||!/[?&]__fg=[0-9a-f]{24}$/.test(u.search))return fail('The check could not be completed. Please try again.');
+        done=true;seen.push(now);try{sessionStorage.setItem(key,JSON.stringify(seen))}catch(x){}
+        location.replace(u.href)}
+    }
+    addEventListener('message',on);
+    f.title='Security check';f.setAttribute('referrerpolicy','no-referrer');f.src=F[n].replace(/\/+$/,'')+'/frame.html?'+link;
+    box.textContent='';box.appendChild(f);
+    // no sign of life from this address within a few seconds: the next one, if there is one
+    t=setTimeout(function(){if(!alive&&!done){removeEventListener('message',on);open(n+1)}},8000);
+  }
+  open(0);
+})();
+</script>
+</body></html>
