@@ -1,0 +1,24 @@
+package com.facebook.ads.redexgen.X;
+
+/* JADX INFO: loaded from: assets/audience_network.dex */
+public class JF implements Runnable {
+    public final /* synthetic */ C0307Bw A00;
+    public final /* synthetic */ JM A01;
+
+    public JF(JM jm, C0307Bw c0307Bw) {
+        this.A01 = jm;
+        this.A00 = c0307Bw;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() throws Throwable {
+        if (L0.A02(this)) {
+            return;
+        }
+        try {
+            this.A01.A01.ACi(this.A00);
+        } catch (Throwable th) {
+            L0.A00(th, this);
+        }
+    }
+}

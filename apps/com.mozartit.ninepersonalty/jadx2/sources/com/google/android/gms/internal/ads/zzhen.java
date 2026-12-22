@@ -1,0 +1,20 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-ads-lite@@23.2.0 */
+/* JADX INFO: loaded from: classes2.dex */
+final class zzhen implements zzhdb {
+    @Override // com.google.android.gms.internal.ads.zzhdb
+    public final zzhde zza() {
+        throw null;
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzhdb
+    public final boolean zzb() {
+        throw null;
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzhdb
+    public final int zzc() {
+        throw null;
+    }
+}

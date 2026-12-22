@@ -1,0 +1,8 @@
+{
+  "base_url": "https://api.enneaapp.com/app/api/v1/products/client-payload",
+  "endpoints": [
+    "https://api.enneaapp.com/app/api/v1/products/client-payload",
+    "https://api.onesignal.com/"
+  ],
+  "evidence": "strings+jadx"
+}

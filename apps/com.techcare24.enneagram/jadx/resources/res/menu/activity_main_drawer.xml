@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <item
+            android:id="@+id/nav_test"
+            android:title="@string/personality_test"/>
+        <item
+            android:id="@+id/nav_enneagram_chars"
+            android:title="@string/enneagram_characters_types"/>
+        <item
+            android:id="@+id/nav_mbti_chars"
+            android:title="@string/mbti_characters_types"/>
+        <item
+            android:id="@+id/nav_share"
+            android:title="@string/share"/>
+        <item
+            android:id="@+id/nav_contact_with_us"
+            android:title="@string/contact_with_us"/>
+        <item
+            android:id="@+id/nav_rate_us"
+            android:title="@string/rate_the_app"/>
+    </group>
+</menu>

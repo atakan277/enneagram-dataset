@@ -1,0 +1,8 @@
+{
+  "base_url": "https://www.mobilab2.com/apps/html/promote_enneagram_c.html",
+  "endpoints": [
+    "https://www.mobilab2.com/apps/html/promote_enneagram_c.html",
+    "https://admob-gmats.uc.r.appspot.com/"
+  ],
+  "evidence": "strings+jadx"
+}

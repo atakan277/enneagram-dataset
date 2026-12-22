@@ -1,0 +1,23 @@
+package com.google.android.gms.internal.measurement;
+
+import com.mozartit.ninepersonalty.AllConstants;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-measurement-base@@20.1.2 */
+/* JADX INFO: loaded from: classes2.dex */
+public enum zznc {
+    INT(0),
+    LONG(0L),
+    FLOAT(Float.valueOf(0.0f)),
+    DOUBLE(Double.valueOf(AllConstants.default_current_player_level_progress)),
+    BOOLEAN(false),
+    STRING(""),
+    BYTE_STRING(zzjb.zzb),
+    ENUM(null),
+    MESSAGE(null);
+
+    private final Object zzk;
+
+    zznc(Object obj) {
+        this.zzk = obj;
+    }
+}

@@ -1,6 +1,4 @@
 {
-  "note": "Soru metinleri sunucuda (API); istemcide yok. Akış: StartUserTest → GetTestNextTipQuestion → UpdateTestTipQuestionAnswer → kanat/alt-tip karşılaştırma.",
-  "duration_min": "10-15",
-  "max_attempts": 2,
-  "evidence": "tr.json + libapp.so strings"
+  "note": "Soru metinleri: libapp.so/assets veya API (strings ile doğrula)",
+  "evidence": "strings"
 }

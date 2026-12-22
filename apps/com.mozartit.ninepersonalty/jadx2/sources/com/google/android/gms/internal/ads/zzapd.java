@@ -1,0 +1,46 @@
+package com.google.android.gms.internal.ads;
+
+import java.util.List;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-ads@@23.2.0 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class zzapd {
+    private final List zza;
+    private final zzafa[] zzb;
+
+    public zzapd(List list) {
+        this.zza = list;
+        this.zzb = new zzafa[list.size()];
+    }
+
+    public final void zza(long j, zzfu zzfuVar) {
+        zzadf.zza(j, zzfuVar, this.zzb);
+    }
+
+    public final void zzb(zzadx zzadxVar, zzapo zzapoVar) {
+        for (int i = 0; i < this.zzb.length; i++) {
+            zzapoVar.zzc();
+            zzafa zzafaVarZzw = zzadxVar.zzw(zzapoVar.zza(), 3);
+            zzan zzanVar = (zzan) this.zza.get(i);
+            String str = zzanVar.zzn;
+            boolean z = true;
+            if (!"application/cea-608".equals(str) && !"application/cea-708".equals(str)) {
+                z = false;
+            }
+            zzeq.zze(z, "Invalid closed caption MIME type provided: ".concat(String.valueOf(str)));
+            String strZzb = zzanVar.zzb;
+            if (strZzb == null) {
+                strZzb = zzapoVar.zzb();
+            }
+            zzal zzalVar = new zzal();
+            zzalVar.zzK(strZzb);
+            zzalVar.zzX(str);
+            zzalVar.zzZ(zzanVar.zzf);
+            zzalVar.zzO(zzanVar.zze);
+            zzalVar.zzw(zzanVar.zzF);
+            zzalVar.zzL(zzanVar.zzp);
+            zzafaVarZzw.zzl(zzalVar.zzad());
+            this.zzb[i] = zzafaVarZzw;
+        }
+    }
+}
