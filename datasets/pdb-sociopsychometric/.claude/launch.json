@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "panel",
+      "runtimeExecutable": ".venv/Scripts/python.exe",
+      "runtimeArgs": ["-m", "pdb_ingest", "panel", "--db", "data/pdb-top.duckdb", "--samples", "top", "top2", "--port", "8765"],
+      "port": 8765
+    },
+    {
+      "name": "panel-snapshot",
+      "runtimeExecutable": ".venv/Scripts/python.exe",
+      "runtimeArgs": ["-m", "pdb_ingest", "panel", "--db", "data/snap/pdb-top-snapshot.duckdb", "--samples", "top", "top2", "--port", "8765"],
+      "port": 8765
+    }
+  ]
+}

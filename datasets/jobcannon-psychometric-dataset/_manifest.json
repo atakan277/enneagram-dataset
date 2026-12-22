@@ -1,0 +1,96 @@
+{
+  "manifest": [
+    {
+      "type": "mbti",
+      "raw": 18495,
+      "kept": 17761,
+      "items": 60,
+      "cols": 70
+    },
+    {
+      "type": "career_match",
+      "raw": 8911,
+      "kept": 8445,
+      "items": 12,
+      "cols": 23
+    },
+    {
+      "type": "riasec",
+      "raw": 6188,
+      "kept": 5891,
+      "items": 60,
+      "cols": 71
+    },
+    {
+      "type": "disc",
+      "raw": 5760,
+      "kept": 5444,
+      "items": 12,
+      "cols": 21
+    },
+    {
+      "type": "enneagram",
+      "raw": 4803,
+      "kept": 4412,
+      "items": 36,
+      "cols": 50
+    },
+    {
+      "type": "big_five",
+      "raw": 4222,
+      "kept": 3997,
+      "items": 50,
+      "cols": 60
+    },
+    {
+      "type": "multiple_intelligences",
+      "raw": 4410,
+      "kept": 4161,
+      "items": 40,
+      "cols": 53
+    },
+    {
+      "type": "eq",
+      "raw": 3174,
+      "kept": 3100,
+      "items": 10,
+      "cols": 19
+    },
+    {
+      "type": "dark_triad",
+      "raw": 1272,
+      "kept": 1220,
+      "items": 18,
+      "cols": 26
+    }
+  ],
+  "totalKept": 54431,
+  "byLocaleTotal": {
+    "en": 33712,
+    "ja": 3359,
+    "ar": 2656,
+    "ko": 2075,
+    "fr": 944,
+    "unknown": 4607,
+    "es": 1471,
+    "id": 1225,
+    "pt": 739,
+    "ru": 870,
+    "th": 546,
+    "zh": 325,
+    "ua": 506,
+    "de": 212,
+    "he": 343,
+    "it": 255,
+    "tr": 187,
+    "pl": 103,
+    "vi": 93,
+    "nl": 34,
+    "uz": 14,
+    "hi": 23,
+    "sv": 56,
+    "fa": 55,
+    "kk": 10,
+    "nb": 11
+  }
+}
