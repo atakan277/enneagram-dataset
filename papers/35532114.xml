@@ -1,0 +1,1375 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PubmedArticleSet PUBLIC "-//NLM//DTD PubMedArticle, 1st January 2025//EN" "https://dtd.nlm.nih.gov/ncbi/pubmed/out/pubmed_250101.dtd">
+<PubmedArticleSet>
+<PubmedArticle><MedlineCitation Status="MEDLINE" Owner="NLM" IndexingMethod="Automated"><PMID Version="1">35532114</PMID><DateCompleted><Year>2022</Year><Month>08</Month><Day>02</Day></DateCompleted><DateRevised><Year>2025</Year><Month>07</Month><Day>28</Day></DateRevised><Article PubModel="Print"><Journal><ISSN IssnType="Electronic">1550-9397</ISSN><JournalIssue CitedMedium="Internet"><Volume>18</Volume><Issue>8</Issue><PubDate><Year>2022</Year><Month>Aug</Month><Day>01</Day></PubDate></JournalIssue><Title>Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine</Title><ISOAbbreviation>J Clin Sleep Med</ISOAbbreviation></Journal><ArticleTitle>Association of accelerometry-derived social jetlag and sleep with temperament in children less than 6 years of age.</ArticleTitle><Pagination><StartPage>1993</StartPage><EndPage>1999</EndPage><MedlinePgn>1993-1999</MedlinePgn></Pagination><ELocationID EIdType="doi" ValidYN="Y">10.5664/jcsm.10056</ELocationID><Abstract><AbstractText Label="STUDY OBJECTIVES">Social jetlag (SJL) measures the discrepancy between circadian and social clocks. Using accelerometry-derived data, our objective was to assess the prevalence of SJL in young healthy children and determine the association of SJL and sleep with temperament.</AbstractText><AbstractText Label="METHODS">Of 117 children participating in TARGet Kids!, a Canadian cohort of healthy preschool-aged children, 78 children (39 girls; 50%; mean age [SD]: 35.1 [20.5] months) were included. Sleep was measured objectively using accelerometry. Temperament dimensions (surgency, negative affectivity, and effortful control) were assessed with the very short forms of Rothbart's child and infant behavior questionnaires. We examined associations of SJL and sleep with temperament using multivariable linear regression models adjusted for sex, age, ethnicity, and preschool/daycare attendance.</AbstractText><AbstractText Label="RESULTS">20 out of 78 (25.6%) experienced SJL of greater than 30 minutes. SJL was greater in children who attended preschool/daycare compared with children who did not (26.3[18.8] minutes vs 17.6 [14.8] minutes; <i>P</i> &lt; .05). There was no evidence of an association between SJL and any temperament dimension. We found evidence of an association between increased sleep duration and increased negative affectivity scores (longer 24-hour sleep; &#x3b2;: 0.347; 95% confidence interval: 0.182, 0.512; <i>P</i> &lt; .0001; and longer nighttime sleep duration: &#x3b2;: 0.413; 95% confidence interval: 0.163, 0.663; <i>P</i> = .002).</AbstractText><AbstractText Label="CONCLUSIONS">In our cohort, 1 in 4 preschool-aged children experienced SJL. Increased sleep duration was associated with increased negative affect, which could have implications for children developing internalizing behavior such as depression or low self-esteem. We found that sleep duration, but not SJL, was associated with temperament and may impact daytime behavior of young children.</AbstractText><AbstractText Label="CITATION">Giannoumis M, Mok E, Borkhoff CM, et&#xa0;al. Association of accelerometry-derived social jetlag and sleep with temperament in children less than 6 years of age. <i>J Clin Sleep Med</i>. 2022;18(8):1993-1999.</AbstractText><CopyrightInformation>&#xa9; 2022 American Academy of Sleep Medicine.</CopyrightInformation></Abstract><AuthorList CompleteYN="Y"><Author ValidYN="Y"><LastName>Giannoumis</LastName><ForeName>Maria</ForeName><Initials>M</Initials><AffiliationInfo><Affiliation>McGill University Faculty of Medicine, Montreal, Canada.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Mok</LastName><ForeName>Elise</ForeName><Initials>E</Initials><AffiliationInfo><Affiliation>Research Institute, McGill University Health Centre, Montreal, Canada.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Borkhoff</LastName><ForeName>Cornelia M</ForeName><Initials>CM</Initials><AffiliationInfo><Affiliation>Division of Pediatric Medicine and the Pediatric Outcomes Research Team (PORT), The Hospital for Sick Children, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Child Health Evaluative Sciences, The Hospital for Sick Children Research Institute, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Institute of Health Policy, Management, and Evaluation, University of Toronto, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Women's College Research Institute, Women's College Hospital, Toronto, Canada.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Birken</LastName><ForeName>Catherine S</ForeName><Initials>CS</Initials><AffiliationInfo><Affiliation>Division of Pediatric Medicine and the Pediatric Outcomes Research Team (PORT), The Hospital for Sick Children, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Child Health Evaluative Sciences, The Hospital for Sick Children Research Institute, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Institute of Health Policy, Management, and Evaluation, University of Toronto, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Department of Pediatrics, Faculty of Medicine, University of Toronto, Toronto, Canada.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Maguire</LastName><ForeName>Jonathon</ForeName><Initials>J</Initials><AffiliationInfo><Affiliation>Division of Pediatric Medicine and the Pediatric Outcomes Research Team (PORT), The Hospital for Sick Children, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Child Health Evaluative Sciences, The Hospital for Sick Children Research Institute, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Institute of Health Policy, Management, and Evaluation, University of Toronto, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Department of Pediatrics, Faculty of Medicine, University of Toronto, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Applied Health Research Centre, Li Ka Shing Knowledge Institute, St. Michael's Hospital, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Department of Pediatrics, St. Michael's Hospital, Toronto, Canada.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Parkin</LastName><ForeName>Patricia C</ForeName><Initials>PC</Initials><AffiliationInfo><Affiliation>Division of Pediatric Medicine and the Pediatric Outcomes Research Team (PORT), The Hospital for Sick Children, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Child Health Evaluative Sciences, The Hospital for Sick Children Research Institute, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Institute of Health Policy, Management, and Evaluation, University of Toronto, Toronto, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Department of Pediatrics, Faculty of Medicine, University of Toronto, Toronto, Canada.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Li</LastName><ForeName>Patricia</ForeName><Initials>P</Initials><AffiliationInfo><Affiliation>Research Institute, McGill University Health Centre, Montreal, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Department of Pediatrics, Montreal Children's Hospital, McGill University Health Centre, Montreal, Canada.</Affiliation></AffiliationInfo></Author><Author ValidYN="Y"><LastName>Constantin</LastName><ForeName>Evelyn</ForeName><Initials>E</Initials><AffiliationInfo><Affiliation>Research Institute, McGill University Health Centre, Montreal, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Department of Pediatrics, Montreal Children's Hospital, McGill University Health Centre, Montreal, Canada.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Pediatric Sleep Medicine, Montreal Children's Hospital, McGill University Health Centre, Montreal, Canada.</Affiliation></AffiliationInfo></Author></AuthorList><Language>eng</Language><PublicationTypeList><PublicationType UI="D016428">Journal Article</PublicationType></PublicationTypeList></Article><MedlineJournalInfo><Country>Switzerland</Country><MedlineTA>J Clin Sleep Med</MedlineTA><NlmUniqueID>101231977</NlmUniqueID><ISSNLinking>1550-9389</ISSNLinking></MedlineJournalInfo><CitationSubset>IM</CitationSubset><MeshHeadingList><MeshHeading><DescriptorName UI="D061725" MajorTopicYN="N">Accelerometry</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D002170" MajorTopicYN="N" Type="Geographic">Canada</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D002648" MajorTopicYN="N">Child</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D002675" MajorTopicYN="N">Child, Preschool</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D002940" MajorTopicYN="N">Circadian Rhythm</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D005260" MajorTopicYN="N">Female</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D006801" MajorTopicYN="N">Humans</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D020179" MajorTopicYN="Y">Jet Lag Syndrome</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D012890" MajorTopicYN="N">Sleep</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D011795" MajorTopicYN="N">Surveys and Questionnaires</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D013694" MajorTopicYN="Y">Temperament</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI="D013997" MajorTopicYN="N">Time Factors</DescriptorName></MeshHeading></MeshHeadingList><KeywordList Owner="NOTNLM"><Keyword MajorTopicYN="N">sleep</Keyword><Keyword MajorTopicYN="N">social jetlag</Keyword><Keyword MajorTopicYN="N">temperament</Keyword></KeywordList><CoiStatement>The authors have reviewed and approved the submission of this manuscript. The authors report no conflicts of interest.</CoiStatement></MedlineCitation><PubmedData><History><PubMedPubDate PubStatus="pubmed"><Year>2022</Year><Month>5</Month><Day>10</Day><Hour>6</Hour><Minute>0</Minute></PubMedPubDate><PubMedPubDate PubStatus="medline"><Year>2022</Year><Month>8</Month><Day>3</Day><Hour>6</Hour><Minute>0</Minute></PubMedPubDate><PubMedPubDate PubStatus="entrez"><Year>2022</Year><Month>5</Month><Day>9</Day><Hour>7</Hour><Minute>53</Minute></PubMedPubDate><PubMedPubDate PubStatus="pmc-release"><Year>2023</Year><Month>8</Month><Day>1</Day></PubMedPubDate></History><PublicationStatus>ppublish</PublicationStatus><ArticleIdList><ArticleId IdType="pubmed">35532114</ArticleId><ArticleId IdType="pmc">PMC9340604</ArticleId><ArticleId IdType="doi">10.5664/jcsm.10056</ArticleId><ArticleId IdType="pii">jcsm.10056</ArticleId></ArticleIdList><ReferenceList><Reference><Citation>
+
+Chaput
+ 
+JP, 
+Gray
+ 
+CE, 
+Poitras
+ 
+VJ, et al
+. 
+Systematic review of the relationships between sleep duration and health indicators in school-aged children and youth
+. 
+
+<i>Appl Physiol Nutr Metab.</i>
+
+ 
+2016. 
+;
+41
+(
+6 Suppl 3
+):
+266
+&#x2013;
+282
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">27306433</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Bathory
+ 
+E, 
+Tomopoulos
+ 
+S
+. 
+Sleep regulation, physiology and development, sleep duration and patterns, and sleep hygiene in infants, toddlers, and preschool-age children
+. 
+
+<i>Curr Probl Pediatr Adolesc Health Care.</i>
+
+ 
+2017. 
+;
+47
+(
+2
+):
+29
+&#x2013;
+42
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">28117135</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Rana
+ 
+M, 
+Riffo Allende
+ 
+C, 
+Mesa Latorre
+ 
+T, 
+Rosso Astorga
+ 
+K, 
+Torres
+ 
+AR
+. 
+[Sleep in children: physiology and update of a literature review]
+. 
+
+<i>Medicina (B Aires).</i>
+
+ 
+2019. 
+;
+79
+(
+Suppl
+ 
+3
+):
+25
+&#x2013;
+28
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">31603839</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Chaput
+ 
+JP, 
+Gray
+ 
+CE, 
+Poitras
+ 
+VJ, et al
+. 
+Systematic review of the relationships between sleep duration and health indicators in the early years (0-4&#xa0;years)
+. 
+
+<i>BMC Public Health.</i>
+
+ 
+2017. 
+;
+17
+(
+Suppl
+ 
+5
+):
+855
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC5773910</ArticleId><ArticleId IdType="pubmed">29219078</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Gruber
+ 
+R, 
+Carrey
+ 
+N, 
+Weiss
+ 
+SK, et al
+. 
+Position statement on pediatric sleep for psychiatrists
+. 
+
+<i>J Can Acad Child Adolesc Psychiatry.</i>
+
+ 
+2014. 
+;
+23
+(
+3
+):
+174
+&#x2013;
+195
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC4197518</ArticleId><ArticleId IdType="pubmed">25320611</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Wittmann
+ 
+M, 
+Dinich
+ 
+J, 
+Merrow
+ 
+M, 
+Roenneberg
+ 
+T
+. 
+Social jetlag: misalignment of biological and social time
+. 
+
+<i>Chronobiol Int.</i>
+
+ 
+2006. 
+;
+23
+(
+1&#x2013;2
+):
+497
+&#x2013;
+509
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">16687322</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Jankowski
+ 
+KS
+. 
+Social jet lag: sleep-corrected formula
+. 
+
+<i>Chronobiol Int.</i>
+
+ 
+2017. 
+;
+34
+(
+4
+):
+531
+&#x2013;
+535
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">28318321</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Vetter
+ 
+C
+. 
+Circadian disruption: what do we actually mean?
+ 
+
+<i>Eur J Neurosci.</i>
+
+ 
+2020. 
+;
+51
+(
+1
+):
+531
+&#x2013;
+550
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC6504624</ArticleId><ArticleId IdType="pubmed">30402904</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Clara
+ 
+MI, 
+Allen Gomes
+ 
+A
+. 
+An epidemiological study of sleep-wake timings in school children from 4 to 11 years old: insights on the sleep phase shift and implications for the school starting times&#x2019; debate
+. 
+
+<i>Sleep Med.</i>
+
+ 
+2020. 
+;
+66
+:
+51
+&#x2013;
+60
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">31791001</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Doi
+ 
+Y, 
+Ishihara
+ 
+K, 
+Uchiyama
+ 
+M
+. 
+Associations of chronotype with social jetlag and behavioral problems in preschool children
+. 
+
+<i>Chronobiol Int.</i>
+
+ 
+2015. 
+;
+32
+(
+8
+):
+1101
+&#x2013;
+1108
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">26317786</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Lan
+ 
+QY, 
+Chan
+ 
+KC, 
+Yu
+ 
+KN, et al
+. 
+Sleep duration in preschool children and impact of screen time
+. 
+
+<i>Sleep Med.</i>
+
+ 
+2020. 
+;
+76
+:
+48
+&#x2013;
+54
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">33091726</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Muller
+ 
+D, 
+Paine
+ 
+SJ, 
+Wu
+ 
+LJ, 
+Signal
+ 
+TL
+. 
+Sleep timing and sleep problems of preschoolers in Aotearoa/New Zealand: relationships with ethnicity and socioeconomic position
+. 
+
+<i>Sleep Med.</i>
+
+ 
+2020. 
+;
+76
+:
+1
+&#x2013;
+9
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">33045485</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Randler
+ 
+C, 
+Fontius
+ 
+I, 
+Vollmer
+ 
+C
+. 
+Delayed weekend sleep pattern in German infants and children aged 0&#x2013;6 years
+. 
+
+<i>Biol Rhythm Res.</i>
+
+ 
+2012. 
+;
+43
+(
+3
+):
+225
+&#x2013;
+234
+.
+</Citation></Reference><Reference><Citation>
+
+Randler
+ 
+C, 
+Vollmer
+ 
+C, 
+Kalb
+ 
+N, 
+Itzek-Greulich
+ 
+H
+. 
+Breakpoints of time in bed, midpoint of sleep, and social jetlag from infancy to early adulthood
+. 
+
+<i>Sleep Med.</i>
+
+ 
+2019. 
+;
+57
+:
+80
+&#x2013;
+86
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">30921684</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Acebo
+ 
+C, 
+Sadeh
+ 
+A, 
+Seifer
+ 
+R, 
+Tzischinsky
+ 
+O, 
+Hafer
+ 
+A, 
+Carskadon
+ 
+MA
+. 
+Sleep/wake patterns derived from activity monitoring and maternal report for healthy 1- to 5-year-old children
+. 
+
+<i>Sleep.</i>
+
+ 
+2005. 
+;
+28
+(
+12
+):
+1568
+&#x2013;
+1577
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">16408417</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Carissimi
+ 
+A, 
+Dresch
+ 
+F, 
+Martins
+ 
+AC, et al
+. 
+The influence of school time on sleep patterns of children and adolescents
+. 
+
+<i>Sleep Med.</i>
+
+ 
+2016. 
+;
+19
+:
+33
+&#x2013;
+39
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">27198945</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Cespedes Feliciano
+ 
+EM, 
+Rifas-Shiman
+ 
+SL, 
+Quante
+ 
+M, 
+Redline
+ 
+S, 
+Oken
+ 
+E, 
+Taveras
+ 
+EM
+. 
+Chronotype, social jet lag, and cardiometabolic risk factors in early adolescence
+. 
+
+<i>JAMA Pediatr.</i>
+
+ 
+2019. 
+;
+173
+(
+11
+):
+1049
+&#x2013;
+1057
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC6749538</ArticleId><ArticleId IdType="pubmed">31524936</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Stoner
+ 
+L, 
+Castro
+ 
+N, 
+Signal
+ 
+L, et al
+. 
+Sleep and adiposity in preadolescent children: the importance of social jetlag
+. 
+
+<i>Child Obes.</i>
+
+ 
+2018. 
+;
+14
+(
+3
+):
+158
+&#x2013;
+164
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">29298086</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Koopman
+ 
+ADM, 
+Rauh
+ 
+SP, 
+van&#x2019;t Riet
+ 
+E, et al
+. 
+The association between social jetlag, the metabolic syndrome, and type 2 diabetes mellitus in the general population: the New Hoorn Study
+. 
+
+<i>J Biol Rhythms.</i>
+
+ 
+2017. 
+;
+32
+(
+4
+):
+359
+&#x2013;
+368
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC5564947</ArticleId><ArticleId IdType="pubmed">28631524</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Parsons
+ 
+MJ, 
+Moffitt
+ 
+TE, 
+Gregory
+ 
+AM, et al
+. 
+Social jetlag, obesity and metabolic disorder: investigation in a cohort study
+. 
+
+<i>Int J Obesity.</i>
+
+ 
+2015. 
+;
+39
+(
+5
+):
+842
+&#x2013;
+848
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC4422765</ArticleId><ArticleId IdType="pubmed">25601363</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Adan
+ 
+A, 
+Archer
+ 
+SN, 
+Hidalgo
+ 
+MP, 
+Di Milia
+ 
+L, 
+Natale
+ 
+V, 
+Randler
+ 
+C
+. 
+Circadian typology: a comprehensive review
+. 
+
+<i>Chronobiol Int.</i>
+
+ 
+2012. 
+;
+29
+(
+9
+):
+1153
+&#x2013;
+1175
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">23004349</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Schlarb
+ 
+AA, 
+Sopp
+ 
+R, 
+Ambiel
+ 
+D, 
+Gr&#xfc;nwald
+ 
+J
+. 
+Chronotype-related differences in childhood and adolescent aggression and antisocial behavior&#x2014;a review of the literature
+. 
+
+<i>Chronobiol Int.</i>
+
+ 
+2014. 
+;
+31
+(
+1
+):
+1
+&#x2013;
+16
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">24147657</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Jafar
+ 
+NK, 
+Tham
+ 
+EK, 
+Eng
+ 
+DZ, et al. 
+; 
+Gusto Study Group
+. 
+The association between chronotype and sleep problems in preschool children
+. 
+
+<i>Sleep Med.</i>
+
+ 
+2017. 
+;
+30
+:
+240
+&#x2013;
+244
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">28215256</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Larcher
+ 
+S, 
+Gauchez
+ 
+AS, 
+Lablanche
+ 
+S, 
+P&#xe9;pin
+ 
+JL, 
+Benhamou
+ 
+PY, 
+Borel
+ 
+AL
+. 
+Impact of sleep behavior on glycemic control in type 1 diabetes: the role of social jetlag
+. 
+
+<i>Eur J Endocrinol.</i>
+
+ 
+2016. 
+;
+175
+(
+5
+):
+411
+&#x2013;
+419
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">27530460</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Malone
+ 
+SK, 
+Zemel
+ 
+B, 
+Compher
+ 
+C, et al
+. 
+Social jet lag, chronotype and body mass index in 14-17-year-old adolescents
+. 
+
+<i>Chronobiol Int.</i>
+
+ 
+2016. 
+;
+33
+(
+9
+):
+1255
+&#x2013;
+1266
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC5303560</ArticleId><ArticleId IdType="pubmed">27715325</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Wong
+ 
+PM, 
+Hasler
+ 
+BP, 
+Kamarck
+ 
+TW, 
+Muldoon
+ 
+MF, 
+Manuck
+ 
+SB
+. 
+Social jetlag, chronotype, and cardiometabolic risk
+. 
+
+<i>J Clin Endocrinol Metab.</i>
+
+ 
+2015. 
+;
+100
+(
+12
+):
+4612
+&#x2013;
+4620
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC4667156</ArticleId><ArticleId IdType="pubmed">26580236</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Komada
+ 
+Y, 
+Breugelmans
+ 
+R, 
+Drake
+ 
+CL, et al
+. 
+Social jetlag affects subjective daytime sleepiness in school-aged children and adolescents: a study using the Japanese version of the Pediatric Daytime Sleepiness Scale (PDSS-J)
+. 
+
+<i>Chronobiol Int.</i>
+
+ 
+2016. 
+;
+33
+(
+10
+):
+1311
+&#x2013;
+1319
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">27715324</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Rothbart
+ 
+MK, 
+Ahadi
+ 
+SA, 
+Hershey
+ 
+KL, 
+Fisher
+ 
+P
+. 
+Investigations of temperament at three to seven years: the Children&#x2019;s Behavior Questionnaire
+. 
+
+<i>Child Dev.</i>
+
+ 
+2001. 
+;
+72
+(
+5
+):
+1394
+&#x2013;
+1408
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">11699677</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Rothbart
+ 
+MK
+. 
+
+<i>Becoming Who We Are: Temperament and Personality in Development.</i>
+
+ 
+New York: 
+; 
+Guilford Press; 
+; 
+2011. 
+.
+</Citation></Reference><Reference><Citation>
+
+Putnam
+ 
+SP, 
+Rothbart
+ 
+MK
+. 
+Development of short and very short forms of the Children&#x2019;s Behavior Questionnaire
+. 
+
+<i>J Pers Assess.</i>
+
+ 
+2006. 
+;
+87
+(
+1
+):
+102
+&#x2013;
+112
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">16856791</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Putnam
+ 
+SP, 
+Helbig
+ 
+AL, 
+Gartstein
+ 
+MA, 
+Rothbart
+ 
+MK, 
+Leerkes
+ 
+E
+. 
+Development and assessment of short and very short forms of the Infant Behavior Questionnaire-revised
+. 
+
+<i>J Pers Assess.</i>
+
+ 
+2014. 
+;
+96
+(
+4
+):
+445
+&#x2013;
+458
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">24206185</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Putnam
+ 
+SP, 
+Gartstein
+ 
+MA, 
+Rothbart
+ 
+MK
+. 
+Measurement of fine-grained aspects of toddler temperament: the early childhood behavior questionnaire
+. 
+
+<i>Infant Behav Dev.</i>
+
+ 
+2006. 
+;
+29
+(
+3
+):
+386
+&#x2013;
+401
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC4334385</ArticleId><ArticleId IdType="pubmed">17138293</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Roberts
+ 
+RE, 
+Duong
+ 
+HT
+. 
+Is there an association between short sleep duration and adolescent anxiety disorders?
+ 
+
+<i>Sleep Med.</i>
+
+ 
+2017. 
+;
+30
+:
+82
+&#x2013;
+87
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">28215269</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Vriend
+ 
+JL, 
+Davidson
+ 
+FD, 
+Corkum
+ 
+PV, 
+Rusak
+ 
+B, 
+Chambers
+ 
+CT, 
+McLaughlin
+ 
+EN
+. 
+Manipulating sleep duration alters emotional functioning and cognitive performance in children
+. 
+
+<i>J Pediatr Psychol.</i>
+
+ 
+2013. 
+;
+38
+(
+10
+):
+1058
+&#x2013;
+1069
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">23720415</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Carsley
+ 
+S, 
+Borkhoff
+ 
+CM, 
+Maguire
+ 
+JL, et al. 
+; 
+TARGet Kids! Collaboration
+. 
+Cohort profile: The Applied Research Group for Kids (TARGet Kids!)
+. 
+
+<i>Int J Epidemiol.</i>
+
+ 
+2015. 
+;
+44
+(
+3
+):
+776
+&#x2013;
+788
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC4521122</ArticleId><ArticleId IdType="pubmed">24982016</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Paruthi
+ 
+S, 
+Brooks
+ 
+LJ, 
+D&#x2019;Ambrosio
+ 
+C, et al
+. 
+Recommended amount of sleep for pediatric populations: a consensus statement of the American Academy of Sleep Medicine
+. 
+
+<i>J Clin Sleep Med.</i>
+
+ 
+2016. 
+;
+12
+(
+6
+):
+785
+&#x2013;
+786
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC4877308</ArticleId><ArticleId IdType="pubmed">27250809</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Acebo
+ 
+C, 
+Sadeh
+ 
+A, 
+Seifer
+ 
+R, et al
+. 
+Estimating sleep patterns with activity monitoring in children and adolescents: how many nights are necessary for reliable measures?
+ 
+
+<i>Sleep.</i>
+
+ 
+1999. 
+;
+22
+(
+1
+):
+95
+&#x2013;
+103
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">9989370</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Lam
+ 
+JC, 
+Mahone
+ 
+EM, 
+Mason
+ 
+TB, 
+Scharf
+ 
+SM
+. 
+Defining the roles of actigraphy and parent logs for assessing sleep variables in preschool children
+. 
+
+<i>Behav Sleep Med.</i>
+
+ 
+2011. 
+;
+9
+(
+3
+):
+184
+&#x2013;
+193
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC3206727</ArticleId><ArticleId IdType="pubmed">21722013</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Kushnir
+ 
+J, 
+Sadeh
+ 
+A
+. 
+Correspondence between reported and actigraphic sleep measures in preschool children: the role of a clinical context
+. 
+
+<i>J Clin Sleep Med.</i>
+
+ 
+2013. 
+;
+9
+(
+11
+):
+1147
+&#x2013;
+1151
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC3805799</ArticleId><ArticleId IdType="pubmed">24235895</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Guglielmo
+ 
+D, 
+Gazmararian
+ 
+JA, 
+Chung
+ 
+J, 
+Rogers
+ 
+AE, 
+Hale
+ 
+L
+. 
+Racial/ethnic sleep disparities in US school-aged children and adolescents: a review of the literature
+. 
+
+<i>Sleep Health.</i>
+
+ 
+2018. 
+;
+4
+(
+1
+):
+68
+&#x2013;
+80
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC5771439</ArticleId><ArticleId IdType="pubmed">29332684</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Vaipuna
+ 
+TFW, 
+Williams
+ 
+SM, 
+Farmer
+ 
+VL, et al
+. 
+Sleep patterns in children differ by ethnicity: cross-sectional and longitudinal analyses using actigraphy
+. 
+
+<i>Sleep Health.</i>
+
+ 
+2018. 
+;
+4
+(
+1
+):
+81
+&#x2013;
+86
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">29332685</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Caravale
+ 
+B, 
+Sette
+ 
+S, 
+Cannoni
+ 
+E, et al
+. 
+Sleep characteristics and temperament in preterm children at two years of age
+. 
+
+<i>J Clin Sleep Med.</i>
+
+ 
+2017. 
+;
+13
+(
+9
+):
+1081
+&#x2013;
+1088
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC5566464</ArticleId><ArticleId IdType="pubmed">28760193</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Zhai
+ 
+L, 
+Zhang
+ 
+H, 
+Zhang
+ 
+D
+. 
+Sleep duration and depression among adults: a meta-analysis of prospective studies
+. 
+
+<i>Depress Anxiety.</i>
+
+ 
+2015. 
+;
+32
+(
+9
+):
+664
+&#x2013;
+670
+.
+</Citation><ArticleIdList><ArticleId IdType="pubmed">26047492</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+B&#xe9;langer
+ 
+M&#xc8;, 
+Bernier
+ 
+A, 
+Paquet
+ 
+J, 
+Simard
+ 
+V, 
+Carrier
+ 
+J
+. 
+Validating actigraphy as a measure of sleep for preschool children
+. 
+
+<i>J Clin Sleep Med.</i>
+
+ 
+2013. 
+;
+9
+(
+7
+):
+701
+&#x2013;
+706
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC3671336</ArticleId><ArticleId IdType="pubmed">23853565</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Aili
+ 
+K, 
+&#xc5;str&#xf6;m-Paulsson
+ 
+S, 
+Stoetzer
+ 
+U, 
+Svartengren
+ 
+M, 
+Hillert
+ 
+L
+. 
+Reliability of actigraphy and subjective sleep measurements in adults: the design of sleep assessments
+. 
+
+<i>J Clin Sleep Med.</i>
+
+ 
+2017. 
+;
+13
+(
+1
+):
+39
+&#x2013;
+47
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC5181612</ArticleId><ArticleId IdType="pubmed">27707448</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Girschik
+ 
+J, 
+Fritschi
+ 
+L, 
+Heyworth
+ 
+J, 
+Waters
+ 
+F
+. 
+Validation of self-reported sleep against actigraphy
+. 
+
+<i>J Epidemiol.</i>
+
+ 
+2012. 
+;
+22
+(
+5
+):
+462
+&#x2013;
+468
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC3798642</ArticleId><ArticleId IdType="pubmed">22850546</ArticleId></ArticleIdList></Reference><Reference><Citation>
+
+Buysse
+ 
+DJ, 
+Hall
+ 
+ML, 
+Strollo
+ 
+PJ, et al
+. 
+Relationships between the Pittsburgh Sleep Quality Index (PSQI), Epworth Sleepiness Scale (ESS), and clinical/polysomnographic measures in a community sample
+. 
+
+<i>J Clin Sleep Med.</i>
+
+ 
+2008. 
+;
+4
+(
+6
+):
+563
+&#x2013;
+571
+.
+</Citation><ArticleIdList><ArticleId IdType="pmc">PMC2603534</ArticleId><ArticleId IdType="pubmed">19110886</ArticleId></ArticleIdList></Reference></ReferenceList></PubmedData></PubmedArticle></PubmedArticleSet>

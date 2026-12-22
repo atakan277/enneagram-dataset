@@ -1,0 +1,26 @@
+[
+  {
+    "package": "com.mobilakademi.enneagram",
+    "name": "Enneagram 9 Mizaç Kişilik Testi",
+    "source": "APKPure",
+    "url": "https://apkpure.com/enneagram-9-mizac-kisilik-testi/com.mobilakademi.enneagram",
+    "license": "proprietary",
+    "http": "HTTP Error 403: Forbidden"
+  },
+  {
+    "package": "com.enneagram.test",
+    "name": "Enneagram Test (aday)",
+    "source": "APKCombo",
+    "url": "https://apkcombo.com/enneagram/",
+    "license": "proprietary",
+    "http": "HTTP Error 403: Forbidden"
+  },
+  {
+    "package": "com.integrative9.ieq9",
+    "name": "iEQ9 (aday)",
+    "source": "Play Store",
+    "url": "https://play.google.com/store/search?q=iEQ9%20enneagram",
+    "license": "proprietary",
+    "http": 200
+  }
+]

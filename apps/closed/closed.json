@@ -1,0 +1,38 @@
+[
+  {
+    "name": "RHETI",
+    "license": "proprietary",
+    "access": "paywall",
+    "url": "https://tests.enneagraminstitute.com"
+  },
+  {
+    "name": "iEQ9",
+    "license": "proprietary",
+    "access": "paywall",
+    "url": "https://integrative9.com"
+  },
+  {
+    "name": "WEPSS",
+    "license": "proprietary",
+    "access": "paywall",
+    "url": "https://www.wepss.com"
+  },
+  {
+    "name": "ENOKSİS/Eduen",
+    "license": "proprietary",
+    "access": "registration",
+    "url": "https://enoksis.com"
+  },
+  {
+    "name": "Truity",
+    "license": "proprietary",
+    "access": "free-web",
+    "url": "https://www.truity.com/test/enneagram-personality-test"
+  },
+  {
+    "name": "MyEnneagramTest",
+    "license": "proprietary",
+    "access": "free-web",
+    "url": "https://www.myenneagramtest.com"
+  }
+]
