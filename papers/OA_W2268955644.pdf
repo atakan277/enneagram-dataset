@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en-US" xml:lang="en-US">
+<head>
+<script src="bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<link href="bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="releases/v5.8.1/css/all.css" >
+<link rel="stylesheet" href="ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="index.php/index/---call---/page/page/css-name-bootstrap.css" type="text/css"/><link rel="stylesheet" href="index.php/index/---call---/page/page/css-name-stylesheetless.css" type="text/css"/><link rel="stylesheet" href="lib/pkp/styles/fontawesome/fontawesome_v-3.3.0.14.css" type="text/css"/><link rel="stylesheet" href="bxslider/4.2.12/jquery.bxslider_v-3.3.0.14.css" type="text/css"/><link rel="stylesheet" href="plugins/themes/bootstrap3/styles/boot-custom_v-3.3.0.14.css" type="text/css"/><link rel="stylesheet" href="plugins/themes/bootstrap3/styles/responsive_v-3.3.0.14.css" type="text/css"/><link rel="stylesheet" href="https://clutejournals.com/plugins/themes/bootstrap3/styles/editorial.css?v=3.3.0.14" type="text/css"/>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="robots" content="index follow">
+<meta name="googlebot" content="index follow">
+<meta name="author" content="Clute Journals"/>
+<meta name="copyright" content="Clute Journals"/>
+<meta name="generator" content="Clute Journals - Open Journal Systems Hosting and Support by: OpenJournalSystems.com">
+<!-- for google -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"><title>Clute Journals</title>
+	<link rel="canonical" href="https://clutejournals.com" />
+<meta name="generator" content="Open Journal Systems 3.3.0.14">
+<!-- favicon -->
+  <link rel="icon" href="https://clutejournals.com/article/wp-content/uploads/2025/06/cropped-clute-32-32.png" type="image/png">
+<!-- for Facebook -->
+<meta property="og:title" content="Clute Journals"/>
+<meta property="og:image" content="public/site/pageHeaderTitleImage_en_US.png" width="871" height="284" alt="##common.pageHeaderLogo.altText##"/>
+<meta property="og:url" content="https://clutejournals.com/"/>
+<meta property="og:description" content=""/>
+<!-- for Twitter -->
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Clute Journals"/>
+<meta name="twitter:description" content=""/>
+<meta name="twitter:image" content="public/site/pageHeaderTitleImage_en_US.png" width="871" height="284" alt="##common.pageHeaderLogo.altText##"/>
+<!-- from webfeed plugin -->
+</head>
+<body class="pkp_page_index pkp_op_index has_site_logo">
+	<div class="pkp_structure_page">
+		<nav id="accessibility-nav" class="sr-only" role="navigation" aria-labelled-by="accessible-menu-label">
+			<div id="accessible-menu-label">
+				Quick jump to page content
+			</div>
+			<ul>
+			  <li><a href="#main-navigation">Main Navigation</a></li>
+			  <li><a href="#main-content">Main Content</a></li>
+			  <li><a href="#sidebar">Sidebar</a></li>
+			</ul>
+		</nav>
+		<header class="navbar navbar-default" id="headerNavigationContainer" role="banner">
+						<div class="container-fluid topHeader">
+		<div class="topnavLogo">
+		   		<div class="socialBread">			
+					<span style="display:none">Share</span>
+					<a href="/cdn-cgi/l/email-protection#6f0c00011b0e0c1b2f0c031a1b0a05001a1d010e031c410c0002"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+                  <a class="facebook" href="https://www.facebook.com/cluteinstitute" target="_blank"><span class="fa fa-facebook"></span></a>
+                  <a class="twitter" href="https://twitter.com/CluteInstitute/" target="_blank"><span class="fa fa-twitter"></span></a>
+                  <a class="linkedin" href="https://www.linkedin.com/company/the-clute-institute" target="_blank"><span class="fa fa-linkedin"></span></a>
+                  <a class="youtube" href="https://www.youtube.com/c/cluteinstitute/" target="_blank"><span class="fa fa-youtube"></span></a>
+				</div>
+		</div>
+		<div class="pull-right" id="topMenuRight">
+			<!-- <nav aria-label="User Navigation">
+					<ul id="navigationUser" class="menu">
+														<li class="">
+				<a href="https://clutejournals.com/index.php/index/login">
+					Login
+									</a>
+							</li>
+										</ul>
+			</nav> -->
+			<ul class="menu"> 
+	<li>
+               <a href="/">
+               <span class="fa fa-university"></span>Publishing Home
+             </a>
+            </li>
+        <li>
+         <a href="index.php/index/user/register"><i class="fa fa-key"></i> Register</a>
+        </li>
+         <li><a href="index.php/index/login"><i class="fa fa-user"></i> Login</a></li>
+               </ul>
+       <div class="clearfix"></div>
+		</div><!-- .row -->
+	</div><!-- .container-fluid -->
+<div class="mainNavigation">                 
+            	<div class="container">
+										<div class="navbar-header">
+										<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#nav-menu" aria-expanded="false" aria-controls="navbar">
+						<span class="sr-only">Toggle navigation</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+																<h1 class="site-name">
+																																					<a href="https://clutejournals.com/" class=" navbar-brand-logo">
+								<img src="public/site/pageHeaderTitleImage_en_US.png" alt="##common.pageHeaderLogo.altText##" class="img-responsive">
+							</a>
+																	</h1>
+				</div>
+				</div>
+			</div>
+			<div class="container-fluid" id="primaryMenuWrp">
+								<nav id="nav-menu" class="navbar-collapse collapse" aria-label="Site Navigation">
+																<div class="pull-md-right">
+							<form class="navbar-form navbar-left" role="search" method="post" action="index.php/index/search/search">
+  <div class="form-group">
+    <input class="form-control" name="query" value="" type="text" aria-label="Search Query" placeholder="">
+  </div>
+  <button type="submit" class="btn btn-default">Search</button>
+</form>
+						</div>
+									</nav>
+			</div><!-- .pkp_head_wrapper -->
+		</header><!-- .pkp_structure_head -->
+				<div class="pkp_structure_content container">
+			<main class="pkp_structure_main  col-md-9" role="main">
+<style>
+.pkp_structure_main{border-right: 0px solid #dddddd;}
+.pkp_structure_main.col-md-9, .pkp_structure_main.col-md-10{width:100%;}
+/*----------css for breadcumbs-----------------*/
+#mainContainer {
+    margin-top: 120px !important;
+}
+#headerNavigationContainer {
+    z-index: 1000;
+}
+.section {
+    border-top: 1px solid #ddd;
+    margin-top: 17px !important;
+}
+/*----end----*/
+/*----------css for page headings-----------------*/
+h2.headings{
+    padding: 0px 0px;
+    background-color: white;
+    margin: 16px 0px;
+    background: #fff;
+    font-size: 21px;
+    font-weight: 600;
+    color: #ababab;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 0px solid;
+    display: inline;
+    position: relative;
+    top: -18px;
+    left: 0px;
+}
+/*----end----*/
+</style>
+<div id="main-site" class="page_index_site">
+	    <section class="section">
+		<h2 class="headings">Clute Institute Journals</h2></section>
+			<div class="about_site">
+			Clute Journals was founded in 1985 for the purpose of disseminating the latest academic research on various business and economics-related topics. Over time, the scope of our mission has expanded to include contemporary financial subjects such as investing, retirement planning, and alternative assets like gold IRAs.
+		</div>
+	<div class="journals">
+		<!-- <div class="page-header">
+			<h2>
+				##journal.journals##
+			</h2>
+		</div> -->
+					<ul class="media-list">
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/AJBE">
+									<img class="media-object" src="public/journals/8/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/AJBE" rel="bookmark">
+									American Journal of Business Education (AJBE)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2008</strong><br>ISSN 1942-2504 (print), ISSN 1942-2512 (online)<br>The American Journal of Business Education (AJBE) publishes papers that significantly contribute to the understanding of the science and practice of business pedagogy.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/AJBE">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/AJBE/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/AJEE">
+									<img class="media-object" src="public/journals/5/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/AJEE" rel="bookmark">
+									American Journal of Engineering Education (AJEE)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2010</strong><br>ISSN 2153-2516 (print), ISSN 2157-9644 (online)<br>The AJEE&nbsp;welcomes articles that describe educational strategies to address the changing role that engineering plays in society and in driving local and global economies.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/AJEE">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/AJEE/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/AJHS">
+									<img class="media-object" src="public/journals/4/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/AJHS" rel="bookmark">
+									American Journal of Health Sciences (AJHS)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2010</strong><br>ISSN 2156-7794 (print); ISSN 2157-9636 (online)<br>The American Journal of Health Sciences (AJHS)&nbsp;publishes papers that significantly contribute to the understanding of the health sciences.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/AJHS">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/AJHS/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/CTMS">
+									<img class="media-object" src="public/journals/10/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/CTMS" rel="bookmark">
+									College Teaching Methods & Styles Journal (CTMS)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published 2005 to 2010<br></strong>ISSN 1548-9566 (print), ISSN 2157-880X (online)<br>The College Teaching Methods & Styles Journal concerned all areas of college-level teaching methods & styles and administration. It has since been renamed as the&nbsp;<a href="..." < div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/CTMS">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/CTMS/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/CIER">
+									<img class="media-object" src="public/journals/7/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/CIER" rel="bookmark">
+									Contemporary Issues in Education Research (CIER)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2008</strong><br>ISSN 1940-5847 (print); ISSN 1941-756X (online)&nbsp;<br>The Contemporary Issues In Education Research (CIER)&nbsp;publishes papers that significantly contribute to the understanding of cutting edge issues in education.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/CIER">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/CIER/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/IBER">
+									<img class="media-object" src="public/journals/3/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/IBER" rel="bookmark">
+									International Business & Economics Research Journal (IBER)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2002</strong><br>ISSN 1535-0754 (print), ISSN 2157-9393 (online)<br>The International Business & Economics Research Journal (IBER) welcomes articles in all areas of international business and economics research.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/IBER">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/IBER/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/IJEL">
+									<img class="media-object" src="public/journals/21/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/IJEL" rel="bookmark">
+									International Journal of Educational Leadership (IJEL)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2016</strong><br>ISSN&nbsp;2472-744X (online)<br>The IJEL is an open access journal dedicated to providing a platform for educational leadership scholars and practitioners to discuss issues and developments in the area of leadership for schools, educati ...
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/IJEL">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/IJEL/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/IJMIS">
+									<img class="media-object" src="public/journals/14/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/IJMIS" rel="bookmark">
+									International Journal of Management & Information Systems (IJMIS)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published in print since 1997, online since 2009</strong><br>ISSN 1546-5748 (print), ISSN 2157-9628 (online)&nbsp;<br>The International Journal of Management & Information Systems (IJMIS) welcomes articles related to international management and / or international  ...
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/IJMIS">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/IJMIS/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/JABR">
+									<img class="media-object" src="public/journals/1/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/JABR" rel="bookmark">
+									Journal of Applied Business Research (JABR)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 1985</strong><br>ISSN 0892-7626 (print), ISSN 2157-8834 (online)<br>The Journal of Applied Business Research (JABR) welcomes articles in all areas of applied business and economics research.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/JABR">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/JABR/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/JAESE">
+									<img class="media-object" src="public/journals/19/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/JAESE" rel="bookmark">
+									Journal of Astronomy & Earth Sciences Education (JAESE)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2014</strong><br>ISSN 2374-6246 (print); ISSN 2374-6254 (online)<br>The Journal of Astronomy & Earth Sciences Education (JAESE) publishes refereed papers that significantly contribute to the scholarly understanding of cutting edge issues across scie ...
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/JAESE">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/JAESE/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/JBER">
+									<img class="media-object" src="public/journals/13/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/JBER" rel="bookmark">
+									Journal of Business & Economics Research (JBER)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2003</strong><br>ISSN 1542-4448 (print), ISSN 2157-8893 (online)<br>The Journal of Business & Economics Research (JBER) welcomes articles in all areas of business and economics.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/JBER">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/JBER/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/JBCS">
+									<img class="media-object" src="public/journals/11/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/JBCS" rel="bookmark">
+									Journal of Business Case Studies (JBCS)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2005</strong><br>ISSN 1555-3353 (print), ISSN 2157-8826 (online)<br>The Journal of Business Case Studies (JBCS) welcomes case studies designed for use in business and economics courses and articles related to the use of case studies in the classroom.</p>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/JBCS">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/JBCS/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/TLC">
+									<img class="media-object" src="public/journals/12/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/TLC" rel="bookmark">
+									Journal of College Teaching & Learning (TLC)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2004</strong><br>ISSN 1544-0389 (print), ISSN 2157-894X (online)&nbsp;<br>The Journal of College Teaching & Learning (TLC) welcomes articles in all areas of K-12 and college level teaching, learning, and administration.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/TLC">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/TLC/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/JCR">
+									<img class="media-object" src="public/journals/20/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/JCR" rel="bookmark">
+									Journal of Cybersecurity Research (JCR)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2016</strong><br>ISSN 2471-2485 (online)<br>The Journal of Cybersecurity Research (JCR) publishes both theoretical and applied articles that significantly contribute to the understanding of cybersecurity threats for government, education, and business.& ...
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/JCR">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/JCR/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/JDM">
+									<img class="media-object" src="public/journals/9/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/JDM" rel="bookmark">
+									Journal of Diversity Management (JDM)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2006</strong><br>ISSN 1558-0121 (print), ISSN 2157-9512 (online)<br>The Journal of Diversity Management (JDM) welcomes manuscripts from authors in academics, business, and government concerning all types of diversity management issues.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/JDM">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/JDM/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/JIER">
+									<img class="media-object" src="public/journals/16/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/JIER" rel="bookmark">
+									Journal of International Education Research (JIER)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2005, online since 2011</strong><br>ISSN 2158-0979 (print), ISSN 2158-0987 (online)&nbsp;<br>The Journal of International Education Research (JIER) welcomes articles in all areas of international education research.&nbsp;</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/JIER">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/JIER/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/JIEP">
+									<img class="media-object" src="public/journals/17/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/JIEP" rel="bookmark">
+									Journal of International Energy Policy (JIEP)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2012</strong><br>ISSN 2165-252X (print), ISSN 2165-2538 (online)&nbsp;<br>The Journal of International Energy Policy (JIEP) welcomes articles from all aspects of international energy development and usage and related fields.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/JIEP">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/JIEP/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/JSM">
+									<img class="media-object" src="public/journals/18/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/JSM" rel="bookmark">
+									Journal of Sustainability Management (JSM)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2013</strong><br>ISSN 2330-6866 (print), ISSN 2330-6874 (online)&nbsp;<br>The JSM provides an outlet for the discussion and publication of unique research in the area of Corporate Social Responsibility, Organizational Ethics, Corporate Sustainability, a ...
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/JSM">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/JSM/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/JSS">
+									<img class="media-object" src="public/journals/6/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/JSS" rel="bookmark">
+									Journal of Service Science (JSS)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 2008</strong><br>ISSN 1941-4722 (print); ISSN 1941-4730 (online)<br>The Journal of Service Science (JSS) publishes papers that significantly contribute to the understanding of all aspects of the science and understanding of services and related fields.&lt; ...
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/JSS">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/JSS/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+																								<li class="media  col-md-6">
+																				<div class="media-left">
+								<a href="index.php/RBIS">
+									<img class="media-object" src="public/journals/2/journalThumbnail_en_US.png">
+								</a>
+							</div>
+						<div class="media-body">
+							<h3 class="media-heading">
+								<a href="index.php/RBIS" rel="bookmark">
+									Review of Business Information Systems (RBIS)
+								</a>
+							</h3>
+															<div class="description">
+									<p><strong>Published since 1997</strong><br>ISSN 1534-665X (print), ISSN 2157-9547 (online)<br>The Review of Business Information Systems (RBIS) welcomes articles concerning any aspect of business information systems.</p>
+								</div>
+														<ul class="nav nav-pills">
+								<li class="view">
+									<a href="index.php/RBIS">
+										View Journal
+									</a>
+								</li>
+								<li class="current">
+									<a href="index.php/RBIS/issue/current">
+										Current Issue 
+									</a>
+								</li>
+								<li class="current">
+									<a href="https://www.cluteinstitute.com/submissions/" rel="nofollow">Submissions</a>
+								</li>
+							</ul>
+						</div>
+					</li>
+							</ul>
+			</div>
+</div><!-- .page -->
+	</main>
+  </div><!-- pkp_structure_content -->
+<!-- footer for journal -->
+<style type="text/css">
+   /*footer */
+   .footerSupports{border-top: 1px solid #ccc; background: #fff; text-align: center;}
+   .footerSupports a{display: inline-block;     height: 40px; margin: 15px;}
+   .footerSupports a img{max-height: 100%; width: auto; display: block; border: 0px;     opacity: 0.7; -webkit-transition: .2s; transition: .2s;}
+   .footerSupports a:hover img{ opacity: 1;}
+   /*footer style*/
+   #footer {
+   position: relative;
+   background-color: #002f5d;
+   padding-top: 20px;
+   border-top: 0px solid #143c62;
+   color: #fff;
+   font-family: Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+   font-size: 14px;
+   line-height: 20px;
+   font-weight: normal;
+   font-style: normal;
+   }
+   #footer ul{
+   list-style-type: none;
+   padding-left: 0;
+   }
+   #footer ul li{
+   padding: 5px 0;
+   }
+   .issueTocPublishArticles{ margin-top: -15px;}
+   footer {
+   background-color: #222;
+   padding-top: 60px;
+   border-top: 4px solid #555;
+   color: #fff;
+   }
+   footer p {
+   color: #fff;
+   }
+   footer a {
+   color: #fff;
+   }
+   footer a:hover {
+   color: #666;
+   text-decoration: underline;
+   }
+   .footer-widget {
+   margin-bottom: 45px;
+   }
+   .footer-widget h4 {
+   color: #eee;
+   text-transform: uppercase;
+   padding-bottom: 8px;
+   margin-bottom: 20px;
+   font-size: 14px;
+   font-weight: 700;
+   position: relative;
+   }
+   .footer-widget h4 .head-line {
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   display: block;
+   width: 50px;
+   height: 3px;
+   background-color: #ccc;
+   margin: 0;
+   }
+   .social-widget ul.social-icons li {
+   display: inline-block;
+   margin-right: 4px;
+   margin-bottom: 4px;
+   }
+   .social-widget ul.social-icons li a span {
+   font-size: 1.4em;
+   width: 30px;
+   height: 30px;
+   color: #fff;
+   line-height: 30px;
+   text-align: center;
+   display: block;
+   border-radius: 2px;
+   -webkit-border-radius: 2px;
+   -moz-border-radius: 2px;
+   -o-border-radius: 2px;
+   transition: all 0.2s ease-in-out;
+   -moz-transition: all 0.2s ease-in-out;
+   -webkit-transition: all 0.2s ease-in-out;
+   -o-transition: all 0.2s ease-in-out;
+   }
+   .social-widget ul.social-icons li a:hover {
+   text-decoration: none;
+   }
+   .social-widget ul.social-icons li a.facebook:hover span {
+   background-color: #507CBE;
+   }
+   .social-widget ul.social-icons li a.twitter:hover span {
+   background-color: #63CDF1;
+   }
+   .social-widget ul.social-icons li a.google:hover span {
+   background-color: #F16261;
+   }
+   .social-widget ul.social-icons li a.dribbble:hover span {
+   background-color: #E46387;
+   }
+   .social-widget ul.social-icons li a.linkdin:hover span {
+   background-color: #90CADD;
+   }
+   .social-widget ul.social-icons li a.tumblr:hover span {
+   background-color: #4D7EA3;
+   }
+   .social-widget ul.social-icons li a.flickr:hover span {
+   background-color: #E474AF;
+   }
+   .social-widget ul.social-icons li a.instgram:hover span {
+   background-color: #4D4F54;
+   }
+   .social-widget ul.social-icons li a.vimeo:hover span {
+   background-color: #87D3E0;
+   }
+   .social-widget ul.social-icons li a.skype:hover span {
+   background-color: #36C4F3
+   }
+   .contact-widget {
+   background: url(https://clutejournals.com/map.png) center bottom no-repeat;
+   }
+   .contact-widget span {
+   font-weight: 700;
+   }
+   .contact-widget ul li {
+   margin-bottom: 12px;
+   }
+   .contact-widget ul li p a {
+   color: #bbb;
+   }
+   .contact-widget p {
+   padding-bottom: 20px;
+   }
+   .twitter-widget a:hover {
+   color: #43B9CD;
+   text-decoration: underline;
+   }
+   .twitter-widget ul li {
+   margin-bottom: 20px;
+   }
+   .twitter-widget ul li span {
+   color: #666;
+   }
+   .flickr-widget ul {
+   overflow: hidden;
+   }
+   .flickr-widget ul li {
+   float: left;
+   margin-left: 8px;
+   margin-bottom: 8px;
+   }
+   .flickr-widget ul li:nth-child(3n+1) {
+   margin-left: 0;
+   }
+   .flickr-widget ul li a {
+   display: inline-block;
+   width: 80px;
+   opacity: 0.6;
+   border-radius: 2px;
+   -webkit-border-radius: 2px;
+   -moz-border-radius: 2px;
+   -o-border-radius: 2px;
+   border: 4px solid #333;
+   transition: all 0.2s ease-in-out;
+   -moz-transition: all 0.2s ease-in-out;
+   -webkit-transition: all 0.2s ease-in-out;
+   -o-transition: all 0.2s ease-in-out;
+   }
+   .flickr-widget ul li a img {
+   width: 100%;
+   height: 65px;
+   }
+   .flickr-widget ul li a:hover {
+   opacity: 1;
+   }
+   .mail-subscribe-widget form {
+   margin-top: 15px;
+   margin-bottom: 20px;
+   }
+   .mail-subscribe-widget form input[type="text"] {
+   outline: none;
+   color: #666;
+   font-size: 12px;
+   padding: 6px 12px;
+   border: none;
+   background: #fff;
+   border-radius: 2px;
+   -webkit-border-radius: 2px;
+   -moz-border-radius: 2px;
+   -o-border-radius: 2px;
+   outline: none;
+   }
+   .copyright-section {
+   padding: 15px 0;
+   font-size: 11px;
+   letter-spacing: 0.5px;
+   border-top: 1px solid rgba(255,255,255,.06);
+   }
+   .copyright-section p {
+   font-size: 11px;
+   text-transform: uppercase;
+   margin-top: 4px;
+   }
+   ul.footer-nav {
+   float: right;
+   }
+   ul.footer-nav li {
+   display: inline-block;
+   float: left;
+   margin-left: 15px;
+   }
+   ul.footer-nav li:first-child {
+   margin-left: 0;
+   }
+   ul.footer-nav li a {
+   display: inline-block;
+   text-transform: uppercase;
+   text-decoration: none;
+   transition: all 0.2s ease-in-out;
+   -moz-transition: all 0.2s ease-in-out;
+   -webkit-transition: all 0.2s ease-in-out;
+   -o-transition: all 0.2s ease-in-out;
+   }
+   ul.footer-nav li a:hover {
+   color: #fff;
+   }
+   .back-to-top {
+   display: none;
+   position: fixed;
+   bottom: 18px;
+   right: 15px;
+   }
+   .back-to-top i {
+   display: block;
+   width: 36px;
+   height: 36px;
+   line-height: 36px;
+   color: #fff;
+   border-radius: 2px;
+   -webkit-border-radius: 2px;
+   -moz-border-radius: 2px;
+   -o-border-radius: 2px;
+   text-align: center;
+   background-color: #444;
+   transition: all 0.2s ease-in-out;
+   -moz-transition: all 0.2s ease-in-out;
+   -webkit-transition: all 0.2s ease-in-out;
+   -o-transition: all 0.2s ease-in-out;
+   }
+   .social-icons{margin: 0px; padding: 0px;}
+   /*footer style*/
+</style>
+<footer id="footer" class="footer" role="contentinfo">
+   <div class="container">
+      <div class="row footer-widgets">
+         <!-- Start Contact & Follow Widget -->
+                  <div class="col-md-4 col-xs-12">
+            <div class="footer-widget contact-widget">
+               <h4>
+                  <a href="" alt="Footer Logo" ss="">
+                  <img src="public/site/pageHeaderTitleImage_en_US.png" alt="C" class="img-responsive">
+                  </a>
+               </h4>
+               		<div class="about_site">
+			Clute Journals was founded in 1985 for the purpose of disseminating the latest academic research on various business and economics-related topics. Over time, the scope of our mission has expanded to include contemporary financial subjects such as investing, retirement planning, and alternative assets like gold IRAs.
+		</div>
+	               <ul>
+               </ul>
+            </div>
+         </div>
+         <!-- .col-md-6 -->
+         <!-- End Contact Widget -->
+         <div class="footer-widget col-md-3 col-xs-12 social-widget">
+            <h4>Contact</h4>
+            <p>
+            </p>
+           <ul>
+               <li><span class="fa fa-envelope"> </span> <a href="/cdn-cgi/l/email-protection#5b11342e29353a37281b38372e2f3e3235282f322f2e2f3e75383436">Email:<span class="__cf_email__" data-cfemail="ddbeb2b3a9bcbea99dbeb1a8a9b8b7b2a8afb3bcb1aef3beb2b0">[email&#160;protected]</span> </a></li> 
+                <li><span class="fa fa-phone"> </span> Phone: 509-210-7298</li>
+                <li><span class="fa fa-globe"> </span> Website: www.clutejournals.com</li>
+ <li><span class="fa fa-map-marker"> </span> Address: 8119 Shaffer Parkway A102
+Littleton, Colorado 80127
+United States</li>
+            </ul>
+            <ul class="social-icons">
+               <li>
+                  <a class="facebook" href="https://www.facebook.com/cluteinstitute" target="_blank"><span class="fa fa-facebook"></span></a>
+               </li>
+                 <li>
+                  <a class="twitter" href="https://twitter.com/CluteInstitute/" target="_blank"><span class="fa fa-twitter"></span></a>
+               </li>
+                 <li>
+                  <a class="linkedin" href="https://www.linkedin.com/company/the-clute-institute" target="_blank"><span class="fa fa-linkedin"></span></a>
+               </li>
+                 <li>
+                  <a class="youtube" href="https://www.youtube.com/c/cluteinstitute/" target="_blank"><span class="fa fa-youtube"></span></a>
+               </li>
+            </ul>
+            <ul class="social-icons">
+            </ul>
+         </div>
+         <div class="footer-widget col-md-2 col-xs-12 social-widget">
+            <h4>Important Links</h4>
+            <ul>
+               <li><span class="fa fa-home"></span><a href="https://www.cluteinstitute.com/" target="_blank" rel="nofollow"> Clute Institute Home</a></li> 
+               <li><span class="fa fa-pencil"></span><a href="https://www.cluteinstitute.com/journal-reviewer-application/" target="_blank" rel="nofollow"> Become a Reviewer</a></li> 
+                <li><span class="fa fa-line-chart"></span><a href="https://clutejournals.com/article/" target="_blank"> Clute Journals: Investing</a></li>
+            </ul>
+         </div>
+                           <!-- Start Twitter Widget -->
+         <!-- .col-md-3 -->
+      </div>
+      <!-- .row -->
+      <!-- Start Copyright -->
+      <div class="copyright-section">
+         <div class="row">
+ <style type="text/css">
+   footer{ background: #444; color: #fff;}
+.footer .bottom-bar { padding: 5px 0; } 
+footer img {
+    margin: 5px;
+}
+#nsf-logo {
+    margin-left: 25px;
+    margin-right: 25px;
+}
+.cu-engineering-logo {
+    width: 160px;
+}
+</style>
+<div class="bottom-bar">
+    <div class="container text-center ">
+        <div class="row">
+        <div class="small">
+            Copyright © 2025 Clute Journals
+        </div>
+        </div>
+    </div>
+</div>
+                  <!-- .col-md-3 -->
+         </div>
+         <!-- .row -->
+      </div>
+      <!-- End Copyright -->
+   </div>
+   <!-- .container -->
+</footer>
+<!-- footer for admin -->
+</div>
+<div class="modal fade" id="editorialModel" role="dialog">
+  <div class="modal-dialog">
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Modal Header</h4>
+        </div>
+        <div class="modal-body">
+        </div>
+        <div class="modal-footer">
+      <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+  </div>
+</div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="lib/pkp/lib/vendor/components/jquery/jquery.min_v-3.3.0.14.js" type="text/javascript"></script><script src="lib/pkp/lib/vendor/components/jqueryui/jquery-ui.min_v-3.3.0.14.js" type="text/javascript"></script><script src="lib/pkp/js/lib/jquery/plugins/jquery.tag-it_v-3.3.0.14.js" type="text/javascript"></script><script src="https://www.google.com/recaptcha/api.js?v=3.3.0.14" type="text/javascript"></script><script src="bxslider/4.2.12/jquery.bxslider.min_v-3.3.0.14.js" type="text/javascript"></script><script src="plugins/themes/bootstrap3/js/main_v-3.3.0.14.js" type="text/javascript"></script><script src="plugins/themes/bootstrap3/bootstrap/js/bootstrap3.min_v-3.3.0.14.js" type="text/javascript"></script>
+<style type="text/css">
+#customblock-newssection { display: none}
+</style>
+  <script type="text/javascript">
+    $(function (){
+      $('.issue-toc .galleys .btn-group').before("<span>Download full issue PDF</span>");
+      var authCustomBlock = $('#customblock-currentissueinfo').html();
+      var infoCustomBlock = $('#customblock-currentissueinfoauthor').html();
+      //Editoral popup
+      $('.detailsOpening').click(function(){
+        var html = '';  
+        var header = '';  
+        html += '<p>'+ $(this).find('.editoruserDetails').html() + '</p>';
+        header = '<h2  class="modal-title">'+$(this).find('.editoruserHead').html()+'</small></h3>';
+          $("#editorialModel .modal-body").html($(html));
+          $("#editorialModel .modal-title").html(header);
+          $("#editorialModel").modal();
+      })
+      //End Editorial popup
+      if(authCustomBlock)
+      {
+          $('.currentIssueInfo').html(authCustomBlock)
+      }
+      else
+      {
+          $('.currentIssueInfoAuthor').html('<div class="noInfo">- Current issue info not available -</div>')
+      }
+      if(infoCustomBlock)
+      {
+          $('.currentIssueInfoAuthor').html(infoCustomBlock)
+      }
+      else
+      {
+          $('.currentIssueInfoAuthor').html('<div class="noInfo">- Author info not available -</div>')
+      }
+     // makeSlider('.journalInfoCol');
+      var Ncount = 0;
+      var news = $('#customblock-newssection p > a').length;  
+      if(news>0)
+      {  
+          var __OBJECTS = [];
+          $('#newsslide').show();
+          $('#customblock-newssection p > a').each(function() {
+              __OBJECTS.push($(this));
+          });
+          addPositioningClasses();
+          var timer = 4000;
+          var finaltimer = news*timer;
+          function addPositioningClasses() {
+              var card = __OBJECTS.pop();
+              innHTml = $(card).wrap('<div>').parent().html();
+              $('#latestnews-content').html(innHTml)
+              $(card).unwrap();
+              if (__OBJECTS.length) {
+                  setTimeout(addPositioningClasses, timer)
+              }
+          }
+          setInterval(function(){ 
+              $('#customblock-newssection p > a').each(function() {
+                  __OBJECTS.push($(this));
+              }); 
+            addPositioningClasses() 
+          }, finaltimer);
+      }// recent new section
+  $('.searchBarWrp input').focusin(function (){
+    $(this).closest('.searchBarWrp').addClass('activeState');
+  }).focusout(function (){
+    $(this).closest('.searchBarWrp').removeClass('activeState');
+  });
+  $('#sidebar > div .title').click(function (){
+    $(this).closest('.pkp_block').toggleClass('showHide');
+  });
+      var baseUrl  = window.location ;
+     /* var  copyBread =  $('#mainContainer .cmp_breadcrumbs').detach();
+       $('.breadcrumsWrpHD').prepend(copyBread);*/
+      //alert(baseUrl)
+     $('#main-navigation a[href="'+baseUrl+'"]').addClass('active');
+        $('body').on('click', '.show-search',function(e){
+            var flag = $('#seachCheckFlag').prop('checked');
+            if(flag==true){
+                $('#seachCheckFlag').prop('checked', false);
+               // if( $('#searchWrpNav form input').val()!=''){
+                    setTimeout(function (){
+                        $('#searchWrpNav button[type="submit"]').click();
+                    }, 1000);
+               // }
+            }else{
+                 $('#seachCheckFlag').prop('checked', true);
+            }
+        });
+          //slider
+        function makeSlider (id){
+             var images = '';
+             var Icount = 0;
+             $(id+' img').each(function (i){
+              Icount++;
+                var activeClass="";
+                if(i==0){
+                    activeClass="active";
+                }
+                 images += '<div class="item '+activeClass+'">\
+                              <img src="'+ $(this).attr('src')+'"/>\
+                            </div>';
+            });
+             if(Icount==0) return;
+               var slidertemplate = '<div id="carousel-example-generic" class="carousel slide" data-ride="carousel">\
+                              <!-- Indicators -->\
+                              <ol class="carousel-indicators">\
+                                <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>\
+                                <li data-target="#carousel-example-generic" data-slide-to="1"></li>\
+                                <li data-target="#carousel-example-generic" data-slide-to="2"></li>\
+                              </ol>\
+                              <!-- Wrapper for slides -->\
+                              <div class="carousel-inner" role="listbox">\
+                                '+images+'\
+                              </div>\
+                              <!-- Controls -->\
+                              <a class="left carousel-control" href="#carousel-example-generic" role="button" data-slide="prev">\
+                                <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>\
+                                <span class="sr-only">Previous</span>\
+                              </a>\
+                              <a class="right carousel-control" href="#carousel-example-generic" role="button" data-slide="next">\
+                                <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>\
+                                <span class="sr-only">Next</span>\
+                              </a>\
+                            </div>';
+                    $(id).html(slidertemplate);
+            $('.carousel').carousel();
+        }
+        makeSlider('#customblock-Slider .content .content');
+    });
+  </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e4ca4d4ae01008',t:'MTc5ODAwMTg5Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e4ca4d4ae01008',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"29aaea589303464cb7eca7cfe696bc62","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
