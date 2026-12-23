@@ -19,3 +19,9 @@
 - datasets: openpsychometrics BIG5 (19.720 satır) + 16PF (49.160 satır) raw CSV; catalog 22 satır
 - Semantic Scholar 429 rate-limit → atlandı
 - Skill open-dataset-harvest patch'lendi (OpenAlex pdf_url None pitfall, S2 429, manifest rehydrate)
+
+## 2026-12-23 07:5x — Tur 3: transkript 30/30 + closed 8 dosya + video tags/views
+- videos: 30/30 .vtt (12'si 429 retry), tags (tip/wing/temperament) + views 30/30 eklendi
+- apps/closed: RHETI sayfa+3MB bundle, iEQ9 sayfa+2 JS, WEPSS, Enneagram Spectrum — SHA256 + erişim notu
+- OpenAlex tur 4+5 arka planda sürüyor (şu an 201 OA PDF); bitince manifest final + v1.0 tag
+- run_all: papers=339 videos=30 transcripts=34 catalog=22 apks=4 closed=8; pytest 3/3
