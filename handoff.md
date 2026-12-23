@@ -46,3 +46,11 @@
 - v1.0 tag güncellendi + push; RAG ingest güncel
 - run_all: papers=1123 videos=30 transcripts=34 catalog=22 apks=4 closed=8
 - Corpus tükendi: 92 → 1.123 (8 OpenAlex turu + PubMed/Europe PMC)
+
+## 2026-12-23 16:0x — KAPANIŞ (otonom tur)
+- S2 +33 PDF (403'ler atlandı), Crossref +1 (content negotiation yavaş, 600s'de 1 PDF), arXiv probe: enneagram=1 (boş)
+- manifest **1.157** (889 OA + 33 S2 + 234 XML + 1 CR), disk==manifest, SHA256 spot-check 30/30 temiz
+- catalog **29** (JobCannon 6 CSV eklendi, foresthais IPIP Big5 latent profile reposu, 3 bozuk url düzeltildi)
+- Yeni analiz artefaktları: results/paper_index.csv (1157), type_mentions.csv (234 XML), type_mentions_full.csv (890 PDF+234 XML), transcript_type_mentions.csv (34 vtt)
+- v1.0 tag son commit'te; RAG ingest güncel (5289); pytest 3/3; ad-hoc verify OK
+- Korpus tükendi: OpenAlex 8 tur + PubMed/EuropePMC + S2 + Crossref + arXiv
