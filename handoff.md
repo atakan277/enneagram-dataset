@@ -31,3 +31,7 @@
 - `v1.0` tag push; RAG ingest güncel (count 5289)
 - run_all: papers=792 videos=30 transcripts=34 catalog=22 apks=4 closed=8; pytest 3/3; ad-hoc scratch verify OK
 - Kalan opsiyonel: YouTube 19 videosuz transkript (bot bloğu), Git LFS (XAPK 65 MB)
+
+## 2026-12-23 08:3x — Opsiyonel kapanış: LFS + transkript doğrulama
+- Git LFS: *.xapk/*.apk .gitattributes + `git lfs migrate import --everything`; XAPK artık pointer (133 B), force-push + v1.0 tag güncel
+- Transkript: 30/30 video id eşleşmesi doğrulandı (eksik 0)
