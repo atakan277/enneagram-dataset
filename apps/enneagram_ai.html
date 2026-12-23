@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enneagram AI — Kişilik Tipi Motoru</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;--gold:#d29922;--green:#3fb950}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,sans-serif;min-height:100vh;padding:24px}
+.wrap{max-width:760px;margin:0 auto}
+header{text-align:center;margin-bottom:28px}
+h1{font-size:1.7rem;background:linear-gradient(90deg,#58a6ff,#bc8cff,#f778ba);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);font-size:.9rem;margin-top:6px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:14px}
+.qnum{color:var(--accent);font-size:.8rem;font-weight:600;letter-spacing:.5px}
+.qtext{font-size:1.02rem;margin:8px 0 14px;line-height:1.5}
+.opts{display:grid;gap:8px}
+.opt{background:#0d1117;border:1px solid var(--border);border-radius:8px;padding:12px 14px;cursor:pointer;transition:.15s;font-size:.95rem;line-height:1.4}
+.opt:hover{border-color:var(--accent)}
+.opt.sel{border-color:var(--accent);background:#13203a;box-shadow:0 0 0 1px var(--accent)}
+.bar{height:6px;background:var(--border);border-radius:3px;margin:18px 0 8px;overflow:hidden}
+.bar>div{height:100%;background:linear-gradient(90deg,#58a6ff,#bc8cff);width:0%;transition:.3s}
+.btn{display:block;width:100%;padding:14px;border:none;border-radius:10px;background:linear-gradient(90deg,#238636,#2ea043);color:#fff;font-size:1.05rem;font-weight:600;cursor:pointer;margin-top:16px}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.result{display:none}
+.type-hero{text-align:center;padding:28px 20px}
+.type-num{font-size:3.4rem;font-weight:800;background:linear-gradient(90deg,#58a6ff,#bc8cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.type-name{font-size:1.5rem;font-weight:700;margin-top:4px}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.chip{background:#0d1117;border:1px solid var(--border);border-radius:20px;padding:6px 14px;font-size:.85rem;color:var(--muted)}
+.chip b{color:var(--text)}
+.desc{line-height:1.65;color:#c9d1d9;font-size:.95rem}
+.scores{margin-top:16px}
+.srow{display:flex;align-items:center;gap:10px;margin-bottom:7px;font-size:.85rem}
+.srow .lbl{width:150px;color:var(--muted)}
+.srow .track{flex:1;height:8px;background:var(--border);border-radius:4px;overflow:hidden}
+.srow .fill{height:100%;background:var(--accent);border-radius:4px}
+.srow .val{width:34px;text-align:right;color:var(--text)}
+.disclaimer{color:var(--muted);font-size:.78rem;margin-top:18px;line-height:1.5;border-top:1px solid var(--border);padding-top:12px}
+.ai-box{background:#0d1117;border:1px solid var(--border);border-radius:8px;padding:14px;margin-top:14px;font-size:.9rem;line-height:1.6;color:#c9d1d9}
+.ai-box .tag{color:var(--gold);font-size:.75rem;font-weight:700;letter-spacing:.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Enneagram AI — Kişilik Tipi Motoru</h1>
+<div class="sub">23 zorunlu seçim · RHETI madde bankası (nthmost/rheti-python, MIT) · deterministik skorlama + AI kişisel yorum</div>
+</header>
+<div class="card" id="quiz"></div>
+<div class="bar"><div id="prog"></div></div>
+<button class="btn" id="submit" disabled>Sonucu Hesapla</button>
+<div class="result card" id="result"></div>
+</div>
+<script>
+const TYPE_MAP={A:[9,"Barışçıl / Uyumcu"],B:[6,"Sadık / Skeptik"],C:[3,"Başarılı / Achiever"],D:[1,"Isıhçı / Reformcu"],E:[4,"Bireyci / Romantik"],F:[2,"Yardımsever / Helper"],G:[8,"Meydan Okuyucu / Challenger"],H:[5,"Gözlemci / Araştırmacı"],I:[7,"Hevesli / Entuziast"]};
+const TR={1:["Isıhçı / Reformcu","İlkelerle living, oikeita ve mükemmeliyetçilik. İç eleştirmen güçlü; ideal olanı tutkuyla ararlar. Temel arzu: dürüstlük/adillik; temel korku: bozuk veya kusurlu olmak."],
+2:["Yardımsever","Sıcak, ilişkilerle uyumlu; başkalarının ihtiyacını önce görürler. Temel arzu: sevgiye değmek; temel korku: değersiz/sevilmez olmak."],
+3:["Başarılı","Hırslı, uyarlanabilir, imaj bilinçli; başarıyı ve tanınmayı hedeflerler. Temel arzu: değerli hissetmek; temel korku: başarısız olmak."],
+4:["Bireyci / Romantik","Duygusal, derin, kimlik arayışında; eksik bir parça hissi. Yaratıcı ve empatik. Temel arzu: kendilerini bulmak; temel korku: kimliksiz olmak."],
+5:["Gözlemci / Araştırmacı","Analitik, çekingen, bilgi biriktirici; dünyayı anlamak isterler. Temel arzu: yetkinlik; temel korku: beceriksizlik."],
+6:["Sadık / Skeptik","Sorumlu, güvenlik odaklı; riskleri ve güveni tararlar. Temel arzu: güvence; temel korku: güvensizlik/tek başına kalmak."],
+7:["Hevesli / Entuziast","Neşeli, maceracı, yeni deneyim avcısı; acıdan kaçarlar. Temel arzu:doyumlu/fırsatları kaçırmamak; temel korku: sınırlanmak/ıskalamak."],
+8:["Meydan Okuyucu","Güçlü, doğrudan, koruyucu; kontrolü ve adilliği savunurlar. Temel arzu: korumak/kendini savunmak; temel korku: zayıf/kontrolsüz olmak."],
+9:["Barışçıl / Uyumcu","Sakin, diplomatic, uzlaştırıcı; huzuru korurlar. Temel arzu: iç huzur; temel korku: çatışma/kopma."]};
+const TEMPERAMENT={1:"melankolik",2:"sanguin",3:"sanguin",4:"melankolik",5:"flegmatik",6:"melankolik",7:"sanguin",8:"kolerik",9:"flegmatik"};
+const WING={1:"4-9",2:"1-3",3:"2-4",4:"3-5",5:"4-6",6:"5-7",7:"6-8",8:"7-9",9:"8-1"};
+const QUESTIONS=[
+["Son zamanlarda romantik ve hayalperest oldum.","Pragmatik ve gerçekçi oldum","E","B"],
+["Çatışmaya girme eğilimindeyim.","Çatışmadan kaçınıyorum","G","A"],
+["Genelde diplomatik, çekici ve hırslıydım.","Genelde doğrudan, resmi ve idealistim","C","D"],
+["Odaklı ve yoğun olma eğilimindeydim.","Anlık ve eğlenceli olma eğilimindeydim","H","I"],
+["Misafirperver bir insanım; yeni arkadaşları hayatıma almak hoşuma gidiyor.","Gizli bir insanım; pek kimseyle kaynaşmadım","F","E"],
+["Olası sorunlar için endişelenmeyi bırakıp gevşemekte zorlanıyorum.","Olası sorunlar için kendimi güdümlemekte zorlanıyorum","B","B"],
+["Daha çok sokak zekalı bir hayatta kalanım.","Daha çok yüce idealistim","G","D"],
+["İnsanlara sevgimi göstermem gerekti.","İnsanlarla mesafe korumayı tercih ettim","F","H"],
+["Yeni bir deneyim karşısında kendime 'bana yarar mı' diye sordum.","Yeni bir deneyim karşısında kendime 'hoşuma gider mi' diye sordum","D","I"],
+["Kendime fazla odaklanma eğilimindeydim.","Başkalarına fazla odaklanma eğilimindeydim","E","A"],
+["Başkaları benim içgörüm ve bilgime güvendi.","Başkaları benim gücüm ve kararlılığıma güvendi","H","G"],
+["Kendimden fazla emin değilmiş gibi göründüm.","Kendimden fazla eminmiş gibi göründüm","B","D"],
+["Hedeften çok ilişki odaklıydım.","İlişkiden çok hedef odaklıydım","F","C"],
+["Kendimi çok iyi savunamadım.","Söyledim — başkalarının söyleme cesaret edemediğini söyledim","E","I"],
+["Seçenekleri değerlendirmeyi bırakıp net bir şey yapmakta zorlandım.","Rahatlayıp daha esnek olmakta zorlandım","H","D"],
+["Dikkatli ve tereddütlü olma eğilimindeydim.","Cesur ve baskın olma eğilimindeydim","B","G"],
+["Çok karışmaktan kaçınmam başkalarıyla sorun yaşama getirdi.","İnsanların bana dayanmasını istemem başkalarıyla sorun yaşama getirdi","A","F"],
+["Genelde işi bitirmek için duygularımı bir kenara bırakabildim.","Genelde harekete geçmeden önce duygularımı işlemem gerekti","C","E"],
+["Genelde metodik ve temkinliydim.","Genelde maceracı ve risk al 였ım","B","I"],
+["Destekleyici, veren, başkalarıyla yakınlık arayan bir insandım.","Ciddi, çekingen, konuları tartışmayı seven bir insandım","F","D"],
+["Sık sık güç direği olma ihtiyacı hissettim.","Sık sık kusursuz performans gösterme ihtiyacı hissettim","G","C"],
+["Genelde zor sorular sormak ve bağımsızlığımı korumak ilgilendirdi.","Genelde istikrarımı ve iç huzurumu korumak ilgilendirdi","H","A"],
+["Biraz kinik ve skeptik oldum.","Biraz şeker ve duygusal oldum","B","F"]];
+let answers=new Array(23).fill(null);
+const quiz=document.getElementById("quiz");
+function render(){
+ quiz.innerHTML=QUESTIONS.map((q,i)=>`<div class="card" style="margin-bottom:10px"><div class="qnum">Soru ${i+1}/23</div><div class="qtext">${q[0]}</div><div class="opts">
+ <div class="opt ${answers[i]===0?'sel':''}" onclick="pick(${i},0)">${q[1]}</div>
+ <div class="opt ${answers[i]===1?'sel':''}" onclick="pick(${i},1)">${q[3]}</div>
+ </div></div>`).join("");
+ document.getElementById("prog").style.width=(answers.filter(a=>a!==null).length/23*100)+"%";
+ document.getElementById("submit").disabled=answers.some(a=>a===null);
+}
+function pick(qi,ci){answers[qi]=ci;render();}
+window.pick=pick;
+document.getElementById("submit").onclick=()=>{
+ const scores={1:0,2:0,3:0,4:0,5:0,6:0,7:0,8:0,9:0};
+ QUESTIONS.forEach((q,i)=>{const code=i%2===0?null:null;const val=answers[i]===0?q[2]:q[3];scores[TYPE_MAP[val][0]]++;});
+ const ranked=Object.entries(scores).sort((a,b)=>b[1]-a[1]);
+ const top=+ranked[0][0], second=+ranked[1][0];
+ const maxS=ranked[0][1];
+ const r=document.getElementById("result");
+ r.style.display="block";
+ r.innerHTML=`<div class="type-hero"><div class="type-num">Tip ${top}</div><div class="type-name">${TR[top][0]}</div>
+ <div class="chips"><span class="chip">Kanat: <b>${WING[top]}</b></span><span class="chip">Mizaç: <b>${TEMPERAMENT[top]}</b></span><span class="chip">İkinci: <b>Tip ${second}</b> (${TR[second][0]})</span><span class="chip">Skor: <b>${maxS}/23</b></span></div></div>
+ <div class="desc">${TR[top][1]}</div>
+ <div class="scores">${ranked.map(([t,s])=>`<div class="srow"><span class="lbl">Tip ${t} — ${TYPE_MAP[Object.keys(TYPE_MAP).find(k=>TYPE_MAP[k][0]==+t)][1]}</span><div class="track"><div class="fill" style="width:${s/23*100}%"></div></div><span class="val">${s}</span></div>`).join("")}</div>
+ <div class="ai-box"><span class="tag">AI KİŞİSEL YORUM</span><br>${aiComment(top,second,scores)}</div>
+ <div class="disclaimer">Bu araç tıbbi/psikolojik tanı aracı değildir; RHETI madde bankasının (23 zorunlu seçim) deterministik skorlaması + şablon AI yorumudur. Kanat/mizaç şeması: pipeline/schema.py.</div>`;
+ r.scrollIntoView({behavior:"smooth"});
+};
+function aiComment(top,second,scores){
+ const t=TR[top][0], s=TR[second][0];
+ return `Sonucunuz ${top}. tip (${t}) baskın, ${second}. tip (${s}) ikinci. Bu kombinasyon, ${top===5||second===5?"gözlemci/araştırmacı enerjiyle ":  ""}karar verirken ${top===3||second===3?"hedef odaklılık, ":""}${top===9||second===9?"uzlaştırma, ":""}${top===8||second===8?"doğrudanlık, ":""}${top===6||second===6?"güven arama, ":""}${top===2||second===2?"ilişki odaklılık, ":""}${top===4||second===4?"duygusal derinlik, ":""}${top===7||second===7?"çesitlilik arayışı, ":""}${top===1||second===1?"ilke tutarlılığı, ":""}dengeli bir profil gösterir. Kanadınız ${WING[top]} olduğu için ${WING[top].split("-").map(w=>TR[+w][0]).join(" ve ")} tonları baskın tipinizi yumuşatır/sertleştirir. Mizaç: ${TEMPERAMENT[top]}.`;
+}
+render();
+</script>
+</body>
+</html>
