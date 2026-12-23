@@ -1,0 +1,25 @@
+{
+  "study": {
+    "question": "Enneagram tip yayılımı, ayırt edici geçerliği ve madde yapısı; BIG5 beş-faktör yapısı; literatür-pratik boşluğu",
+    "design": "observational",
+    "population": "JobCannon web test katılımcıları (self-selected), OpenPsychometrics BIG5 katılımcıları",
+    "unit_of_analysis": "respondent (response_id)",
+    "estimand": "tip oranları, ayırt edicilik (d), Cronbach alpha, PCA yüklemeleri",
+    "registration_url": null,
+    "reporting_guideline": "APA JARS (psikoloji/kesitsel)"
+  },
+  "data": [
+    {"artifact_id": "datasets/jobcannon-psychometric-dataset/enneagram.csv", "n": 4412, "privacy_class": "public"},
+    {"artifact_id": "datasets/rheti-python/questions.csv", "n": 46, "privacy_class": "public"},
+    {"artifact_id": "datasets/openpsychometrics/BIG5/data.csv", "n": 19720, "privacy_class": "public"},
+    {"artifact_id": "results/type_mentions_full.csv", "n": 1124, "privacy_class": "public"}
+  ],
+  "analysis": {
+    "primary_method": "chi_square_gof + welch_t + cronbach_alpha + pca + spearman",
+    "method_rationale": "Dağılım uniformite testi, tip-ici/top arası ayırt edicilik, madme-blok iç tutarlılığı, faktör yapısı, literatür-sıra korelasyonu",
+    "multiplicity_family_and_control": "A2 ailesi (9 Welch t) Holm-Bonferroni; A3/A4 keşifsel",
+    "seed": null,
+    "software_environment_id": "academic-stat-agent venv (pandas 3.0.6, scipy 1.18.1, numpy 2.5.4)"
+  },
+  "approval": {"status": "approved", "reviewer": "user directive: 'analiz sorularını kanıta dayalı oluştur, çalışmaya başla' (2026-12-23)"}
+}
