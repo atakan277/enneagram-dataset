@@ -27,3 +27,4 @@ JobCannon MBTI,GitHub PeterKolomiets/jobcannon-psychometric-dataset (MIT),MIT,17
 JobCannon EQ,GitHub PeterKolomiets/jobcannon-psychometric-dataset (MIT),MIT,3100,eq item-level,datasets/jobcannon-psychometric-dataset/eq.csv
 JobCannon DISC,GitHub PeterKolomiets/jobcannon-psychometric-dataset (MIT),MIT,5444,disc item-level,datasets/jobcannon-psychometric-dataset/disc.csv
 JobCannon RIASEC,GitHub PeterKolomiets/jobcannon-psychometric-dataset (MIT),MIT,5891,riasec item-level,datasets/jobcannon-psychometric-dataset/riasec.csv
+IPIP Big Five latent profiles (foresthais),"GitHub foresthais (EFA+GMM, ~1M yanıtlı Kaggle IPIP verisi)",repo lisansı belirsiz; veri Kaggle tunguz/big-five-personality-test,1015341,50 item IPIP OCEAN,datasets/Psychometric-Structure-and-Latent-Profiles-on-Personality-Questionnaire-Data/README.md
