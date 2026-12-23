@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site moved</title>
+  <meta name="robots" content="noindex, follow">
+</head>
+
+<body>
+  <main class="container">
+    <div class="error-page">
+      <div class="title">
+        <h2>We've</h2>
+        <h2>Moved</h2>
+      </div>
+      <div class="error-cont">
+        <p style="font-size: 2.5vh; font-weight: 500;">OUR JOURNAL HAS A NEW HOME</p>
+        <p style="margin-top: 10px; color: #aaaaaa; font-size: 1.8vh; font-weight: 200;">Discover our new website, with
+          enhanced features</p>
+        <p style="color: #aaaaaa; font-size: 1.8vh; font-weight: 200;">and an improved reading experience.</p>
+      </div>
+      <div class="link-button">
+        <a href="https://lnep.ewaoa.com/article/view/28170.pdf">
+          CONTINUE TO THE NEW PAGE →
+        </a>
+      </div>
+    </div>
+    <div class="right">
+      <img class="logo"
+        src="https://eliwise-journal.oss-cn-hongkong.aliyuncs.com/press/ewadirect/img/846bd25ee85524d218c4f7822064611e_0d6185.png"
+        alt="">
+      <img class="books"
+        src="https://eliwise-journal.oss-cn-hongkong.aliyuncs.com/press/ewadirect/img/345cc6830c97f72caee6bfc52b2aad0a_9da202%20.webp"
+        alt="">
+    </div>
+  </main>
+</body>
+<style scoped>
+  html,
+  body,
+  .container {
+    padding: 0;
+    margin: 0;
+    height: 100%;
+  }
+
+  h1,
+  h2,
+  p {
+    margin: 0;
+  }
+
+  .container {
+    display: flex;
+    background: url('https://eliwise-journal.oss-cn-hongkong.aliyuncs.com/press/ewadirect/img/9138d48c4543a458393e610d244e22c4_a9fc15.webp') no-repeat;
+    background-size: cover;
+  }
+
+  .error-page {
+    width: 50vw;
+    margin-top: 12vh;
+    margin-left: 8vw;
+  }
+
+  .error-page .title {
+    font-size: 4vh;
+    font-weight: 700;
+    color: #ffffff;
+  }
+
+  .error-page .title::before {
+    content: '';
+    display: block;
+    width: 4vw;
+    height: 2px;
+    background-color: #ffffff;
+  }
+
+  .error-page .title::after {
+    content: '';
+    display: block;
+    width: 4vw;
+    height: 2px;
+    background-color: #ffffff;
+  }
+
+  .error-page .error-cont {
+    color: #ffffff;
+    margin-top: 4vh;
+  }
+
+  .link-button {
+    display: inline-block;
+    width: auto;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 1vh;
+    margin-top: 5vh;
+  }
+
+  .link-button a {
+    color: #333333;
+    font-size: 1.8vh;
+    padding: 16px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .right {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .right .logo {
+    width: 15vw;
+    margin-top: 10vh;
+    margin-right: 8vw;
+  }
+
+  .right .books {
+    width: 32vw;
+  }
+</style>
+
+</html>
