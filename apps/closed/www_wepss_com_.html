@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+	<title>Enneagram Personality Assessment & Test | Comprehensive & Validated by Buros | WEPSS.com</title>
+	<meta name="keywords" content="enneagram, enneagram test, enneagram inventory, enneagram personality test, enneagram scales, enneagram questionnaire, enneagram assessment,The Good Person,The Loving Person,The Effective Person,The Original Person,The Wise Person,The Loyal Person,The Joyful Person,The Powerful Person,The Peaceful Person">
+	<meta name="description" content="The Enneagram is one of the most useful tools for understanding personality styles at work, in relationships, and for self-awareness. The WEPSS is a standardized, reliable, and valid Enneagram inventory, the only one published by a major psychological test company and reviewed in Buros&#39;s Mental Measurements Yearbook, a respected authority in the testing field.">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+	<script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+	<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+	<script>
+	$( function() {
+		$( "#datepicker" ).datepicker();
+	} );
+	$( function() {
+		$( "#datepicker2" ).datepicker();
+	} );
+	</script>
+	<link rel="stylesheet" type="text/css" href="/style.css" title="style sheet">
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+	<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+
+
+	<script src="https://kit.fontawesome.com/7168edc054.js" crossorigin="anonymous"></script>
+	<script src="https://www.google.com/recaptcha/api.js"></script>
+
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-9LFKSB3ELB"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+	
+		gtag('config', 'G-9LFKSB3ELB');
+	</script>
+
+
+	</head>
+<body style="background-image: url('/images/dev_site_bg.png');">
+<div style="background-color:#ffff00;text-align:center;font-size:10pt;font-weight:bold;font-style:italic;" id="simple-banner"></div>
+
+<script type="application/javascript">
+bannerexpires='-539880';
+var d = new Date();
+var first_week = d.getDate();
+var the_day = d.getDay();
+
+window.onload=function() {
+
+	if((first_week <= 7 && the_day == 0) || (bannerexpires > 0))
+	{
+		if(bannerexpires>0)
+		{
+			// OOB; Show Arbitrary Banner:
+			document.getElementById('simple-banner').innerHTML = "<b style='font-size:14pt;'>Servers down for patches, 12/12/25, 11:40p EDT for up to 2h</b>"
+		} else {
+			// First Sunday of the month; show service period banner
+			document.getElementById('simple-banner').innerHTML = "<b style='font-size:14pt;'>Server down for required maintenance, " + d.toLocaleDateString('en-US') + ", 11:30p US-eastern, for ~2h</b>"
+		};
+		
+	} else {
+		// It's not the first sunday, remove placeholder banner.
+		document.getElementById('simple-banner').remove();
+	}
+}
+</script>
+
+<div id="dhtmltooltip"></div>
+<script type="text/javascript">
+
+/***********************************************
+* Cool DHTML tooltip script- ? Dynamic Drive DHTML code library (www.dynamicdrive.com)
+* This notice MUST stay intact for legal use
+* Visit Dynamic Drive at http://www.dynamicdrive.com/ for full source code
+***********************************************/
+
+var offsetxpoint=-60 //Customize x offset of tooltip
+var offsetypoint=20 //Customize y offset of tooltip
+var ie=document.all
+var ns6=document.getElementById && !document.all
+var enabletip=false
+if (ie||ns6)
+var tipobj=document.all? document.all["dhtmltooltip"] : document.getElementById? document.getElementById("dhtmltooltip") : ""
+
+function ietruebody(){
+return (document.compatMode && document.compatMode!="BackCompat")? document.documentElement : document.body
+}
+
+function showTip(theTitle, theText, thecolor, thewidth){
+	if (ns6||ie){
+		if (typeof thewidth!="undefined") tipobj.style.width=thewidth+"px"
+		if (typeof thecolor!="undefined" && thecolor!="") tipobj.style.backgroundColor=thecolor
+		if (theTitle==""){
+			tipobj.innerHTML=theText
+		} else {
+			tipobj.innerHTML="<b><u>"+theTitle+"</u></b><br>"+theText
+		}
+	enabletip=true
+	return false
+	}
+}
+
+function positiontip(e){
+if (enabletip){
+	var curX=(ns6)?e.pageX : event.clientX+ietruebody().scrollLeft;
+	var curY=(ns6)?e.pageY : event.clientY+ietruebody().scrollTop;
+	//Find out how close the mouse is to the corner of the window
+	var rightedge=ie&&!window.opera? ietruebody().clientWidth-event.clientX-offsetxpoint : window.innerWidth-e.clientX-offsetxpoint-20
+	var bottomedge=ie&&!window.opera? ietruebody().clientHeight-event.clientY-offsetypoint : window.innerHeight-e.clientY-offsetypoint-20
+
+	var leftedge=(offsetxpoint<0)? offsetxpoint*(-1) : -1000
+
+	//if the horizontal distance isn't enough to accomodate the width of the context menu
+	if (rightedge<tipobj.offsetWidth)
+	//move the horizontal position of the menu to the left by it's width
+	tipobj.style.left=ie? ietruebody().scrollLeft+event.clientX-tipobj.offsetWidth+"px" : window.pageXOffset+e.clientX-tipobj.offsetWidth+"px"
+	else if (curX<leftedge)
+	tipobj.style.left="5px"
+	else
+	//position the horizontal position of the menu where the mouse is positioned
+	tipobj.style.left=curX+offsetxpoint+"px"
+
+	//same concept with the vertical position
+	if (bottomedge<tipobj.offsetHeight)
+	tipobj.style.top=ie? ietruebody().scrollTop+event.clientY-tipobj.offsetHeight-offsetypoint+"px" : window.pageYOffset+e.clientY-tipobj.offsetHeight-offsetypoint+"px"
+	else
+	tipobj.style.top=curY+offsetypoint+"px"
+	tipobj.style.visibility="visible"
+	}
+}
+
+function hideTip(){
+	if (ns6||ie){
+		enabletip=false
+		tipobj.style.visibility="hidden"
+		tipobj.style.left="-1000px"
+		tipobj.style.backgroundColor=''
+		tipobj.style.width=''
+	}
+}
+
+document.onmousemove=positiontip
+</script>
+<script type="text/javascript">
+function ShowHide(id){
+if (document.all){
+	if(document.all[id].style.display == 'none'){
+		document.all[id].style.display = '';
+	} else {
+		document.all[id].style.display = 'none';
+	}
+	return false;
+} else if (document.getElementById){
+	if(document.getElementById(id).style.display == 'none'){
+		document.getElementById(id).style.display = 'block';
+	} else {
+		document.getElementById(id).style.display = 'none';
+	}
+	return false;
+	}
+}
+
+</script>
+<div class="w3-container" style="text-align:center;">&nbsp;<a href="language.asp?language=da" title="Dansk"><img src="images/flag-da.png" alt="Dansk" style="opacity:0.25; filter:alpha(opacity=25)" /></a>&nbsp;<a href="language.asp?language=en" title="English"><img src="images/flag-en.png" alt="English" /></a>&nbsp;<a href="language.asp?language=de" title="Deutsche"><img src="images/flag-de.png" alt="Deutsche" style="opacity:0.25; filter:alpha(opacity=25)" /></a>&nbsp;<a href="language.asp?language=es" title="Español"><img src="images/flag-es.png" alt="Español" style="opacity:0.25; filter:alpha(opacity=25)" /></a>&nbsp;</div>
+<center>
+<div class="w3-bar w3-light-gray w3-content">
+  <a href="https://www.wepss.com/index.asp" class="w3-bar-item w3-button w3-hide-small" title="Return to the Main Page">Home</a>
+  <a href="https://www.wepss.com/index.asp" class="w3-bar-item w3-button w3-hide-large w3-hide-medium" title="Return to the Main Page"><i class="fas fa-home"></i></a>
+
+
+
+    <div class="w3-dropdown-hover w3-mobile w3-hide-small">
+      <button class="w3-button w3-hide-small">About WEPSS <i class="fas fa-caret-down"></i></button>
+      <div class="w3-dropdown-content w3-bar-block w3-dark-grey">
+
+	<a href="https://www.wepss.com/aboutWEPSS.asp" class="w3-bar-item w3-button w3-hide-small" title="More information about the Wagner Enneagram Personality Style Scales">About WEPSS</a>
+	<a href="https://www.wepss.com/aboutENNEAGRAM.asp" class="w3-bar-item w3-button w3-hide-small" title="Information about the Enneagram and its Origins">About Enneagram</a>
+	<a href="https://www.wepss.com/about.asp" class="w3-bar-item w3-button w3-hide-small" title="All about Dr. Jerome Wagner, the creator of WEPSS">About Author</a>
+	<a href="https://www.wepss.com/resources.asp" class="w3-bar-item w3-button w3-hide-small" title="Additional Resources">Publications</a>  <a href="http://www.enneagramspectrum.com/trainings/" class="w3-bar-item w3-button w3-hide-small" target="_new" title="Training">Training</a>
+
+	<a href="https://www.wepss.com/faq.asp" class="w3-bar-item w3-button w3-hide-small" title="Frequently Asked Questions">F.A.Q.</a>      </div>
+    </div>
+  <a href="https://www.wepss.com/contact.asp" class="w3-bar-item w3-button w3-hide-small" title="How to contact us with questions, comments, or concerns">Contact Us</a>
+  <a href="https://www.wepss.com/buy.asp" class="w3-bar-item w3-button w3-hide-small" title="Purchase WEPSS Test Codes">Purchase WEPSS</a>
+
+
+  <a href="https://www.wepss.com/news.asp" class="w3-bar-item w3-button w3-hide-small" title="News about functionality changes in WEPSS!"><span class="rainbow">NEW NEWS!</span></a>
+  <a href="https://www.wepss.com/news.asp" class="w3-bar-item w3-button w3-hide-large w3-hide-medium" title="News about functionality changes in WEPSS!"><span class="rainbow"><i class="fas fa-rss-square"></i></span></a>
+<a href="/login.asp" class="w3-bar-item w3-button w3-green" title="Log In"><i class="fas fa-sign-in-alt"></i>&nbsp;Log In</a>
+  <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="myFunction()">&nbsp;&#9776;</a>
+</div>
+
+<div id="demo" class="w3-bar-block w3-light-gray w3-hide w3-hide-large w3-hide-medium">
+  <a href="https://www.wepss.com/aboutWEPSS.asp" class="w3-bar-item w3-button">About WEPSS</a>
+  <a href="https://www.wepss.com/aboutENNEAGRAM.asp" class="w3-bar-item w3-button">About Enneagram</a>
+  <a href="https://www.wepss.com/about.asp" class="w3-bar-item w3-button">About Author</a>
+  <a href="https://www.wepss.com/resources.asp" class="w3-bar-item w3-button">Publications</a>
+  <a href="http://www.enneagramspectrum.com/trainings/" class="w3-bar-item w3-button" title="Training">Training</a>
+  <a href="https://www.wepss.com/contact.asp" class="w3-bar-item w3-button">Contact Us</a>
+  <a href="https://www.wepss.com/faq.asp" class="w3-bar-item w3-button">F.A.Q.</a>
+  <a href="https://www.wepss.com/buy.asp" class="w3-bar-item w3-button">Purchase WEPSS</a>
+
+
+<a href="/login.asp" class="w3-bar-item w3-button"><i class="fas fa-sign-in-alt"></i>&nbsp;Log In</a>
+
+</div>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("demo");
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+}
+</script>
+
+</center>
+<!-- ----------------  End of Menu ----------------- -->
+
+
+
+<div class="w3-container w3-mobile"><a href="https://www.wepss.com/" title="Return to the Main Page"><center><img src="/images/LogoFullNoBG.png" border="0" class="w3-image" style="width:750px;"></center></a></div>
+
+<br>
+<div class="w3-container w3-mobile" style="text-align:justify;">
+<h1><center><h1>Welcome!</h1></center></h1> 
+
+
+
+<section class="w3-container w3-mobile" style="text-align:justify;">The Enneagram is one of the most useful tools for understanding personality styles at work, in relationships, and for self-awareness. The WEPSS is a standardized, reliable, and valid Enneagram inventory, the only one published by a major psychological test company and reviewed in Buros&rsquo;s Mental Measurements Yearbook, a respected authority in the testing field.<br><br> The WEPSS measures the resourceful and less-resourceful characteristics of each of the nine Enneagram styles. 97% of those who take the WEPSS identify with one of their top 3 scores. NOW you can click on links in your test report to view your 2nd and 3rd highest score as your favored style, giving you a totally different profile so you can determine which one fits you best. For one low cost you get 3 tests for the price of 1! Also included is an extended section explaining how to interpret your WEPSS scores. If you have taken the WEPSS previously, you can log into your account and view these updated features which have been automatically added to your results.<br><br></section>
+<section class="w3-container w3-mobile" style="text-align:justify;">The WEPSS can be purchased for single use and in multiple copies by individuals, consultants, and workshop presenters. Results and interpretation are immediately accessible online and via email. The test is currently available in English, Spanish, German, and Danish in the online version (Click on Flags At Top!).<br><br></section>
+<section class="w3-container w3-mobile"><center><a href="buy.asp" style="color:rgb(80,15,125);font-size:16pt;font-weight:bold;">Purchase the WEPSS</a></center></section>
+
+<br />
+<br />
+<br />
+
+</div>
+
+<br />
+<br />
+<br />
+
+<div class="w3-container w3-row" style="text-align:center;">
+  <div class="w3-third w3-container" style="font-size:8pt;text-decoration:underline;">
+    <a href="https://www.wepss.com/copyright.asp" style="font-size:8pt;text-decoration:underline;">&copy; 2026 WEPSS.COM</a>
+  </div>
+  <div class="w3-third w3-container" style="font-size:28pt;">
+  <a href="https://www.facebook.com/WEPSSenneagram/" target="_new"><i class="fa fa-facebook-square" style="color:#4267B2;"></i></a>
+  </div>
+  <div class="w3-third w3-container">
+    <a href="https://www.wepss.com/contact.asp" style="font-size:8pt;text-decoration:underline;">Contact Us</a>
+  </div>
+</div>
+
+</body>
+</html>
