@@ -40,3 +40,9 @@
 - manifest **1.083** (849 OA PDF + 234 XML; tur 7: +105), disk==manifest
 - v1.0 tag güncellendi + push; RAG ingest güncel (5289)
 - run_all: papers=1083 videos=30 transcripts=34 catalog=22 apks=4 closed=8
+
+## 2026-12-23 09:0x — Tur 4 FİNAL: OpenAlex tur 8
+- manifest **1.123** (889 OA PDF + 234 XML; tur 8: +40), disk==manifest
+- v1.0 tag güncellendi + push; RAG ingest güncel
+- run_all: papers=1123 videos=30 transcripts=34 catalog=22 apks=4 closed=8
+- Corpus tükendi: 92 → 1.123 (8 OpenAlex turu + PubMed/Europe PMC)
