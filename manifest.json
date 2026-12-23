@@ -12714,5 +12714,16 @@
     "query": "s2:enneagram temperament",
     "fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4342262/pdf/nihms641558.pdf",
     "license": "S2 OA"
+  },
+  {
+    "pmid": "",
+    "title": "",
+    "pmc": "",
+    "file": "CR_10.5455_pbs.20240923031422.pdf",
+    "sha256": "b9cdf9d357ced2f76365752523d0c63c008cda7017aca3e01f5a258594e8c4d1",
+    "bytes": 428647,
+    "query": "crossref",
+    "fulltext_url": "",
+    "license": "CC-BY (Crossref)"
   }
 ]
