@@ -25,3 +25,9 @@
 - apps/closed: RHETI sayfa+3MB bundle, iEQ9 sayfa+2 JS, WEPSS, Enneagram Spectrum — SHA256 + erişim notu
 - OpenAlex tur 4+5 arka planda sürüyor (şu an 201 OA PDF); bitince manifest final + v1.0 tag
 - run_all: papers=339 videos=30 transcripts=34 catalog=22 apks=4 closed=8; pytest 3/3
+
+## 2026-12-23 08:1x — Tur 3 FİNAL: v1.0
+- OpenAlex tur 4+5+6: manifest **792** (558 OA PDF + 234 XML; disk-rehydrate 142 dahil), papers/ ~700 MB
+- `v1.0` tag push; RAG ingest güncel (count 5289)
+- run_all: papers=792 videos=30 transcripts=34 catalog=22 apks=4 closed=8; pytest 3/3; ad-hoc scratch verify OK
+- Kalan opsiyonel: YouTube 19 videosuz transkript (bot bloğu), Git LFS (XAPK 65 MB)
