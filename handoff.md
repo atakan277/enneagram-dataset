@@ -35,3 +35,8 @@
 ## 2026-12-23 08:3x — Opsiyonel kapanış: LFS + transkript doğrulama
 - Git LFS: *.xapk/*.apk .gitattributes + `git lfs migrate import --everything`; XAPK artık pointer (133 B), force-push + v1.0 tag güncel
 - Transkript: 30/30 video id eşleşmesi doğrulandı (eksik 0)
+
+## 2026-12-23 08:5x — Tur 4: OpenAlex tur 7
+- manifest **1.083** (849 OA PDF + 234 XML; tur 7: +105), disk==manifest
+- v1.0 tag güncellendi + push; RAG ingest güncel (5289)
+- run_all: papers=1083 videos=30 transcripts=34 catalog=22 apks=4 closed=8
