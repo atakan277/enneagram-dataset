@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html data-beasties-container>
+
+<head>
+  <meta charset="UTF-8">
+  <base href="/">
+  <title>DSpace</title>
+  <meta name="viewport" content="width=device-width,minimum-scale=1">
+  <meta http-equiv="cache-control" content="no-store">
+<link rel="stylesheet" href="styles.f3b1fba60ec7970c.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.f3b1fba60ec7970c.css"></noscript><script id="hashed-file-mapping" type="application/json">{"assets/config.json":"assets/config.071573508a49c52f51b77c7ad5d64c31.json","dspace-theme.css":"dspace-theme.8c1cb6e1dc49b980f617dc0e423e3999.css"}</script><link rel="preload" as="fetch" href="assets/config.071573508a49c52f51b77c7ad5d64c31.json" crossorigin="anonymous" class="hfm"><link rel="prefetch" as="style" href="dspace-theme.8c1cb6e1dc49b980f617dc0e423e3999.css" class="hfm"></head>
+
+<body>
+  <ds-app></ds-app>
+<script src="runtime.c37432033d566345.js" type="module"></script><script src="polyfills.eb857a8d2c0a4e05.js" type="module"></script><script src="main.3ae3e10a2545384a.js" type="module"></script></body>
+
+
+
+</html>

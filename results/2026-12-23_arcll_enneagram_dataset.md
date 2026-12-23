@@ -15,7 +15,9 @@ Enneagram, mizaç (temperament) ve kişilik testi literatürü + ham veri setler
   - com.mozartit.ninepersonalty 3.5.3.1 — Java, jadx 10.242 dosya, lokal soru AllConstants.java (ÇN/EN).
   - com.techcare24.enneagram 2.3 — Java, jadx 6.936 dosya, lokal (item_question.xml).
   - com.mi.enneapppro 6.38 (EnneaApp) — React Native, jadx 15.028 dosya, api.enneaapp.com two_question_test.
-- **videos/**: 30 YouTube kaydı (video_id/başlık/kanal/süre/görüntüleme) + 11 .vtt transkript.
+- **videos/**: 30 YouTube kaydı (video_id/başlık/kanal/süre/görüntüleme) + **30/30 .vtt transkript** (12'si 429 sonrası retry ile tamamlandı).
+- **apps/closed/**: 8 dosya — RHETI (tests.enneagraminstitute.com sayfa+3MB bundle), iEQ9 (sayfa+app.js+transaction.js), WEPSS, Enneagram Spectrum; hepsi SHA256'lı, erişim notlu (soru metinleri sunucu-taraflı, web test).
+- **pipeline/run_all.py**: papers=339 videos=30 transcripts=34 catalog_rows=22 apks=4 closed_files=8 — pytest 3/3 yeşil.
 - **pipeline/**: schema.py (9 tip + wing + temperament), pytest 3/3 yeşil, run_all.py tek komut.
 
 ## Yöntem notları
