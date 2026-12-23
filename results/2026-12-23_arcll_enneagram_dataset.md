@@ -4,7 +4,7 @@
 Enneagram, mizaç (temperament) ve kişilik testi literatürü + ham veri setleri + Android APK'ları tek depoda toplandı. Repo: https://github.com/atakan277/enneagram-dataset
 
 ## Sayımlar (doğrulanmış)
-- **papers/**: **792 kayıt** — 234 XML (PubMed 12 sorgu + Europe PMC 4 sorgu; 32 CC-BY tam metin) + **558 OpenAlex OA PDF** (tur 1-4, best_oa_location fallback; SHA256'lı manifest).
+- **papers/**: **978 kayıt** — 234 XML (PubMed 12 sorgu + Europe PMC 4 sorgu; 32 CC-BY tam metin) + **744 OpenAlex OA PDF** (tur 1-4, best_oa_location fallback; SHA256'lı manifest).
 - **datasets/catalog.csv**: 22 satır. En değerli ham veriler:
   - JobCannon `enneagram.csv`: 4.413 satır, 20 soru item-level cevap + 9 tip skoru, locale/year meta (MIT repo).
   - RHETI item bank `questions.csv`: 180+ soru + şık + tip değeri + Python scorer (nthmost/rheti-python).

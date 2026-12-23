@@ -1,0 +1,504 @@
+<!-- Contact Form Submit Sec Start -->
+
+
+<!-- Contact Form Submit Sec End -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+    <title>Srinivas University Journals</title>
+  <meta name="description" content="Srinivas University Journals" />
+  <meta name="keywords" content="Srinivas University Journals, supublication.com" />
+  
+    <!-- Google / Search Engine Tags -->
+	<meta itemprop="name" content="Srinivas University Journals">
+	<meta itemprop="description" content="Srinivas University Journals">
+	<meta itemprop="image" content="http://journals.supublication.com.com/assets/img/featured.png">
+
+	<!-- Facebook Meta Tags -->
+	<meta property="og:url" content="https://journals.supublication.com.com">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Srinivas University Journals">
+	<meta property="og:description" content="Srinivas University Journals">
+	<meta property="og:image" content="http://journals.supublication.com.com/assets/img/featured.png">
+
+	<!-- Twitter Meta Tags -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Srinivas University Journals">
+	<meta name="twitter:description" content="Srinivas University Journals">
+	<meta name="twitter:image" content="http://journals.supublication.com.com/assets/img/featured.png">
+  
+  <link rel="icon" href="https://supublication.com/assets/img/fevicon.png" type="image/x-icon"/>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://supublication.com/assets/css/style.css">
+  
+  <link href="https://supublication.com/assets/css/owl.carousel.min.css" rel="stylesheet">
+  <link href="https://supublication.com/assets/css/owl.theme.default.min.css" rel="stylesheet">
+  <link href="https://supublication.com/assets/css/owl-carousel/1.3.3/owl.transitions.css" rel="stylesheet">
+  <link href="https://supublication.com/assets/css/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700,900&display=swap" rel="stylesheet">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/js/bootstrap.min.js"></script>
+  <script src="https://supublication.com/assets/js/aos.js"></script>
+  <script src="https://supublication.com/assets/js/owl.carousel.min.js"></script>
+  <script src="https://supublication.com/assets/js/jquery.matchHeight-min.js"></script>
+
+  <script>
+  $(window).scroll(function(){
+	  if ($(window).width() > 100) 
+	  {
+ 
+    if ($(window).scrollTop() >= 70) 
+	{
+     $('.T-Menu').addClass('fixed-header');
+    }
+    else {
+       $('.T-Menu').removeClass('fixed-header');
+    }
+	  }
+});
+</script>
+
+<script>
+$(window).scroll(function() {
+    if ($(this).scrollTop() > 50 ) {
+        $('.scrolltop:hidden').stop(true, true).fadeIn();
+    } else {
+        $('.scrolltop').stop(true, true).fadeOut();
+    }
+});
+$(function(){$(".scroll").click(function(){$("html,body").animate({scrollTop:$("body").offset().top},"7000");return false})})
+</script>
+   
+ 
+ <script>
+ $(document).ready(function () {
+  $(".navbar-nav li a").click(function(event) {
+    $(".navbar-collapse").collapse('hide');
+  });
+});
+ </script>
+ 
+</head>
+<body id="home">
+
+<!-- <div id="preloader">
+  <div id="status">&nbsp;</div>
+</div> -->
+
+<div class="T-Menu">
+	<header>
+		<div class="container">
+			<nav class="navbar navbar-expand-md navbar-dark">
+			  <a class="navbar-brand" href="https://supublication.com/"><img src="https://supublication.com/assets/img/logo.png" class="img-fluid"></a>
+			  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+				<span class="navbar-toggler-icon"></span>
+			  </button>
+			  <div class="collapse navbar-collapse" id="collapsibleNavbar">
+				<ul class="navbar-nav ml-auto">
+				  <li class="nav-item">
+					<a class="nav-link scrollitem" href="https://supublication.com/#home">HOME</a>
+				  </li>
+				  <li class="nav-item">
+					<a class="nav-link scrollitem" href="https://supublication.com/#about">ABOUT</a>
+				  </li>
+				  <li class="nav-item">
+					<a class="nav-link scrollitem" href="https://supublication.com/#journals">JOURNALS</a>
+				  </li>
+				  <li class="nav-item BT-Btn">
+					<a class="nav-link scrollitem" href="https://supublication.com/#contact">CONTACT</a>
+				  </li>
+				</ul>
+			  </div>  
+			</nav>
+		</div>
+	</header>
+</div>
+
+
+
+<!-- Slider section Start -->
+<div class="Slider-Sec" id="home">
+	<div class="Desktop-Banner">
+		<div class="Image-Sec">
+			<img src="assets/img/banner/manuscript-communicator.jpg" class="img-fluid" alt="Srinivas University Journals">
+		</div>
+		<div class="Content-Sec">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-7">
+						<div class="Outer-Box">
+							<h2 class="Heading2">SRINIVAS UNIVERSITY JOURNALS</h2>
+							<p class="Text">Srinivas University journal published under Srinivas Publication; all these research e-journals are the major platform to publish and share research content. Srinivas University playing a role in publishing a research content of interdisciplinary research to advance the research to its next level.</p>
+							<ul class="Btn-Sec">
+								<li><a href="#journals" class="Button scrollitem">JOURNALS</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="Mobile-Banner">
+		<div class="Image-Sec">
+			<img src="assets/img/banner/manuscript-communicator-mobile.jpg" class="img-fluid" alt="Srinivas University Journals">
+		</div>
+		<div class="Content-Sec">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-7">
+						<div class="Outer-Box">
+							<h2 class="Heading2">SRINIVAS UNIVERSITY JOURNALS</h2>
+							<p class="Text">Srinivas University journal published under Srinivas Publication; all these research e-journals are the major platform to publish and share research content. Srinivas University playing a role in publishing a research content of interdisciplinary research to advance the research to its next level.</p>
+							<ul class="Btn-Sec">
+								<li><a href="#journals" class="Button scrollitem">JOURNALS</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+<div id="about" class="scroll-id">
+	<div class="About-Sec">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="Outer-Box" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000" data-aos-once="true">
+						<h1 class="Heading">About Us</h1>
+						<p class="Text">Srinivas University, Mangalore, is a Private Research and skill focused University in Mangalore, Karnataka, India established in 2013 by Karnataka State Act. Srinivas University is the flagship of 18 Srinivas Group of Institutions started by A. Shama Rao Foundation, Mangalore, India, a private Charitable Trust founded in 1988 by an Eminent Chartered Accountant A. Raghavendra Rao. A. Shama Rao Foundation has started many professional colleges in Mangalore which include Srinivas Institute of Medical Sciences and Research Center, Srinivas Institute of Dental Sciences, Srinivas Institute of Technology, Srinivas College of Pharmacy, Srinivas Institute of Nursing Sciences, A Shama Rao Nursing School, Srinivas Integrated Campus, Srinivas College of Hotel Management, Vijayalakshmi Institute of Hospitality Sciences, Srinivas First Grade College, Srinivas School of Engineering, Srinivas Institute of Management Studies, Srinivas College of Physiotherapy, Srinivas School of Business, Srinivas School of Management, Srinivas College of Education, Srinivas Institute of Social Work.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<div class="Highlights" id="journals">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12" data-aos="fade-up" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+				<h2 class="Main-Heading">Journals</h2>
+			</div>
+		</div>
+	</div>
+	
+	<div class="White-Bg Gray-Bg">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-4 LS align-self-center" data-aos="fade-up-right" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<img src="assets/img/journals/IJHSP.png" class="img-fluid mx-auto d-block" alt="Srinivas University Journals">
+					</div>
+				</div>
+				<div class="col-md-6 align-self-center RS" data-aos="fade-up-left" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<h2 class="Heading">International Journal of Health Sciences and Pharmacy (IJHSP)</h2>
+						<p class="Text">IJHSP is an international open-access bi-annually online refereed journal that accepts research works from scholars, academicians in their respective expertise of studies. IJHSP aims to bring pure academic research and more practical publications. So it covers the full range of research applied to various sciences that meet future demands. All submitted articles should report original, previously unpublished (experimental or theoretical) research and results. All the submissions in the scope of IJHSP will be peer-reviewed. All submissions are also checked for plagiarism. </p>
+						<ul>
+							<li><strong>Online ISSN:</strong> 2581-6411</li>
+							<li><strong>Frequency:</strong> Bi-annual</li>
+						</ul>
+						<a href="https://ijhsp.supublication.com/" class="Btn btn" target="_blank">Visit Site</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="White-Bg">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-4 LS align-self-center" data-aos="fade-up-right" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<img src="assets/img/journals/IJMTS.png" class="img-fluid mx-auto d-block" alt="Srinivas University Journals">
+					</div>
+				</div>
+				<div class="col-md-6 align-self-center RS" data-aos="fade-up-left" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<h2 class="Heading">International Journal of Management, Technology and Social Sciences (IJMTS)</h2>
+						<p class="Text">IJMTS is an international, online, double-blind peer-reviewed, open-access, quarterly refereed research journal. IJMTS publishes research papers in the field Management, Technology, Education, and Social Sciences. </p>
+						<ul>
+							<li><strong>Online ISSN:</strong> 2581-6012</li>
+							<li><strong>Frequency:</strong> Quarterly</li>
+						</ul>
+						<a href="https://ijmts.supublication.com/" class="Btn btn" target="_blank">Visit Site</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="White-Bg Gray-Bg">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-4 LS align-self-center" data-aos="fade-up-right" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<img src="assets/img/journals/IJCSBE.png" class="img-fluid mx-auto d-block" alt="Srinivas University Journals">
+					</div>
+				</div>
+				<div class="col-md-6 align-self-center RS" data-aos="fade-up-left" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<h2 class="Heading">International Journal of Case Studies in Business, IT and Education (IJCSBE)</h2>
+						<p class="Text">IJCSBE is an international, open-access, bi-annual, online refereed journal. IJCSBE aims to bring pure academic research and more practical publications in the area of Business, Information Technology, and Education especially Case studies. So it covers the full range of research applied to various sciences that meet the future demands. All submitted articles should report original, previously unpublished (experimental or theoretical or Case studies) research and results. </p>
+						<ul>
+							<li><strong>Online ISSN:</strong> 2581-6942</li>
+							<li><strong>Frequency:</strong> Bi-annual</li>
+						</ul>
+						<a href="https://ijcsbe.supublication.com/" class="Btn btn" target="_blank">Visit Site</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="White-Bg">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-4 LS align-self-center" data-aos="fade-up-right" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<img src="assets/img/journals/IJAEML.png" class="img-fluid mx-auto d-block" alt="Srinivas University Journals">
+					</div>
+				</div>
+				<div class="col-md-6 align-self-center RS" data-aos="fade-up-left" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<h2 class="Heading">International Journal of Applied Engineering and Management Letters (IJAEML)</h2>
+						<p class="Text">IJAEML is an online, bi-annual, peer-reviewed research journal. IJAEML publishes research papers in the field Management and Technology. The Journal is online open access, published bi-annual and the language of the journal is English. </p>
+						<ul>
+							<li><strong>Online ISSN:</strong> 2581-7000</li>
+							<li><strong>Frequency:</strong> Bi-annual</li>
+						</ul>
+						<a href="https://ijaeml.supublication.com/" class="Btn btn" target="_blank">Visit Site</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="White-Bg Gray-Bg">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-4 LS align-self-center" data-aos="fade-up-right" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<img src="assets/img/journals/IJPL.png" class="img-fluid mx-auto d-block" alt="Srinivas University Journals">
+					</div>
+				</div>
+				<div class="col-md-6 align-self-center RS" data-aos="fade-up-left" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<h2 class="Heading">International Journal of Philosophy and Languages (IJPL)</h2>
+						<p class="Text">IJPL is an online, blind peer-reviewed, open-access, bi-annual, plagiarism free, refereed research journal. IJPL publishes research papers in the field Management, Technology, Education, and Social Sciences. </p>
+						<ul>
+							<li><strong>Online ISSN:</strong> 2583-9934</li>
+							<li><strong>Frequency:</strong> Quarterly</li>
+						</ul>
+						<a href="https://ijpl.supublication.com/" class="Btn btn" target="_blank">Visit Site</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+</div>
+
+
+<div class="scroll-id" id="contact">
+	<div class="Contact-Sec">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					 <h2 class="Heading" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000" data-aos-once="true">Get In Touch</h2>
+				</div>
+			</div>
+			<div class="row justify-content-center">
+				<div class="col-md-7 LS" data-aos="fade-up-right" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Outer-Box">
+						<div class="Form-Sec">
+							<form action="/index.php/ijcsbe/article/download/1017/783/1876" method="post">
+								<div class="form-group">
+									<label>Salutation</label><span class="req"> &#42;</span>
+									<select name="Salutation" class="form-control" required="">
+										<option name="Salutation" value="Dr.">Dr.</option>
+										<option name="Salutation" value="Prof.">Prof.</option>
+										<option name="Salutation" value="Mrs.">Mrs.</option>
+										<option name="Salutation" value="Ms.">Ms.</option>
+										<option name="Salutation" value="Mr.">Mr.</option>
+									</select>
+								</div>
+								<div class="form-group">
+									<label>Full name</label><span class="req"> &#42;</span>
+									<input name="Full_name" type="text" class="form-control" required>
+								</div>
+								<div class="form-group">
+									<label>Email</label><span class="req"> &#42;</span>
+									<input name="Email" type="email" class="form-control" required>
+								</div>
+								<div class="row">
+									<div class="col-md-6">
+										<div class="form-group">
+											<label>City</label><span class="req"> &#42;</span>
+											<input name="City" type="text" class="form-control" required>
+										</div>
+									</div>
+									<div class="col-md-6">
+										<div class="form-group">
+											<label>Country</label><span class="req"> &#42;</span>
+											<input name="Country" type="text" class="form-control" required>
+										</div>
+									</div>
+								</div>
+								<div class="form-group">
+									<label>Phone number</label><span class="req"> &#42;</span>
+									<span >Please include your country code (+xx)</span>
+									<input name="Phone_number" type="number" class="form-control" required>
+								</div>
+								<div class="form-group">
+									<label>Message</label>
+									<textarea name="Additional_info" class="form-control" rows="5"></textarea>
+								</div>
+								<!-- Google reCAPTCHA -->
+								<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+								<div class="g-recaptcha" data-sitekey="6LdBQ9EUAAAAAI0RhAZ3oQNsN617QrR94_0K1Skw"></div>
+								<button name="Submit" type="submit" class="btn">Send</button>
+							</form>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-5 RS" data-aos="fade-up-left" data-aos-delay="600" data-aos-duration="1000" data-aos-once="true">
+					<div class="Cont-Details">
+						<ul>
+							<li><a href="/cdn-cgi/l/email-protection#3d54535b527d4e484d485f51545e5c49545253135e5250"><i class="fa fa-envelope"></i> <span class="__cf_email__" data-cfemail="99f0f3f1eae9d9eaebf0f7f0eff8eae9ecfbf5f0faf8edf0f6f7b7faf6f4">[email&#160;protected]</span></a></li>
+							<li><a href=""><i class="fa fa-phone"></i>  +91 9481017159</a></li>
+						</ul>
+						<p class="Text">We feel appreciated that you are truly interested in our journals. Let us ‘Get in touch’, kindly fill your details, we will revert ASAP.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+	if(navigator.userAgent.match(/(iPhone|iPod|iPad)/i))
+	{
+		$(document).ready(function(){
+			// Add smooth scrolling to all links
+			$(".scrollitem").on('click', function(event) {
+				
+				// Make sure this.hash has a value before overriding default behavior
+				if (this.hash !== "") {
+					// Prevent default anchor click behavior
+					event.preventDefault();
+					
+					// Store hash
+					var hash = this.hash;
+					
+					// Using jQuery's animate() method to add smooth page scroll
+					// The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+					$('#home, #happenings, #speakers, #partners, #venue, #register, #pitch-competitions ,#board').animate({
+						scrollTop: $(hash).offset().top
+						}, 800, function(){
+						
+						// Add hash (#) to URL when done scrolling (default click behavior)
+						window.location.hash = hash;
+					});
+				} // End if
+			});
+		});
+	}
+	else
+	{
+		$(document).ready(function(){
+			// Add smooth scrolling to all links
+			$(".scrollitem").on('click', function(event) {
+				
+				// Make sure this.hash has a value before overriding default behavior
+				if (this.hash !== "") {
+					// Prevent default anchor click behavior
+					event.preventDefault();
+					
+					// Store hash
+					var hash = this.hash;
+					
+					// Using jQuery's animate() method to add smooth page scroll
+					// The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+					$('html, body').animate({
+						scrollTop: $(hash).offset().top
+						}, 800, function(){
+						
+						// Add hash (#) to URL when done scrolling (default click behavior)
+						window.location.hash = hash;
+					});
+				} // End if
+			});
+		});
+	}
+</script>
+
+<script>
+jQuery(document).ready(function() {
+    var width = $(window).width();
+    if (width > 998) {
+        $('.Services-Eq-Height').matchHeight();
+		$('.Why-Sciresol-Eq-Height').matchHeight();
+		$('.Testi-Eq-Height').matchHeight();
+    }
+});
+</script>
+
+
+
+
+<footer>
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<p class="text-center">
+				  © 2026 
+				  Managed by <a href="https://schotechs.com/" target="_blank">Scholarly Technologies</a>, 
+				  Copyrights with <a href="https://supublication.com/" target="_blank">Srinivas Publication</a>. 
+				  All rights reserved.
+				</p>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<div class="scrolltop" style="display: block;">
+    <div class="scroll icon"><i class="fa fa-4x fa-angle-up"></i></div>
+</div>
+
+
+<script>
+$(window).on('load', function() { // makes sure the whole site is loaded 
+  $('#status').fadeOut(); // will first fade out the loading animation 
+  $('#preloader').delay(350).fadeOut('slow'); // will fade out the white DIV that covers the website. 
+  $('body').delay(350).css({'overflow':'visible'});
+});
+</script>
+<!--<script async>(function(w, d) { w.CollectId = "5c87b6ed5655366b1da4d805"; var h = d.head || d.getElementsByTagName("head")[0]; var s = d.createElement("script"); s.setAttribute("type", "text/javascript"); s.setAttribute("src", "https://collectcdn.com/launcher.js"); h.appendChild(s); })(window, document)</script>-->
+<script>
+  AOS.init();
+</script>
+
+
+<script>
+$(window).on('load', function () {
+    AOS.refresh();
+});
+</script>
+
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"b3a9b84fa2984267a2ec5d4554e50f4d","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>																			
